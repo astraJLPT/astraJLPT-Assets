@@ -29,20 +29,20 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 
 ## Saved progress
 
-**67 of 125 written papers** have explanations for every served question and example. Online listening has **8 complete out of 94 sessions**, with 0 partially covered. **37 of 125 paper cards** have every available interactive section covered.
+**68 of 125 written papers** have explanations for every served question and example. Online listening has **8 complete out of 94 sessions**, with 0 partially covered. **37 of 125 paper cards** have every available interactive section covered.
 
 | Level | Written papers | Scored questions | Examples | Listening sessions | Listening responses | All linked reader sections on a written card |
 |---|---:|---:|---:|---:|---:|---:|
 | N5 | 10/10 | 502/502 | 39/39 | — | — | 10/10 |
 | N4 | 14/14 | 844/844 | 59/59 | — | — | 14/14 |
 | N3 | 33/33 | 2,267/2,267 | 21/21 | 8/31 | 222/866 | 11/33 |
-| N2 | 9/34 | 631/2,449 | 9/27 | 0/32 | 0/987 | 2/34 |
+| N2 | 10/34 | 706/2,449 | 10/27 | 0/32 | 0/987 | 2/34 |
 | N1 | 1/34 | 71/2,304 | 1/28 | 0/31 | 0/1,071 | 0/34 |
-| **Total** | 67/125 | 4,315/8,366 | 129/174 | 8/94 | 222/2,924 | 37/125 |
+| **Total** | 68/125 | 4,390/8,366 | 130/174 | 8/94 | 222/2,924 | 37/125 |
 
-Remaining work includes 58 written papers, 4,051 scored written questions, 45 worked examples and 2,702 listening responses. 88 online listening sessions have a corresponding written card and 6 have separate Listening only links. A dash means no such item is served.
+Remaining work includes 57 written papers, 3,976 scored written questions, 44 worked examples and 2,702 listening responses. 88 online listening sessions have a corresponding written card and 6 have separate Listening only links. A dash means no such item is served.
 
-The **75 pinned JSON files** contain 18,562 individual choice analyses, 16,150 contextual dictionary records, 8,225 grammar reference links and 9,330 reading or listening evidence rows. Counts include repeated citations and senses used by different papers. 401 dictionary source fields contain an explicit unavailable marker. Completion measures question coverage. It does not imply an independent official answer grid exists or that unavailable sources were verified.
+The **76 pinned JSON files** contain 18,866 individual choice analyses, 16,471 contextual dictionary records, 8,348 grammar reference links and 9,467 reading or listening evidence rows. Counts include repeated citations and senses used by different papers. 401 dictionary source fields contain an explicit unavailable marker. Completion measures question coverage. It does not imply an independent official answer grid exists or that unavailable sources were verified.
 
 ### Questions with explicit discrepancy notes
 
@@ -154,7 +154,7 @@ The fractions count explained items over available items. Click a fraction to op
 | `N2_07_2013` | 0/75 | 0/1 | 0/31 | `vocab-q001` | `listen-1-1-1` |
 | `N2_12_2013` | [75/75](./N2_12_2013.json) | 1/1 | 0/32 | Done | `listen-1-1-1` |
 | `N2_07_2014` | [75/75](./N2_07_2014.json) | 1/1 | 0/32 | Done | `listen-1-1-1` |
-| `N2_12_2014` | 0/75 | 0/1 | 0/32 | `vocab-q001` | `listen-1-1-1` |
+| `N2_12_2014` | [75/75](./N2_12_2014.json) | 1/1 | 0/32 | Done | `listen-1-1-1` |
 | `N2_07_2015` | 0/75 | 0/1 | 0/32 | `vocab-q001` | `listen-1-1-1` |
 | `N2_12_2015` | 0/75 | 0/1 | 0/32 | `vocab-q001` | `listen-1-1-1` |
 | `N2_07_2016` | 0/75 | 0/1 | 0/32 | `vocab-q001` | `listen-1-1-1` |
@@ -228,6 +228,7 @@ The fractions count explained items over available items. Click a fraction to op
 - [`3aa3cc301ae7`](https://github.com/astraJLPT/astraJLPT-Assets/commit/3aa3cc301ae707feff7ac7922510fd763b018452)
 - [`4b7220eb1463`](https://github.com/astraJLPT/astraJLPT-Assets/commit/4b7220eb1463df1f0a07378fc7fa9ff6d7c849ff)
 - [`4f8a91dd61f6`](https://github.com/astraJLPT/astraJLPT-Assets/commit/4f8a91dd61f6fc8f3f7108359002441b0f0d578a)
+- [`5fc72b5d6af6`](https://github.com/astraJLPT/astraJLPT-Assets/commit/5fc72b5d6af6299e2ebb30de97f5cdea61ea9ac9)
 - [`78d037804ef8`](https://github.com/astraJLPT/astraJLPT-Assets/commit/78d037804ef8c28803e953583f3748a66237cac4)
 - [`7ad19ce6513a`](https://github.com/astraJLPT/astraJLPT-Assets/commit/7ad19ce6513ac44822d823002e43438769f7b310)
 - [`7bf2a94cc4f1`](https://github.com/astraJLPT/astraJLPT-Assets/commit/7bf2a94cc4f1b4e4c0554a4d851dd2b1d1ecc53b)
