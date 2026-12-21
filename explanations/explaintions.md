@@ -8,9 +8,10 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 
 ### Current checkpoint
 
-- [December 2011 N3 listening](./N3_12_2011.listening.json) has **27 of 27** fully saved responses. The paper is complete, including all eight quick responses. Next check the July 2011 N3 standalone listening session and the July 2012 N3 reader, in that order. Resume any partial session shown below before opening a fresh one.
-- **Next written paper** — scan N3 below from the first row and take the earliest unfinished entry. Check Git for a newer commit first. The N3 2009 sample, 2011–2012 practice set and 2018 workbook each have their own reader. Keep the July 2011 standalone listening session separate.
-- If multiple workers are still active, check which filenames they own before continuing. On a fresh machine, treat any unit without a saved file as unfinished. July 2015 N3 is saved. The page 14 printed grid disagrees with the editorial on grammar Q10 and passage-completion Q19. Read those notes before revising either item.
+- **Next written** — [`N3_workbook_2018`](https://astrajlpt.github.io/astraJLPT-Editorial/papers/N3_workbook_2018.html#vocab-q001) · 0/74 saved · resume at `vocab-q001`. Always check the latest Assets branch for a newer checkpoint.
+- **Next listening** — [`N3_07_2011`](https://astrajlpt.github.io/astraJLPT-Editorial/listening/N3_07_2011.html#listen-3-1) · 12/27 saved · resume at `listen-3-1-1`. Always check the latest Assets branch for a newer checkpoint.
+- Check active workers’ filenames before starting. The July 2011 N3 listening session is a separately indexed recording. It must stay distinct from the 2011–2012 practice set. December 2011 N3 listening is complete, including its eight quick responses and the transcript differences in 問題3.
+- Read the printed key conflicts in July 2015 N3 grammar Q10 and Q19. The July 2017 N3 reading Q26 note explains the difference between 0度以下 and 0度より低く. Keep the answer used by the website visible alongside any independently identified problem.
 - If these notes and the tables differ, run the checks below and use the validated files. **An assignment, a generated draft, and an audio download each count as zero finished answers until the analysis is actually saved and checked.**
 - For any other paper, start at the first missing ID in the table. Once a partial session is finished, return to the earliest outstanding entry at that level. Include standalone listening sessions in date order.
 - Work from N5 through N1. Within each paper preserve the actual question order and complete every option before moving on. Parallel work is allowed on different units. Give each worker a disjoint list of filenames and have one person integrate, validate and update the counts. Don’t let two workers rewrite the same JSON.
@@ -28,20 +29,20 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 
 ## Saved progress
 
-**41 of 125 written papers** have explanations for every served question and example. Online listening has **2 complete out of 94 sessions**, with 0 partially covered. **27 of 125 paper cards** have every available interactive section covered.
+**43 of 125 written papers** have explanations for every served question and example. Online listening has **2 complete out of 94 sessions**, with 1 partially covered. **28 of 125 paper cards** have every available interactive section covered.
 
 | Level | Written papers | Scored questions | Examples | Listening sessions | Listening responses | All linked reader sections on a written card |
 |---|---:|---:|---:|---:|---:|---:|
 | N5 | 10/10 | 502/502 | 39/39 | — | — | 10/10 |
 | N4 | 14/14 | 844/844 | 59/59 | — | — | 14/14 |
-| N3 | 16/33 | 1,139/2,267 | 11/21 | 2/31 | 55/866 | 3/33 |
+| N3 | 18/33 | 1,287/2,267 | 12/21 | 2/31 | 67/866 | 4/33 |
 | N2 | 0/34 | 0/2,449 | 0/27 | 0/32 | 0/987 | 0/34 |
 | N1 | 1/34 | 71/2,304 | 1/28 | 0/31 | 0/1,071 | 0/34 |
-| **Total** | 41/125 | 2,556/8,366 | 110/174 | 2/94 | 55/2,924 | 27/125 |
+| **Total** | 43/125 | 2,704/8,366 | 111/174 | 2/94 | 67/2,924 | 28/125 |
 
-Remaining work includes 84 written papers, 5,810 scored written questions, 64 worked examples and 2,869 listening responses. 88 online listening sessions have a corresponding written card and 6 have separate Listening only links. A dash means no such item is served.
+Remaining work includes 82 written papers, 5,662 scored written questions, 63 worked examples and 2,857 listening responses. 88 online listening sessions have a corresponding written card and 6 have separate Listening only links. A dash means no such item is served.
 
-The **43 pinned JSON files** contain 10,859 individual choice analyses, 8,637 contextual dictionary records, 5,201 grammar reference links and 4,259 reading or listening evidence rows. Counts include repeated citations and senses used by different papers. 255 dictionary source fields contain an explicit unavailable marker. Completion measures question coverage. It does not imply an independent official answer grid exists or that unavailable sources were verified.
+The **46 pinned JSON files** contain 11,503 individual choice analyses, 9,205 contextual dictionary records, 5,453 grammar reference links and 4,631 reading or listening evidence rows. Counts include repeated citations and senses used by different papers. 258 dictionary source fields contain an explicit unavailable marker. Completion measures question coverage. It does not imply an independent official answer grid exists or that unavailable sources were verified.
 
 ### Questions with explicit discrepancy notes
 
@@ -101,11 +102,11 @@ The fractions count explained items over available items. Click a fraction to op
 |---|---:|---:|---:|---|---|
 | `N3_sample_2009` | [29/29](./N3_sample_2009.json) | 1/1 | — | Done | — |
 | `N3_07_2010` | [74/74](./N3_07_2010.json) | 1/1 | [28/28](./N3_07_2010.listening.json) | Done | Done |
-| `N3_07_2011` | — | — | 0/27 | — | `listen-1-1-1` |
+| `N3_07_2011` | — | — | [12/27](./N3_07_2011.listening.json) | — | `listen-3-1-1` |
 | `N3_12_2011` | [74/74](./N3_12_2011.json) | 1/1 | [27/27](./N3_12_2011.listening.json) | Done | Done |
 | `N3_07_2012` | [74/74](./N3_07_2012.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
 | `N3_12_2012` | [74/74](./N3_12_2012.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
-| `N3_set_2011_2012` | 0/74 | 0/1 | — | `vocab-q001` | — |
+| `N3_set_2011_2012` | [74/74](./N3_set_2011_2012.json) | 1/1 | — | Done | — |
 | `N3_07_2013` | [74/74](./N3_07_2013.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
 | `N3_12_2013` | [74/74](./N3_12_2013.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
 | `N3_07_2014` | [74/74](./N3_07_2014.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
@@ -119,7 +120,7 @@ The fractions count explained items over available items. Click a fraction to op
 | `N3_07_2018` | [74/74](./N3_07_2018.json) | — | 0/28 | Done | `listen-1-1-1` |
 | `N3_12_2018` | [74/74](./N3_12_2018.json) | — | 0/28 | Done | `listen-1-1-1` |
 | `N3_workbook_2018` | 0/74 | 0/1 | — | `vocab-q001` | — |
-| `N3_07_2019` | 0/74 | — | 0/28 | `vocab-q001` | `listen-1-1-1` |
+| `N3_07_2019` | [74/74](./N3_07_2019.json) | — | 0/28 | Done | `listen-1-1-1` |
 | `N3_12_2019` | 0/74 | — | 0/28 | `vocab-q001` | `listen-1-1-1` |
 | `N3_12_2020` | 0/73 | — | 0/28 | `vocab-q001` | `listen-1-1-1` |
 | `N3_07_2021` | 0/73 | 0/1 | 0/28 | `vocab-q001` | `listen-1-1-1` |
@@ -222,6 +223,7 @@ The fractions count explained items over available items. Click a fraction to op
 - [`31fc58ea81a0`](https://github.com/astraJLPT/astraJLPT-Assets/commit/31fc58ea81a0ffe665f451512689cc4484a85e91)
 - [`7c5c4cf63d48`](https://github.com/astraJLPT/astraJLPT-Assets/commit/7c5c4cf63d48e5a9dde0524e24285430af4f534a)
 - [`81565ab8c241`](https://github.com/astraJLPT/astraJLPT-Assets/commit/81565ab8c2413928f6f39b2e40459eeb31bb6c13)
+- [`8a17a798ba83`](https://github.com/astraJLPT/astraJLPT-Assets/commit/8a17a798ba8375df89c98c09addbe320b1e152f6)
 - [`99589727c495`](https://github.com/astraJLPT/astraJLPT-Assets/commit/99589727c4954917a9dc0ebba069a5d53a077ea6)
 - [`a9d594239c99`](https://github.com/astraJLPT/astraJLPT-Assets/commit/a9d594239c99a8347aafa608e46038af9aa619ec)
 - [`c4901fab61c1`](https://github.com/astraJLPT/astraJLPT-Assets/commit/c4901fab61c11c349107eb7e5175da03c0fc80e7)
@@ -392,7 +394,7 @@ Use the original prompt at the end for the required depth. The reader already su
 
 **The owner explicitly asked for one Git commit and push per exam as work proceeds to protect against a computer crash.** Do this as soon as each JSON validates. For a long paper, push an additional checkpoint after each complete section, preserving every earlier answer. An unfinished JSON must contain only complete questions and must remain marked as partial in the progress table. Never wait for other papers or the end of a level. A local commit alone is not a remote backup.
 
-Run the following from Editorial with the actual filename stem. The example uses the partial listening paper. Substitute a plain unit ID for a written paper. Use a configured credential manager or an existing authorized GitHub session. Never embed authentication in this document, shell history, repository URLs or commits.
+Run the following from Editorial with the actual filename stem. The example uses a saved listening paper. Substitute a plain unit ID for a written paper. Use a configured credential manager or an existing authorized GitHub session. Never embed authentication in this document, shell history, repository URLs or commits.
 
 ```sh
 set -e
