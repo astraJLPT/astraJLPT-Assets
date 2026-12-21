@@ -1,0 +1,924 @@
+{
+  "unit": "N3_12_2026",
+  "source": "Partial practice reconstruction. Checked against the site key and Hujiang’s answer notes, vocabulary images 6–9 and grammar images 10–13. Official key and original blank exam layout [Unavailable — could not verify].",
+  "dictionary": {
+    "1266": {
+      "word": "工夫（くふう）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "figuring out [devising, contriving] (good) ways and means to handle a situation",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "よい方法や手段をみつけようとして、考えをめぐらすこと。",
+          "To give thought to finding good methods or means."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "最善の結果を求めて、考えられる限りの方法を尽くすこと。また、その方法。",
+          "Trying every conceivable method to get the best result, or such a method."
+        ]
+      ]
+    },
+    "1430": {
+      "word": "珍しい（めずらしい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "rare",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "見聞きすることがまれである。",
+          "Rarely seen or heard."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "一般には見たり 聞いたり することがほとんど△予測（期待）できなかったりする物や事柄に接する様子だ。",
+          "Encountering something one would ordinarily hardly expect to see or hear."
+        ]
+      ]
+    },
+    "1500": {
+      "word": "穴（あな）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a hole",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "反対側まで突き抜けている空間。",
+          "An opening running through to the opposite side."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "物の一方の面から反対側の面まで貫かれた空所。",
+          "An opening passing through an object from one face to the other."
+        ]
+      ]
+    },
+    "1501": {
+      "word": "傷（きず）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a scratch",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "物の表面の裂け目や、欠けたりした部分。",
+          "A split or chipped area on an object’s surface."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "からだや物の表面を切ったり 突いたり こすったり して出来た、痛む部分。また、そのような状態があったあと。",
+          "Damage caused by cutting, piercing or scraping the body or an object’s surface, or the trace left behind."
+        ]
+      ]
+    },
+    "1670": {
+      "word": "詳しい（くわしい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "detailed",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "細かいところまで注意や調査などがよく行き渡っている。",
+          "Showing thorough attention or investigation down to small details."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "知識や調査・検査、また説明などが細かい点にまで及んでいる様子だ。",
+          "Knowledge, research, inspection or explanation that extends to small details."
+        ]
+      ]
+    },
+    "2016": {
+      "word": "拭く（ふく）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "wipe",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "紙や布などで物の表面をこすり、汚れや水分などを取り去ってきれいにする。",
+          "To rub a surface with paper or cloth to remove dirt or moisture and clean it."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "こすって、表面の汚れや水分などを取り去る。",
+          "To rub off dirt or moisture on a surface."
+        ]
+      ]
+    },
+    "2054": {
+      "word": "ついでに",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版 〈序でに〉",
+          "while one is ┏at [about] it",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "あることをする、その機会を利用していっしょに。",
+          "Taking advantage of doing one thing to do something else at the same time."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "何かをする機会を利用して、それとは直接関係の無い事を併せて行なう様子。",
+          "Using the opportunity of doing something to also do something not directly related to it."
+        ]
+      ]
+    },
+    "2147": {
+      "word": "陰（かげ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "shade",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "物に遮られて、日光や風雨の当たらない所。",
+          "A place sheltered by something from sunlight, wind or rain."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "その物のために光や風などが さえぎられて届かない部分。",
+          "The part where an object blocks the light, wind or the like."
+        ]
+      ]
+    },
+    "2149": {
+      "word": "厳しい（きびしい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "strict",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "厳格で少しのゆるみも許さないさま。",
+          "Rigorous and allowing no relaxation of standards."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "甘えや妥協をいっさい許さず、苦しみや困難に耐えることが求められる様子だ。",
+          "No indulgence or compromise is allowed, and one is required to bear hardship and difficulty."
+        ]
+      ]
+    },
+    "2329": {
+      "word": "歓迎（かんげい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "(a) welcome",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "喜んでむかえること。",
+          "Receiving someone gladly."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "（来客や新たな事態の出現などを）喜んで迎えること。",
+          "Gladly welcoming a visitor or a new development."
+        ]
+      ]
+    },
+    "2349": {
+      "word": "撫でる（なでる）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "stroke",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "てのひらで軽くさわり、さする。",
+          "To touch lightly with the palm and rub."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "そのものに触れた指先や てのひらを、何回か表面に沿って軽く ある方向に動かして、あるか無きかの刺激を与える。",
+          "To move the fingertips or palm lightly and repeatedly along a surface in one direction, producing a barely perceptible sensation."
+        ]
+      ]
+    },
+    "2350": {
+      "word": "どうせ",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "anyway",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "経過がどうであろうと、結果は明らかだと認める気持ちを表す語。",
+          "Expresses the view that the outcome is clear regardless of how things develop."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "どんなに手段を尽くしたにしても結果は決まっているのだから、今さら△あせって対策を講じる（あわてる）ことはないと判断する様子。",
+          "Describes deciding there is no reason to rush into action or panic now, since the outcome is fixed however hard one tries."
+        ]
+      ]
+    },
+    "2351": {
+      "word": "今にも（いまにも）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "(at) any ┏moment [minute]",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "目前に何かが起こりそうなさま。",
+          "Something appears about to happen right before one’s eyes."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版 〈いまにも〉",
+          "今すぐそうなってしまいそうな情勢にある様子。",
+          "A situation in which something seems about to happen at any moment."
+        ]
+      ]
+    },
+    "2352": {
+      "word": "もしも",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版 〈もし〉",
+          "if",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "「もし」を強めた語。",
+          "An emphatic form of もし."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版 〈若しも〉",
+          "「もし」の強調表現。特に、起こってはならない事を予測して言う語。",
+          "An emphatic expression for もし, used particularly to anticipate an event that one hopes will not occur."
+        ]
+      ]
+    },
+    "2353": {
+      "word": "跡（あと）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a mark",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "以前に何かが行われたしるし。",
+          "A sign that something took place earlier."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "そのことが行なわれたことを裏付けるしるしと、そこに残されたもの。",
+          "A sign that confirms something was done, and what was left there."
+        ]
+      ]
+    },
+    "2354": {
+      "word": "活用（かつよう）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "put [turn] 《knowledge》 to practical use",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "物や人の機能・能力を十分に生かして用いること。効果的に利用すること。",
+          "Making full use of the functions or abilities of a thing or person. Using it or them effectively."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "そのものが本来持っている働きが積極的に活(イ)かされるように使うこと。",
+          "Using something so that its inherent functions are actively put to work."
+        ]
+      ]
+    },
+    "2355": {
+      "word": "吹く（ふく）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "〔口で〕 blow",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "口をすぼめて、強く息を出す。また、そのようにして物に当てる。",
+          "To purse the lips and blow forcefully, also to direct that breath at an object."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "息を勢いよく出す。",
+          "To blow air out forcefully."
+        ]
+      ]
+    },
+    "2356": {
+      "word": "叩く（たたく）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版 〈敲く〉",
+          "knock",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "打って音を出す。",
+          "To make a sound by striking something."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "繰り返し打つ。",
+          "To strike repeatedly."
+        ]
+      ]
+    },
+    "477": {
+      "word": "親しい（したしい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "familiar",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "互いに打ちとけて仲がよい。懇意だ。",
+          "At ease with one another and on good terms. Close."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "お互いに気心が分かっていて、本心を隠すこと無くつきあえる状態だ。",
+          "Knowing each other’s dispositions so well that one can associate without hiding one’s true feelings."
+        ]
+      ]
+    },
+    "651": {
+      "word": "包む（つつむ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "wrap",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "物を、紙や布などの中に入れてすっかりおおう。",
+          "Put something inside paper or cloth so it is entirely covered."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "一枚の紙や布を使い、形にそって一面におおうようにする。",
+          "Cover the whole surface with a sheet of paper or cloth following the shape of the object."
+        ]
+      ]
+    },
+    "813": {
+      "word": "世話（せわ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "care; looking after",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "面倒をみること。尽力すること。",
+          "Looking after someone. Making an effort on their behalf."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "その人自身の力では出来ない事を、力・知恵などを貸して助けること。",
+          "Lending strength or knowledge to help someone do what they cannot do on their own."
+        ]
+      ]
+    }
+  },
+  "questions": {
+    "vocab-q016": {
+      "answer": 1,
+      "summary": "“I knocked on the door to Takahashi’s room several times, but there was no answer.” The expected 返事 tells us the action was a signal to the person inside.",
+      "options": [
+        "たたいた",
+        "ふいた",
+        "なでた",
+        "つつんだ"
+      ],
+      "choices": [
+        {
+          "why": "たたいた is the past of 叩く（たたく）. ドアをたたく makes a knock that someone inside can hear and respond to. 何度も reinforces the repeated attempts."
+        },
+        {
+          "why": "ふいた could mean 拭いた, wiped the door clean. It could also be 吹いた, blew air, which would usually take a target such as ドアに with 息を. Neither action normally invites an answer."
+        },
+        {
+          "why": "なでた means stroked. Lightly passing a hand over the surface does take を, but it gives no clear audible signal that would prompt a reply."
+        },
+        {
+          "why": "つつんだ means wrapped or covered something. A door could be wrapped for shipping, but there is no connection between covering a door and expecting someone in the room to answer."
+        }
+      ],
+      "binding": "802cd5df334a178296e2c21bb929e70d41cf5dda0456af75d7a4b4558e880902",
+      "words": [
+        "2356",
+        "2016",
+        "2355",
+        "2349",
+        "651"
+      ]
+    },
+    "vocab-q018": {
+      "answer": 1,
+      "summary": "“When you go to the bookstore, could you also stop by the post office and mail my letter?” The trip is already planned. Posting the letter is an extra errand.",
+      "options": [
+        "ついでに",
+        "どうせ",
+        "いまにも",
+        "もしも"
+      ],
+      "choices": [
+        {
+          "why": "ついでに adds a second task to an existing occasion. 本屋に行くとき supplies the occasion, and 郵便局に寄って names the extra stop on that outing."
+        },
+        {
+          "why": "どうせ suggests that something is going to happen anyway. A request could start どうせ本屋に行くなら, “since you’re going to the bookstore anyway.” In the gap it would attach to the extra errand as though that stop were already a given."
+        },
+        {
+          "why": "いまにも suggests something is on the verge of happening, often with そうだ. The speaker is asking for someone’s cooperation at the time of a future errand, with no sign of an imminent event."
+        },
+        {
+          "why": "もしも opens a hypothetical condition, typically answered by なら, たら or another conditional form. 寄って simply links the stop to mailing the letter, so no condition follows this adverb."
+        }
+      ],
+      "binding": "f247cd9119925d664142bd46f0075761472936a1c886ed031e6513a855d8d64e",
+      "words": [
+        "2054",
+        "2350",
+        "2351",
+        "2352"
+      ]
+    },
+    "vocab-q020": {
+      "answer": 2,
+      "summary": "“The money I’d put in my pocket fell out because there was a hole in it.” The noun has to work with があいていた and explain how the money escaped.",
+      "options": [
+        "傷",
+        "穴",
+        "跡",
+        "陰"
+      ],
+      "choices": [
+        {
+          "why": "傷 is damage such as a scratch or cut. The usual expression is 傷がつく or 傷がある. Even a visible damaged area need not go all the way through the pocket."
+        },
+        {
+          "why": "穴があく means a hole opens up. 穴があいていた presents the resulting opening that let the money fall through the fabric."
+        },
+        {
+          "why": "跡 means a trace left by something, as in 跡が残る. A mark can remain on an intact pocket. It supplies neither the normal partner of あく nor a passage through the cloth."
+        },
+        {
+          "why": "陰 is a shaded or sheltered area. Something can be hidden in the shade of an object, but 陰があく does not describe a break in a pocket."
+        }
+      ],
+      "binding": "ef42ec5694488a492103d0a0fe5770b01b51b44479916d2297a775608f161252",
+      "words": [
+        "1501",
+        "1500",
+        "2353",
+        "2147"
+      ]
+    },
+    "vocab-q022": {
+      "answer": 4,
+      "summary": "“What’s written here alone isn’t clear enough, so I’d like you to explain in a little more detail.” Each adjective ends in く to modify 説明して. The deciding point is what would help the speaker understand.",
+      "options": [
+        "したしく",
+        "きびしく",
+        "珍しく",
+        "詳しく"
+      ],
+      "choices": [
+        {
+          "why": "したしく（親しく）concerns personal closeness or a friendly manner. The speaker points to limited written information, without mentioning an overly distant relationship or tone."
+        },
+        {
+          "why": "きびしく（厳しく）suggests strictness or severity. It might fit correcting someone sternly, but stricter treatment supplies none of the missing detail."
+        },
+        {
+          "why": "珍しく（めずらしく）often means “unusually” or “for a change.” It would call attention to how unexpected the explanation is. もう少し asks for a greater degree of a helpful quality."
+        },
+        {
+          "why": "詳しく（くわしく）means in detail. もう少し詳しく説明する asks the other person to fill in the particulars that the written information leaves unclear."
+        }
+      ],
+      "binding": "fdbbb37f608230525e01b35136e5963a170a51d32dd97e18ee2ed849b31a63c1",
+      "words": [
+        "477",
+        "2149",
+        "1430",
+        "1670"
+      ]
+    },
+    "vocab-q024": {
+      "answer": 2,
+      "summary": "“Even with cheap ingredients, you can make a tasty dish if you put some thought into how you prepare it.” 作り方を specifies what the cook can improve.",
+      "options": [
+        "世話",
+        "工夫",
+        "活用",
+        "歓迎"
+      ],
+      "choices": [
+        {
+          "why": "世話する means looking after someone or something that needs care. A method of preparing food is something to devise or change, so 作り方 is the wrong object for caretaking."
+        },
+        {
+          "why": "工夫する means to put thought into finding a better way. 作り方を工夫すれば makes ingenuity in preparation the condition that offsets the low price of the ingredients."
+        },
+        {
+          "why": "活用する means to make good use of an existing resource. One could use a particular technique already introduced, or say 材料を活用する. With only the general 作り方 here, the point is adapting the method to achieve a better result."
+        },
+        {
+          "why": "歓迎する means welcoming someone or greeting a development with pleasure. A cook might welcome a suggestion, but approval of a method does not describe what the cook does to give inexpensive food more flavor."
+        }
+      ],
+      "binding": "c5041206a07be73db2d13102547f519c232714bc1327b7edf0acedd0a77c1cd6",
+      "words": [
+        "813",
+        "1266",
+        "2354",
+        "2329"
+      ]
+    },
+    "reading-q014": {
+      "answer": 1,
+      "summary": "“We normally close on Tuesdays. We open if Tuesday falls on a public holiday.” Mark 火曜日 with が, state the condition 祝日, link that noun to 場合 with の and add the printed は. Hujiang’s worked solution supports ① in the third practice slot. The blank exam layout is unconfirmed.",
+      "options": [
+        "の",
+        "が",
+        "祝日",
+        "場合"
+      ],
+      "choices": [
+        {
+          "why": "の belongs at ★. A noun before 場合 takes の, so 祝日の場合 means “in the event of a public holiday.” The が earlier in the clause specifies which day must be a holiday."
+        },
+        {
+          "why": "が must immediately follow 火曜日 to show what is a holiday. A third-position が after 祝日 would leave 祝日が場合 and give the subject no suitable predicate."
+        },
+        {
+          "why": "祝日 supplies the category into which Tuesday falls. At ★ there would be only one slot left, but both の and 場合 must follow this noun before the printed は."
+        },
+        {
+          "why": "場合 ends the condition and takes the already printed は. Putting it at ★ and leaving の last would yield 場合のは, with no noun for の to link it to."
+        }
+      ],
+      "binding": "f88af0d3d2048c39d0d8902dc8a8e38960ce53a3f09d3fde7ecdef92bd0a1b1c",
+      "pattern": "Noun + の場合は introduces a particular case. Within the condition, が marks the day that falls on a holiday. The polite 営業します announces the exception to the regular closing day.",
+      "sentence": "定休日は毎週火曜日です。火曜日が祝日の場合は営業します。",
+      "links": [
+        [
+          "日本語NET · ～場合",
+          "https://nihongokyoshi-net.com/?p=10348",
+          "A condition expressed by a noun + の場合."
+        ],
+        [
+          "Bee’s · 場合",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/870c18344812b566b6e4/",
+          "Describing what happens if a condition is met."
+        ],
+        [
+          "Bee’s · が",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/e3b21956ce958d2599e4/",
+          "Subject marking and the contrasting conjunction."
+        ],
+        [
+          "Bee’s · の",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/3b2e79bc719379948597/",
+          "Modifier relationships and omitted nouns."
+        ],
+        [
+          "Bee’s · は",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/de77c92e700013835c3f/",
+          "The topic and contrast marker."
+        ]
+      ],
+      "order": "2 → 3 → ★1 → 4"
+    },
+    "reading-q015": {
+      "answer": 3,
+      "summary": "“Last Sunday I went to buy the watch my daughter had wanted for some time. She’ll soon turn twenty.” Use もうすぐ to time the birthday, put 二十歳になる before 娘 to identify who turns twenty, then add のために. The worked solution supports site key ③ in the third practice slot. The blank exam layout is unconfirmed.",
+      "options": [
+        "もうすぐ",
+        "のために",
+        "娘",
+        "二十歳になる"
+      ],
+      "choices": [
+        {
+          "why": "もうすぐ is the adverb just before 二十歳になる（はたちになる）. At ★ it would interrupt the link from the age clause to 娘 or leave the time of turning twenty unexplained."
+        },
+        {
+          "why": "のために closes the phrase identifying the beneficiary. At ★ it would need 娘 before it and would strand the remaining part of the daughter’s description after it."
+        },
+        {
+          "why": "娘 fits ★ between 二十歳になる and のために. This makes the daughter both the person about to turn twenty and the intended recipient of the watch."
+        },
+        {
+          "why": "二十歳になる belongs second. If placed at ★ after 娘, it would leave なるのために, which cannot express “for my daughter.” The entire age clause goes before the person it describes."
+        }
+      ],
+      "binding": "08c52f48fc4c39b1feff192f4ed818fee6cd95e581ffed0c35409db2ce3faf37",
+      "pattern": "Age + になる expresses reaching an age. A plain verb directly modifies the following noun. Person + のために names the beneficiary. The past narrative is in plain style, with 欲しがっていた reporting another person’s desire.",
+      "sentence": "先週の日曜日は私はもうすぐ二十歳になる娘のために、前から娘が欲しがっていた時計を買いに行った。",
+      "links": [
+        [
+          "日本語NET · みんなの日本語初級２ 第42課",
+          "https://nihongokyoshi-net.com/2018/05/17/minnano-nihongo-lesson42",
+          "The link の between a noun and ために."
+        ],
+        [
+          "JLPT Sensei · ために",
+          "https://jlptsensei.com/learn-japanese-grammar/%E3%81%9F%E3%82%81%E3%81%AB-tame-ni-meaning/",
+          "Doing something for a purpose or for someone’s sake."
+        ],
+        [
+          "Tofugu · Sentence and clause structure",
+          "https://www.tofugu.com/japanese-grammar/sentences-and-clauses/",
+          "A clause modifying the noun that follows it."
+        ],
+        [
+          "Bee’s · もうすぐ",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/f82b245ea6d0ea3e53b1/",
+          "An imminent development."
+        ],
+        [
+          "Bee’s · になる",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/d6cbe68376b91b6b0b4c/",
+          "Expressing a resulting state before なる."
+        ],
+        [
+          "Bee’s · ために",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/ca2570db83ef19dccfc9/",
+          "The aim behind an action."
+        ],
+        [
+          "Bee’s · がる",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/2bcedbc4793f6b5d0168/",
+          "Reporting another person’s apparent desire or feeling."
+        ]
+      ],
+      "order": "1 → 4 → ★3 → 2"
+    },
+    "reading-q016": {
+      "answer": 2,
+      "summary": "“Assuming everyone comes, we need a venue that can fit about thirty people.” Complete 全員が参加する, add とすると to make it an assumption, then introduce the venue with お店は and put its required capacity before 入れる. The worked solution supports ② in the third practice slot. The blank exam layout is unconfirmed.",
+      "options": [
+        "とすると",
+        "お店は",
+        "30人ぐらい",
+        "参加する"
+      ],
+      "choices": [
+        {
+          "why": "とすると comes immediately after the full proposition 全員が参加する. At ★ a stray topic or number would intervene, and the conditional expression would be separated from its clause."
+        },
+        {
+          "why": "お店は belongs at ★. It shifts attention from expected attendance to the restaurant, leaving 30人ぐらい入れるところ together as the kind of place to find."
+        },
+        {
+          "why": "30人ぐらい goes last, directly before 入れる. Putting it at ★ before お店は would split the number of people from the verb of capacity and obscure what the estimate measures."
+        },
+        {
+          "why": "参加する is the predicate demanded by 全員が and must come first. If it occupied ★, the assumption marker would still have to follow it and there would be no place left for the capacity next to 入れる."
+        }
+      ],
+      "binding": "bd54a54265bfaff1c5a43cf1ac11f01f7b94865eaf40d56031b6f8dc91b8d1a4",
+      "pattern": "Plain clause + とすると introduces a working assumption. Number + counter + ぐらい gives an estimate. The potential 入れる（はいれる）modifies ところ. 探さないといけないですね invites agreement about what needs to be done in polite conversation.",
+      "sentence": "そろそろ新入社員の歓迎会のお店を予約したほうがいいですね。全員が参加するとするとお店は30人ぐらい入れるところを探さないといけないですね。",
+      "links": [
+        [
+          "毎日のんびり日本語教師 · ～としたら／とすると／とすれば",
+          "https://mainichi-nonbiri.com/grammar/n3-toshitara/",
+          "Assuming a condition and considering its consequences."
+        ],
+        [
+          "Tofugu · Sentence and clause structure",
+          "https://www.tofugu.com/japanese-grammar/sentences-and-clauses/",
+          "A clause modifying the noun that follows it."
+        ],
+        [
+          "Bee’s · とすると",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/4499860a9608377983e8/",
+          "Supposing a condition before giving a conclusion."
+        ],
+        [
+          "Bee’s · ぐらい",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/d032c0aeaf29226f7e41/",
+          "An approximate amount."
+        ],
+        [
+          "Bee’s · は",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/de77c92e700013835c3f/",
+          "The topic and contrast marker."
+        ],
+        [
+          "Bee’s · 可能形",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/f4d5cea698ef6be893a8/",
+          "The form that expresses ability or possibility."
+        ],
+        [
+          "Bee’s · ないといけない",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/c56d26aa5c5b4c065420/",
+          "An obligation stated as a negative condition."
+        ]
+      ],
+      "order": "4 → 1 → ★2 → 3"
+    },
+    "reading-q017": {
+      "answer": 4,
+      "summary": "“It suddenly started raining, so I waited at the station until the rain stopped and ended up getting home late.” Give the reason with 降ってきたので, set the endpoint やむまで, describe the wait, then mark getting home as what was delayed. The worked solution supports ④ in the third practice slot. The blank exam layout is unconfirmed.",
+      "options": [
+        "やむまで",
+        "家に帰るのが",
+        "降ってきたので",
+        "駅で待っていたら"
+      ],
+      "choices": [
+        {
+          "why": "やむまで modifies how long the speaker waited. It must come before 駅で待っていたら. At ★ after that clause, it would instead attach to getting home late and fail to bound the wait."
+        },
+        {
+          "why": "家に帰るのが comes immediately before 遅くなってしまった. At ★ the waiting clause would come between this subject and its predicate, wrongly suggesting that getting home was the subject of waiting at the station."
+        },
+        {
+          "why": "降ってきたので follows 突然雨が to describe why the speaker stopped. Putting the reason at ★ would leave the earlier やむまで and waiting without a natural introduction to the rain’s onset."
+        },
+        {
+          "why": "駅で待っていたら fills ★. The preceding やむまで tells how long the speaker waited there, and the following 家に帰るのが遅くなってしまった gives the unintended result."
+        }
+      ],
+      "binding": "7a4151629e4ee36aab48d68f386cc7b2f8e3c9ee755650f680c8b0237e4f6837",
+      "pattern": "Verb て + きた describes the onset here. ので gives a reason. Dictionary form + まで sets an endpoint, and 待っていた＋ら leads to the actual outcome of waiting. Verb + のが marks the event judged late. The plain past てしまった adds regret.",
+      "sentence": "昨日の夜、突然雨が降ってきたのでやむまで駅で待っていたら家に帰るのが遅くなってしまった。",
+      "links": [
+        [
+          "Tofugu · Japanese conditional form たら",
+          "https://www.tofugu.com/japanese-grammar/conditional-form-tara/",
+          "Building the conditional from a past form."
+        ],
+        [
+          "Tofugu · Particle まで",
+          "https://www.tofugu.com/japanese-grammar/particle-made/",
+          "Marking the endpoint of a continuing action."
+        ],
+        [
+          "Tofugu · Nominalizer の",
+          "https://www.tofugu.com/japanese-grammar/particle-no-nominalizer/",
+          "Turning an event into a noun phrase that can take particles."
+        ],
+        [
+          "JLPT Sensei · てしまう",
+          "https://jlptsensei.com/learn-japanese-grammar/%E3%81%A6%E3%81%97%E3%81%BE%E3%81%86-te-shimau-%E3%81%A1%E3%82%83%E3%81%86-meaning/",
+          "Completion of an action and the speaker’s regret."
+        ],
+        [
+          "Bee’s · てくる",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/b4ac2012bf79f6404023/",
+          "An action or change extending toward a reference point."
+        ],
+        [
+          "Bee’s · ので",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/f17bfc45f716299f8c15/",
+          "Giving a reason."
+        ],
+        [
+          "Bee’s · まで",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/6555e54bf3fd777ba0f4/",
+          "The limiting point of a range."
+        ],
+        [
+          "Bee’s · たら",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/3976c1fc65da274814f7/",
+          "Conditions introduced with the past form and ら."
+        ],
+        [
+          "Bee’s · が",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/e3b21956ce958d2599e4/",
+          "Subject marking and the contrasting conjunction."
+        ],
+        [
+          "Bee’s · くなる",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/94a5b6a64c8a9e546fda/",
+          "An adjective in the く form before なる."
+        ],
+        [
+          "Bee’s · てしまう",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/c8176a2434ae9bccf9fb/",
+          "Completion, often with regret."
+        ]
+      ],
+      "order": "3 → 1 → ★4 → 2"
+    },
+    "reading-q018": {
+      "answer": 1,
+      "summary": "“Since I’d come so close, I wanted to see the temple before going home, but I didn’t have time.” Start with せっかく to emphasize the opportunity, give the reason 近くまできたのだから, then quote the wish 見て帰りたい with と思ったが. The worked solution supports site key ① in the first practice slot. The blank exam layout is unconfirmed.",
+      "options": [
+        "せっかく",
+        "と思ったが",
+        "見て帰りたい",
+        "近くまできたのだから"
+      ],
+      "choices": [
+        {
+          "why": "せっかく takes the first ★. The traveler has already come near the temple on business, so this adverb naturally highlights the chance created by the trip."
+        },
+        {
+          "why": "と思ったが must close the thought. At ★ the quotative と would lack a thought to report, and the contrasting が would be too far from the time constraint."
+        },
+        {
+          "why": "見て帰りたい belongs third, just before と思ったが. Starting with the wish would put the reason between the wish and its reporting verb or leave the reason dangling after the contrast."
+        },
+        {
+          "why": "近くまできたのだから is the reason for the wish. Starting here would leave せっかく to modify the intended visit, even though the special opportunity is having already come so close. It belongs after せっかく."
+        }
+      ],
+      "binding": "155f136b10addad2216de538daf989d4138b4ed4ff331548157db952df5453d6",
+      "pattern": "せっかく + plain clause + のだから presents a valuable opportunity as a reason. Verb て links the visit to returning home. The stem 帰り takes たい, and quotative と + 思ったが introduces the disappointing contrast in a plain account.",
+      "sentence": "先週出張で、有名なお寺のある街に泊まった。せっかく近くまできたのだから見て帰りたいと思ったが、時間がなくて見に行けなかった。",
+      "links": [
+        [
+          "日本語NET · ～のだから／～んだから",
+          "https://nihongokyoshi-net.com/2019/05/27/jlptn2-grammar-nodakara/",
+          "Offering a judgment on the basis of an established fact."
+        ],
+        [
+          "Bee’s · せっかく",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/579acd8505ed0b827902/",
+          "A special opportunity or effort."
+        ],
+        [
+          "Bee’s · のだから",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/6d68b800db7ac04fc750/",
+          "Drawing a judgment from a stated reason."
+        ],
+        [
+          "Bee’s · まで",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/6555e54bf3fd777ba0f4/",
+          "The limiting point of a range."
+        ],
+        [
+          "Bee’s · て",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/afafbae591c156ee7f01/",
+          "Linking verbs with the て form."
+        ],
+        [
+          "Bee’s · たい",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/819bac9f6ddfd587cd8d/",
+          "A verb stem and たい express a wish to perform the action."
+        ],
+        [
+          "Bee’s · と思う",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/bfb84e6c2ea437f135e9/",
+          "Reporting a thought."
+        ],
+        [
+          "Bee’s · が",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/e3b21956ce958d2599e4/",
+          "Subject marking and the contrasting conjunction."
+        ]
+      ],
+      "order": "★1 → 4 → 3 → 2"
+    }
+  }
+}
