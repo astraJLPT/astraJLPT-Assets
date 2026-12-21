@@ -1,6 +1,6 @@
 {
   "unit": "N3_set_2011_2012",
-  "source": "Checked against the editorial answer for the N3 practice set attributed to July 2011. An independent official answer key is [Unavailable — could not verify]. The supplied reproduction contains the questions without a separate answer grid.",
+  "source": "This practice set is attributed to July 2011. Its 72 questions shared with the 2012 official JLPT N3 workbook agree with the 正答表 on pp. 52–53. The workbook omits this set’s vocabulary 19 and 23 and uses a different worked example.",
   "dictionary": {
     "1027": {
       "word": "加える（くわえる）",
@@ -4710,7 +4710,8 @@
         "1750",
         "1751",
         "1752"
-      ]
+      ],
+      "source": "Checked against this practice set’s editorial answer. The 2012 official JLPT N3 workbook omits this question. A separate official key for it is [Unavailable — could not verify]."
     },
     "vocab-q020": {
       "answer": 1,
@@ -4741,7 +4742,8 @@
         "1754",
         "1755",
         "1756"
-      ]
+      ],
+      "source": "The 2012 official JLPT N3 workbook numbers this item as vocabulary 19. Its 正答表 on p. 52 and the practice set agree on option 1."
     },
     "vocab-q021": {
       "answer": 2,
@@ -4772,7 +4774,8 @@
         "1758",
         "1759",
         "1760"
-      ]
+      ],
+      "source": "The 2012 official JLPT N3 workbook numbers this item as vocabulary 20. Its 正答表 on p. 52 and the practice set agree on option 2."
     },
     "vocab-q022": {
       "answer": 3,
@@ -4803,7 +4806,8 @@
         "1762",
         "1763",
         "1482"
-      ]
+      ],
+      "source": "The 2012 official JLPT N3 workbook numbers this item as vocabulary 21. Its 正答表 on p. 52 and the practice set agree on option 3."
     },
     "vocab-q023": {
       "answer": 4,
@@ -4834,7 +4838,8 @@
         "1645",
         "1765",
         "1282"
-      ]
+      ],
+      "source": "Checked against this practice set’s editorial answer. The 2012 official JLPT N3 workbook omits this question. A separate official key for it is [Unavailable — could not verify]."
     },
     "vocab-q024": {
       "answer": 2,
@@ -4865,7 +4870,8 @@
         "1766",
         "1383",
         "1767"
-      ]
+      ],
+      "source": "The 2012 official JLPT N3 workbook numbers this item as vocabulary 22. Its 正答表 on p. 52 and the practice set agree on option 2."
     },
     "vocab-q025": {
       "answer": 1,
@@ -4896,7 +4902,8 @@
         "1769",
         "1612",
         "1027"
-      ]
+      ],
+      "source": "The 2012 official JLPT N3 workbook numbers this item as vocabulary 23. Its 正答表 on p. 52 and the practice set agree on option 1."
     },
     "vocab-q026": {
       "answer": 1,
@@ -4928,7 +4935,8 @@
         "236",
         "82",
         "154"
-      ]
+      ],
+      "source": "The 2012 official JLPT N3 workbook numbers this item as vocabulary 24. Its 正答表 on p. 52 and the practice set agree on option 1."
     },
     "vocab-q027": {
       "answer": 4,
@@ -4960,7 +4968,8 @@
         "171",
         "894",
         "1772"
-      ]
+      ],
+      "source": "The 2012 official JLPT N3 workbook numbers this item as vocabulary 25. Its 正答表 on p. 52 and the practice set agree on option 4."
     },
     "vocab-q028": {
       "answer": 3,
@@ -4992,7 +5001,8 @@
         "697",
         "845",
         "1773"
-      ]
+      ],
+      "source": "The 2012 official JLPT N3 workbook numbers this item as vocabulary 26. Its 正答表 on p. 52 and the practice set agree on option 3."
     },
     "vocab-q029": {
       "answer": 2,
@@ -5024,7 +5034,8 @@
         "107",
         "34",
         "35"
-      ]
+      ],
+      "source": "The 2012 official JLPT N3 workbook numbers this item as vocabulary 27. Its 正答表 on p. 52 and the practice set agree on option 2."
     },
     "vocab-q030": {
       "answer": 3,
@@ -5057,7 +5068,8 @@
         "1775",
         "545",
         "715"
-      ]
+      ],
+      "source": "The 2012 official JLPT N3 workbook numbers this item as vocabulary 28. Its 正答表 on p. 52 and the practice set agree on option 3."
     },
     "vocab-q031": {
       "answer": 4,
@@ -5085,7 +5097,8 @@
       "binding": "bbe4f7f539fd62af1dc957939870f35f3d74936652e3a67420c936d9344b1a58",
       "words": [
         "1314"
-      ]
+      ],
+      "source": "The 2012 official JLPT N3 workbook numbers this item as vocabulary 29. Its 正答表 on p. 52 and the practice set agree on option 4."
     },
     "vocab-q032": {
       "answer": 1,
@@ -5113,7 +5126,8 @@
       "binding": "f3a0a28e09e32825a2b56ebcfe785c799985e137faf0697b0aa76387d9ea1538",
       "words": [
         "1776"
-      ]
+      ],
+      "source": "The 2012 official JLPT N3 workbook numbers this item as vocabulary 30. Its 正答表 on p. 52 and the practice set agree on option 1."
     },
     "vocab-q033": {
       "answer": 4,
@@ -5141,7 +5155,8 @@
       "binding": "36cdd6cd7a4a35d55d6370b9cba36ff7aa13942e565444a7e23289732a066465",
       "words": [
         "1777"
-      ]
+      ],
+      "source": "The 2012 official JLPT N3 workbook numbers this item as vocabulary 31. Its 正答表 on p. 52 and the practice set agree on option 4."
     },
     "vocab-q034": {
       "answer": 1,
@@ -5169,7 +5184,8 @@
       "binding": "e6a6aa773fba1f5cda5e1f1f748b73bc70ac74137f43d32dc05d703926d1630b",
       "words": [
         "1778"
-      ]
+      ],
+      "source": "The 2012 official JLPT N3 workbook numbers this item as vocabulary 32. Its 正答表 on p. 52 and the practice set agree on option 1."
     },
     "vocab-q035": {
       "answer": 1,
@@ -5197,7 +5213,8 @@
       "binding": "7de84021e0aba32684933d9409d4e6f8d441bdd0e5d271dd2166a17920ca8246",
       "words": [
         "1779"
-      ]
+      ],
+      "source": "The 2012 official JLPT N3 workbook numbers this item as vocabulary 33. Its 正答表 on p. 52 and the practice set agree on option 1."
     },
     "reading-q001": {
       "answer": 2,
@@ -5860,7 +5877,8 @@
           "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/c957e74fe958e40745df/",
           "Distinguishing purpose or use from concession."
         ]
-      ]
+      ],
+      "source": "The editorial wording and its source print 。 after the blank. The 2012 official JLPT N3 workbook uses a comma here. Both readings give the same conditional connection, and the 正答表 on p. 52 confirms option 3."
     },
     "reading-q013": {
       "answer": 1,
