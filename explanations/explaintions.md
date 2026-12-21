@@ -8,8 +8,8 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 
 ### Current checkpoint
 
-- **Next written** — [`N3_07_2025`](https://astrajlpt.github.io/astraJLPT-Editorial/papers/N3_07_2025.html#vocab-q001) · 0/73 saved · resume at `vocab-q001`. Always check the latest Assets branch for a newer checkpoint.
-- **Next listening** — [`N3_07_2013`](https://astrajlpt.github.io/astraJLPT-Editorial/listening/N3_07_2013.html#listen-2-1) · 6/28 saved · resume at `listen-2-1-1`. Always check the latest Assets branch for a newer checkpoint.
+- **Next written** — [`N2_07_2010`](https://astrajlpt.github.io/astraJLPT-Editorial/papers/N2_07_2010.html#vocab-q001) · 0/75 saved · resume at `vocab-q001`. Always check the latest Assets branch for a newer checkpoint.
+- **Next listening** — [`N3_07_2013`](https://astrajlpt.github.io/astraJLPT-Editorial/listening/N3_07_2013.html#listen-3-1) · 12/28 saved · resume at `listen-3-1-1`. Always check the latest Assets branch for a newer checkpoint.
 - Check active workers’ filenames before starting. The July 2011 N3 listening session is a separately indexed recording. It must stay distinct from the 2011–2012 practice set. December 2011 N3 listening is complete, including its eight quick responses and the transcript differences in 問題3.
 - Read the printed key conflicts in July 2015 N3 grammar Q10 and Q19. The July 2017 N3 reading Q26 note explains the difference between 0度以下 and 0度より低く. Keep the answer used by the website visible alongside any independently identified problem.
 - If these notes and the tables differ, run the checks below and use the validated files. **An assignment, a generated draft, and an audio download each count as zero finished answers until the analysis is actually saved and checked.**
@@ -29,20 +29,20 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 
 ## Saved progress
 
-**58 of 125 written papers** have explanations for every served question and example. Online listening has **5 complete out of 94 sessions**, with 1 partially covered. **33 of 125 paper cards** have every available interactive section covered.
+**59 of 125 written papers** have explanations for every served question and example. Online listening has **5 complete out of 94 sessions**, with 1 partially covered. **33 of 125 paper cards** have every available interactive section covered.
 
 | Level | Written papers | Scored questions | Examples | Listening sessions | Listening responses | All linked reader sections on a written card |
 |---|---:|---:|---:|---:|---:|---:|
 | N5 | 10/10 | 502/502 | 39/39 | — | — | 10/10 |
 | N4 | 14/14 | 844/844 | 59/59 | — | — | 14/14 |
-| N3 | 32/33 | 2,194/2,267 | 20/21 | 5/31 | 144/866 | 8/33 |
+| N3 | 33/33 | 2,267/2,267 | 21/21 | 5/31 | 150/866 | 8/33 |
 | N2 | 1/34 | 31/2,449 | 1/27 | 0/32 | 0/987 | 1/34 |
 | N1 | 1/34 | 71/2,304 | 1/28 | 0/31 | 0/1,071 | 0/34 |
-| **Total** | 58/125 | 3,642/8,366 | 120/174 | 5/94 | 144/2,924 | 33/125 |
+| **Total** | 59/125 | 3,715/8,366 | 121/174 | 5/94 | 150/2,924 | 33/125 |
 
-Remaining work includes 67 written papers, 4,724 scored written questions, 54 worked examples and 2,780 listening responses. 88 online listening sessions have a corresponding written card and 6 have separate Listening only links. A dash means no such item is served.
+Remaining work includes 66 written papers, 4,651 scored written questions, 53 worked examples and 2,774 listening responses. 88 online listening sessions have a corresponding written card and 6 have separate Listening only links. A dash means no such item is served.
 
-The **64 pinned JSON files** contain 15,561 individual choice analyses, 12,978 contextual dictionary records, 7,107 grammar reference links and 7,134 reading or listening evidence rows. Counts include repeated citations and senses used by different papers. 351 dictionary source fields contain an explicit unavailable marker. Completion measures question coverage. It does not imply an independent official answer grid exists or that unavailable sources were verified.
+The **65 pinned JSON files** contain 15,881 individual choice analyses, 13,325 contextual dictionary records, 7,231 grammar reference links and 7,324 reading or listening evidence rows. Counts include repeated citations and senses used by different papers. 358 dictionary source fields contain an explicit unavailable marker. Completion measures question coverage. It does not imply an independent official answer grid exists or that unavailable sources were verified.
 
 ### Questions with explicit discrepancy notes
 
@@ -109,7 +109,7 @@ The fractions count explained items over available items. Click a fraction to op
 | `N3_07_2012` | [74/74](./N3_07_2012.json) | 1/1 | [28/28](./N3_07_2012.listening.json) | Done | Done |
 | `N3_12_2012` | [74/74](./N3_12_2012.json) | 1/1 | [28/28](./N3_12_2012.listening.json) | Done | Done |
 | `N3_set_2011_2012` | [74/74](./N3_set_2011_2012.json) | 1/1 | — | Done | — |
-| `N3_07_2013` | [74/74](./N3_07_2013.json) | 1/1 | [6/28](./N3_07_2013.listening.json) | Done | `listen-2-1-1` |
+| `N3_07_2013` | [74/74](./N3_07_2013.json) | 1/1 | [12/28](./N3_07_2013.listening.json) | Done | `listen-3-1-1` |
 | `N3_12_2013` | [74/74](./N3_12_2013.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
 | `N3_07_2014` | [74/74](./N3_07_2014.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
 | `N3_12_2014` | [74/74](./N3_12_2014.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
@@ -133,7 +133,7 @@ The fractions count explained items over available items. Click a fraction to op
 | `N3_12_2023` | [73/73](./N3_12_2023.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
 | `N3_07_2024` | [73/73](./N3_07_2024.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
 | `N3_12_2024` | [73/73](./N3_12_2024.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
-| `N3_07_2025` | 0/73 | 0/1 | 0/28 | `vocab-q001` | `listen-1-1-1` |
+| `N3_07_2025` | [73/73](./N3_07_2025.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
 | `N3_12_2025` | [73/73](./N3_12_2025.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
 | `N3_07_2026` | [20/20](./N3_07_2026.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
 | `N3_12_2026` | [10/10](./N3_12_2026.json) | — | — | Done | — |
@@ -231,6 +231,7 @@ The fractions count explained items over available items. Click a fraction to op
 - [`7c5c4cf63d48`](https://github.com/astraJLPT/astraJLPT-Assets/commit/7c5c4cf63d48e5a9dde0524e24285430af4f534a)
 - [`81565ab8c241`](https://github.com/astraJLPT/astraJLPT-Assets/commit/81565ab8c2413928f6f39b2e40459eeb31bb6c13)
 - [`8a17a798ba83`](https://github.com/astraJLPT/astraJLPT-Assets/commit/8a17a798ba8375df89c98c09addbe320b1e152f6)
+- [`91662db8ea6a`](https://github.com/astraJLPT/astraJLPT-Assets/commit/91662db8ea6a714ac50991fec07d046e1fbb240e)
 - [`99589727c495`](https://github.com/astraJLPT/astraJLPT-Assets/commit/99589727c4954917a9dc0ebba069a5d53a077ea6)
 - [`a9d594239c99`](https://github.com/astraJLPT/astraJLPT-Assets/commit/a9d594239c99a8347aafa608e46038af9aa619ec)
 - [`b71089071d0d`](https://github.com/astraJLPT/astraJLPT-Assets/commit/b71089071d0d3b0b9dd5172a7504ac5bb025ec76)
