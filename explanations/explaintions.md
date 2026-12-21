@@ -1,0 +1,613 @@
+# astraJLPT explanation project • restart instructions
+
+Use this document to continue the same work in a new chat. Give the next AI the entire file, including the prompt at the end. The study content lives in the individual JSON files next to this document. The website reads those files. This Markdown is a personal handoff and must stay out of the reader payload.
+
+## Start here in a new chat
+
+> Continue my existing astraJLPT explanation project. Read this file completely, inspect the current main branches of both repositories and check the saved progress against the JSON. Use the original prompt below, including the explanation of every wrong option. Follow the current scope and publishing instructions here. Continue working in the JSON files immediately, starting at the first missing question of a partial paper. Keep the existing study dropdown. Work through the remaining indexed N5–N1 exams in order. Save and verify complete questions as you go. Keep this handoff current. If the chat resets, the next AI must be able to find the exact next question from Git alone.
+
+### Current checkpoint
+
+- The last fully saved listening paper is **N3 July 2010**. All 28 response fields have their own analyses.
+- **Resume N3 December 2011 listening at 問題3, 1番**, response 13 of 27, ID `listen-3-1-1`. The first twelve responses, through 問題2, 6番, are in [N3_12_2011.listening.json](./N3_12_2011.listening.json). Open [the listening reader](https://astrajlpt.github.io/astraJLPT-Editorial/listening/N3_12_2011.html#listen-3-1) and play the whole item from its article start. Re-listen before writing. The previous run heard 問題3 items 1–3 but those observations are not a finished answer. Check the actual words around 青空 and 伝えたい against the displayed transcript. Preserve any disagreement explicitly.
+- **Next unclaimed written work in date order** begins with `N3_sample_2009`, `vocab-q001`. The other early gap is `N3_set_2011_2012`. These are real linked papers. The similarly dated July 2011 listening-only session has its own identity.
+- The previous parallel assignments included `N3_07_2017`, `N3_07_2018` and `N3_12_2018`. Check for new commits before reassigning them. A fresh chat should assume no previous worker is running unless it can verify otherwise. July 2015 N3 is saved. The page 14 printed grid disagrees with the editorial on grammar Q10 and passage-completion Q19. Read those notes before revising either item.
+- If these notes and the tables differ, run the checks below and use the validated files. **An assignment, a generated draft, and an audio download each count as zero finished answers until the analysis is actually saved and checked.**
+- For any other paper, start at the first missing ID in the table. Once a partial session is finished, return to the earliest outstanding entry at that level. Include standalone listening sessions in date order.
+- Work from N5 through N1. Within each paper preserve the actual question order and complete every option before moving on. Parallel work is allowed on different units. Give each worker a disjoint list of filenames and have one person integrate, validate and update the counts. Don’t let two workers rewrite the same JSON.
+
+### Scope decisions from the original chat
+
+1. The user supplied [astraJLPT-Editorial](https://github.com/astraJLPT/astraJLPT-Editorial) as the source and [astraJLPT-Assets](https://github.com/astraJLPT/astraJLPT-Assets) as the public asset host. The [live website](https://astrajlpt.github.io/astraJLPT-Editorial/) provides the actual index. The instruction to wait for files at the end of the original prompt has already been satisfied for these readers.
+2. Work on the N5, N4, N3, N2 and N1 level pages. Follow `.paper-card` links and the separate **Listening only** links. Ignore the historical archive, retired level names, unlinked originals and the 1990s papers. A PDF existing in the repository alone does not put its exam in scope. Keep the indexed 2009 samples and official workbooks.
+3. The user wants a toggle underneath each question, matching the transcript control and Editorial’s theme. Keep the existing **Show explanation** and **Hide explanation** behavior. Study prose is in English with the original Japanese. The reader supplies the original question and any passage, image or chart. Explanations must still identify the exact answer and prove every choice separately.
+4. Continue adding real content to `explanations/<unit>.json` and `explanations/<unit>.listening.json`. This handoff must never stand in for any JSON file. The Markdown filename is deliberately spelled `explaintions.md`. Keep the folder name `explanations`.
+5. The site fetches explanation JSON, PDFs, illustrations and covers from immutable revisions of Assets. Audio continues to use [JLPT Choukai audiobook](https://github.com/astraJLPT/JLPT-Choukai-audiobook). Keep local copies of personal dictionaries, downloaded recordings, access tokens and temporary working files outside both public repositories.
+6. Keep working autonomously through batches. When a chat limit genuinely prevents further work, end after a completed question and record the exact next item, following the original pause rule. Do not spend a new chat regenerating finished units.
+
+<!-- BEGIN READER PROGRESS -->
+
+## Saved progress
+
+**37 of 125 written papers** have explanations for every served question and example. Online listening has **1 complete out of 94 sessions**, with 1 partially covered. **25 of 125 paper cards** have every available interactive section covered.
+
+| Level | Written papers | Scored questions | Examples | Listening sessions | Listening responses | All linked reader sections on a written card |
+|---|---:|---:|---:|---:|---:|---:|
+| N5 | 10/10 | 502/502 | 39/39 | — | — | 10/10 |
+| N4 | 14/14 | 844/844 | 59/59 | — | — | 14/14 |
+| N3 | 12/33 | 888/2,267 | 9/21 | 1/31 | 40/866 | 1/33 |
+| N2 | 0/34 | 0/2,449 | 0/27 | 0/32 | 0/987 | 0/34 |
+| N1 | 1/34 | 71/2,304 | 1/28 | 0/31 | 0/1,071 | 0/34 |
+| **Total** | 37/125 | 2,305/8,366 | 108/174 | 1/94 | 40/2,924 | 25/125 |
+
+Remaining work includes 88 written papers, 6,061 scored written questions, 66 worked examples and 2,884 listening responses. 88 online listening sessions have a corresponding written card and 6 have separate Listening only links. A dash means no such item is served.
+
+The **39 pinned JSON files** contain 9,799 individual choice analyses, 7,754 contextual dictionary records, 4,753 grammar reference links and 3,670 reading or listening evidence rows. Counts include repeated citations and senses used by different papers. 245 dictionary source fields contain an explicit unavailable marker. Completion measures question coverage. It does not imply an independent official answer grid exists or that unavailable sources were verified.
+
+### Questions with explicit discrepancy notes
+
+- [N5_12_2012](./N5_12_2012.json) — `vocab-q041`
+- [N5_07_2024](./N5_07_2024.json) — `reading-q002`
+- [N5_12_2025](./N5_12_2025.json) — `reading-q010`, `reading-q022`
+- [N4_07_2010](./N4_07_2010.json) — `reading-q005`
+- [N4_07_2021](./N4_07_2021.json) — `reading-q012`
+- [N4_07_2024](./N4_07_2024.json) — `reading-q004`, `reading-q027`
+- [N4_12_2025](./N4_12_2025.json) — `reading-q025`
+- [N3_07_2012](./N3_07_2012.json) — `reading-q038`
+- [N3_07_2015](./N3_07_2015.json) — `reading-q010`, `reading-q019`
+
+Read each flag in its own JSON before editing. Some concern interpretation or printing. Preserve the distinction between the site’s scoring key and an independently justified answer.
+
+### Checklist by level and sitting
+
+The fractions count explained items over available items. Click a fraction to open its JSON. The first missing ID follows the order in the original paper, including worked examples. Listening IDs give the problem, question and subquestion. A completely blank exam starts with its first listed ID.
+
+#### N5
+
+| Reader ID | Written questions | Examples | Listening responses | First missing written ID | First missing listening ID |
+|---|---:|---:|---:|---|---|
+| `N5_sample_2009` | [21/21](./N5_sample_2009.json) | 2/2 | — | Done | — |
+| `N5_12_2012` | [67/67](./N5_12_2012.json) | — | — | Done | — |
+| `N5_workbook_2012` | [65/65](./N5_workbook_2012.json) | 6/6 | — | Done | — |
+| `N5_07_2013` | [67/67](./N5_07_2013.json) | — | — | Done | — |
+| `N5_workbook_2018` | [67/67](./N5_workbook_2018.json) | 6/6 | — | Done | — |
+| `N5_12_2021` | [43/43](./N5_12_2021.json) | 6/6 | — | Done | — |
+| `N5_07_2023` | [43/43](./N5_07_2023.json) | 1/1 | — | Done | — |
+| `N5_07_2024` | [43/43](./N5_07_2024.json) | 6/6 | — | Done | — |
+| `N5_07_2025` | [43/43](./N5_07_2025.json) | 6/6 | — | Done | — |
+| `N5_12_2025` | [43/43](./N5_12_2025.json) | 6/6 | — | Done | — |
+
+#### N4
+
+| Reader ID | Written questions | Examples | Listening responses | First missing written ID | First missing listening ID |
+|---|---:|---:|---:|---|---|
+| `N4_sample_2009` | [26/26](./N4_sample_2009.json) | 2/2 | — | Done | — |
+| `N4_07_2010` | [70/70](./N4_07_2010.json) | — | — | Done | — |
+| `N4_workbook_2012` | [69/69](./N4_workbook_2012.json) | 7/7 | — | Done | — |
+| `N4_07_2013` | [70/70](./N4_07_2013.json) | — | — | Done | — |
+| `N4_12_2013` | [70/70](./N4_12_2013.json) | — | — | Done | — |
+| `N4_07_2014` | [70/70](./N4_07_2014.json) | — | — | Done | — |
+| `N4_workbook_2018` | [70/70](./N4_workbook_2018.json) | 7/7 | — | Done | — |
+| `N4_07_2021` | [57/57](./N4_07_2021.json) | 7/7 | — | Done | — |
+| `N4_12_2021` | [57/57](./N4_12_2021.json) | 7/7 | — | Done | — |
+| `N4_07_2023` | [57/57](./N4_07_2023.json) | 1/1 | — | Done | — |
+| `N4_07_2024` | [57/57](./N4_07_2024.json) | 7/7 | — | Done | — |
+| `N4_12_2024` | [57/57](./N4_12_2024.json) | 7/7 | — | Done | — |
+| `N4_07_2025` | [57/57](./N4_07_2025.json) | 7/7 | — | Done | — |
+| `N4_12_2025` | [57/57](./N4_12_2025.json) | 7/7 | — | Done | — |
+
+#### N3
+
+| Reader ID | Written questions | Examples | Listening responses | First missing written ID | First missing listening ID |
+|---|---:|---:|---:|---|---|
+| `N3_sample_2009` | 0/29 | 0/1 | — | `vocab-q001` | — |
+| `N3_07_2010` | [74/74](./N3_07_2010.json) | 1/1 | [28/28](./N3_07_2010.listening.json) | Done | Done |
+| `N3_07_2011` | — | — | 0/27 | — | `listen-1-1-1` |
+| `N3_12_2011` | [74/74](./N3_12_2011.json) | 1/1 | [12/27](./N3_12_2011.listening.json) | Done | `listen-3-1-1` |
+| `N3_07_2012` | [74/74](./N3_07_2012.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
+| `N3_12_2012` | [74/74](./N3_12_2012.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
+| `N3_set_2011_2012` | 0/74 | 0/1 | — | `vocab-q001` | — |
+| `N3_07_2013` | [74/74](./N3_07_2013.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
+| `N3_12_2013` | [74/74](./N3_12_2013.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
+| `N3_07_2014` | [74/74](./N3_07_2014.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
+| `N3_12_2014` | [74/74](./N3_12_2014.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
+| `N3_07_2015` | [74/74](./N3_07_2015.json) | — | 0/28 | Done | `listen-1-1-1` |
+| `N3_12_2015` | [74/74](./N3_12_2015.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
+| `N3_07_2016` | [74/74](./N3_07_2016.json) | — | 0/28 | Done | `listen-1-1-1` |
+| `N3_12_2016` | — | — | 0/28 | — | `listen-1-1-1` |
+| `N3_07_2017` | 0/74 | 0/1 | 0/28 | `vocab-q001` | `listen-1-1-1` |
+| `N3_12_2017` | [74/74](./N3_12_2017.json) | — | 0/28 | Done | `listen-1-1-1` |
+| `N3_07_2018` | 0/74 | — | 0/28 | `vocab-q001` | `listen-1-1-1` |
+| `N3_12_2018` | 0/74 | — | 0/28 | `vocab-q001` | `listen-1-1-1` |
+| `N3_workbook_2018` | 0/74 | 0/1 | — | `vocab-q001` | — |
+| `N3_07_2019` | 0/74 | — | 0/28 | `vocab-q001` | `listen-1-1-1` |
+| `N3_12_2019` | 0/74 | — | 0/28 | `vocab-q001` | `listen-1-1-1` |
+| `N3_12_2020` | 0/73 | — | 0/28 | `vocab-q001` | `listen-1-1-1` |
+| `N3_07_2021` | 0/73 | 0/1 | 0/28 | `vocab-q001` | `listen-1-1-1` |
+| `N3_12_2021` | 0/73 | 0/1 | 0/28 | `vocab-q001` | `listen-1-1-1` |
+| `N3_07_2022` | 0/72 | — | 0/28 | `vocab-q001` | `listen-1-1-1` |
+| `N3_12_2022` | 0/73 | — | 0/28 | `vocab-q001` | `listen-1-1-1` |
+| `N3_07_2023` | 0/73 | — | 0/28 | `vocab-q001` | `listen-1-1-1` |
+| `N3_12_2023` | 0/73 | 0/1 | 0/28 | `vocab-q001` | `listen-1-1-1` |
+| `N3_07_2024` | 0/73 | 0/1 | 0/28 | `vocab-q001` | `listen-1-1-1` |
+| `N3_12_2024` | 0/73 | 0/1 | 0/28 | `vocab-q001` | `listen-1-1-1` |
+| `N3_07_2025` | 0/73 | 0/1 | 0/28 | `vocab-q001` | `listen-1-1-1` |
+| `N3_12_2025` | 0/73 | 0/1 | 0/28 | `vocab-q001` | `listen-1-1-1` |
+| `N3_07_2026` | 0/20 | 0/1 | 0/28 | `vocab-q002` | `listen-1-1-1` |
+| `N3_12_2026` | 0/10 | — | — | `vocab-q016` | — |
+
+#### N2
+
+| Reader ID | Written questions | Examples | Listening responses | First missing written ID | First missing listening ID |
+|---|---:|---:|---:|---|---|
+| `N2_sample_2009` | 0/31 | 0/1 | — | `vocab-q001` | — |
+| `N2_07_2010` | 0/75 | 0/1 | 0/32 | `vocab-q001` | `listen-1-1-1` |
+| `N2_12_2010` | 0/75 | 0/1 | 0/32 | `vocab-q001` | `listen-1-1-1` |
+| `N2_07_2011` | — | — | 0/31 | — | `listen-1-1-1` |
+| `N2_12_2011` | 0/75 | 0/1 | 0/31 | `vocab-q001` | `listen-1-1-1` |
+| `N2_07_2012` | 0/75 | 0/1 | 0/31 | `vocab-q001` | `listen-1-1-1` |
+| `N2_12_2012` | 0/75 | 0/1 | 0/31 | `vocab-q001` | `listen-1-1-1` |
+| `N2_workbook_2012` | 0/75 | 0/1 | — | `vocab-q001` | — |
+| `N2_07_2013` | 0/75 | 0/1 | 0/31 | `vocab-q001` | `listen-1-1-1` |
+| `N2_12_2013` | 0/75 | 0/1 | 0/32 | `vocab-q001` | `listen-1-1-1` |
+| `N2_07_2014` | 0/75 | 0/1 | 0/32 | `vocab-q001` | `listen-1-1-1` |
+| `N2_12_2014` | 0/75 | 0/1 | 0/32 | `vocab-q001` | `listen-1-1-1` |
+| `N2_07_2015` | 0/75 | 0/1 | 0/32 | `vocab-q001` | `listen-1-1-1` |
+| `N2_12_2015` | 0/75 | 0/1 | 0/32 | `vocab-q001` | `listen-1-1-1` |
+| `N2_07_2016` | 0/75 | 0/1 | 0/32 | `vocab-q001` | `listen-1-1-1` |
+| `N2_12_2016` | — | — | 0/32 | — | `listen-1-1-1` |
+| `N2_07_2017` | 0/75 | 0/1 | 0/32 | `vocab-q001` | `listen-1-1-1` |
+| `N2_12_2017` | 0/75 | 0/1 | 0/32 | `vocab-q001` | `listen-1-1-1` |
+| `N2_07_2018` | 0/75 | — | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N2_12_2018` | 0/73 | — | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N2_workbook_2018` | 0/75 | 0/1 | — | `vocab-q001` | — |
+| `N2_07_2019` | 0/73 | — | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N2_12_2019` | 0/72 | — | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N2_12_2020` | 0/72 | — | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N2_07_2021` | 0/72 | 0/1 | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N2_12_2021` | 0/71 | 0/1 | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N2_07_2022` | 0/71 | 0/1 | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N2_12_2022` | 0/71 | 0/1 | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N2_07_2023` | 0/71 | 0/1 | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N2_12_2023` | 0/71 | 0/1 | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N2_07_2024` | 0/71 | 0/1 | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N2_12_2024` | 0/71 | 0/1 | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N2_07_2025` | 0/71 | 0/1 | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N2_12_2025` | 0/71 | 0/1 | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N2_07_2026` | 0/71 | — | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N2_12_2026` | 0/71 | — | — | `vocab-q001` | — |
+
+#### N1
+
+| Reader ID | Written questions | Examples | Listening responses | First missing written ID | First missing listening ID |
+|---|---:|---:|---:|---|---|
+| `N1_sample_2009` | 0/34 | 0/1 | — | `vocab-q001` | — |
+| `N1_07_2010` | [71/71](./N1_07_2010.json) | 1/1 | 0/37 | Done | `listen-1-1-1` |
+| `N1_12_2010` | 0/71 | 0/1 | 0/36 | `vocab-q001` | `listen-1-1-1` |
+| `N1_07_2011` | — | — | 0/36 | — | `listen-1-1-1` |
+| `N1_12_2011` | 0/70 | 0/1 | 0/36 | `vocab-q001` | `listen-1-1-1` |
+| `N1_07_2012` | 0/70 | 0/1 | 0/36 | `vocab-q001` | `listen-1-1-1` |
+| `N1_12_2012` | 0/70 | 0/1 | 0/36 | `vocab-q001` | `listen-1-1-1` |
+| `N1_set_2011_2012` | 0/72 | 0/1 | — | `vocab-q001` | — |
+| `N1_07_2013` | 0/70 | 0/1 | 0/36 | `vocab-q001` | `listen-1-1-1` |
+| `N1_12_2013` | 0/70 | 0/1 | 0/36 | `vocab-q001` | `listen-1-1-1` |
+| `N1_07_2014` | 0/70 | 0/1 | 0/37 | `vocab-q001` | `listen-1-1-1` |
+| `N1_12_2014` | 0/70 | 0/1 | 0/37 | `vocab-q001` | `listen-1-1-1` |
+| `N1_07_2015` | 0/70 | 0/1 | 0/37 | `vocab-q001` | `listen-1-1-1` |
+| `N1_12_2015` | 0/70 | 0/1 | 0/37 | `vocab-q001` | `listen-1-1-1` |
+| `N1_07_2016` | 0/70 | 0/1 | 0/37 | `vocab-q001` | `listen-1-1-1` |
+| `N1_12_2016` | — | — | 0/37 | — | `listen-1-1-1` |
+| `N1_07_2017` | 0/70 | 0/1 | 0/35 | `vocab-q001` | `listen-1-1-1` |
+| `N1_12_2017` | 0/70 | 0/1 | 0/35 | `vocab-q001` | `listen-1-1-1` |
+| `N1_07_2018` | 0/70 | — | 0/35 | `vocab-q001` | `listen-1-1-1` |
+| `N1_12_2018` | 0/70 | — | 0/35 | `vocab-q001` | `listen-1-1-1` |
+| `N1_workbook_2018` | 0/70 | 0/1 | — | `vocab-q001` | — |
+| `N1_07_2019` | 0/69 | — | 0/35 | `vocab-q001` | `listen-1-1-1` |
+| `N1_12_2019` | 0/69 | — | 0/35 | `vocab-q001` | `listen-1-1-1` |
+| `N1_12_2020` | 0/68 | — | 0/35 | `vocab-q001` | `listen-1-1-1` |
+| `N1_07_2021` | 0/69 | 0/1 | 0/35 | `vocab-q001` | `listen-1-1-1` |
+| `N1_12_2021` | 0/69 | — | 0/35 | `vocab-q001` | `listen-1-1-1` |
+| `N1_07_2022` | 0/68 | — | 0/35 | `vocab-q001` | `listen-1-1-1` |
+| `N1_12_2022` | 0/66 | 0/1 | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N1_07_2023` | 0/66 | 0/1 | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N1_12_2023` | 0/66 | 0/1 | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N1_07_2024` | 0/66 | 0/1 | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N1_12_2024` | 0/66 | 0/1 | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N1_07_2025` | 0/66 | 0/1 | PDF only | `vocab-q001` | No online audio |
+| `N1_12_2025` | 0/66 | 0/1 | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N1_07_2026` | 0/66 | 0/2 | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N1_12_2026` | 0/66 | 0/1 | — | `vocab-q001` | — |
+
+### Data revisions used for this snapshot
+
+- [`7c5c4cf63d48`](https://github.com/astraJLPT/astraJLPT-Assets/commit/7c5c4cf63d48e5a9dde0524e24285430af4f534a)
+- [`99589727c495`](https://github.com/astraJLPT/astraJLPT-Assets/commit/99589727c4954917a9dc0ebba069a5d53a077ea6)
+- [`a9d594239c99`](https://github.com/astraJLPT/astraJLPT-Assets/commit/a9d594239c99a8347aafa608e46038af9aa619ec)
+- [`c4901fab61c1`](https://github.com/astraJLPT/astraJLPT-Assets/commit/c4901fab61c11c349107eb7e5175da03c0fc80e7)
+- [`de85db49e33e`](https://github.com/astraJLPT/astraJLPT-Assets/commit/de85db49e33e746848f6fa8e25842331d6e918a2)
+
+<!-- END READER PROGRESS -->
+
+## How to resume from a fresh machine
+
+### 1. Recover the working copies and check for unsynced work
+
+Use the newest commits. The original workspace used two sibling folders in `/content`. A different parent directory also works. If both directories already exist, inspect `git status --short --branch`, `git log -5 --oneline` and `git fetch origin` in each one. Keep uncommitted work. Only use `git pull --ff-only` on a clean, compatible branch. Never discard a local draft or overwrite someone else’s changes.
+
+For a new machine with neither folder present, run the following from the intended parent.
+
+```sh
+git clone --depth 1 https://github.com/astraJLPT/astraJLPT-Editorial.git
+git clone --depth 1 https://github.com/astraJLPT/astraJLPT-Assets.git
+cd astraJLPT-Editorial
+export ASTRAJLPT_ASSETS="$(cd ../astraJLPT-Assets && pwd)"
+python -m pip install beautifulsoup4
+python pdf-render/web-tools/explanations.py --coverage
+```
+
+A clean clone can be large. The ZIP dictionaries are separate personal inputs. Use the Python version and dependencies documented in `pdf-render/README.md` for full renderer builds. To exercise the browser, use Node with Playwright and Chromium installed outside the published directories. Start the local site with `python serve.py`. Open `http://127.0.0.1:8766/` and a known reader such as `papers/N5_12_2012.html`.
+
+**Crash recovery matters.** Published asset commits can be newer than the Editorial lock. Compare the two before trusting the table. The following read-only inventory runs from the Editorial root. A JSON file listed as pending may already contain a complete exam. Verify it and install its revision before doing the same work again.
+
+```sh
+python - <<'PY'
+from pathlib import Path
+import hashlib, json, os
+a = Path(os.environ.get("ASTRAJLPT_ASSETS", "../astraJLPT-Assets"))
+lock = json.loads(Path("pdf-render/contracts/hosted-assets.json").read_bytes())
+for p in sorted((a / "explanations").glob("*.json")):
+    record = lock.get("assets/explanations/" + p.name, {})
+    if hashlib.sha256(p.read_bytes()).hexdigest() != record.get("sha256"):
+        print("Pending asset or changed local file", p.name)
+for name in lock:
+    if name.startswith("assets/explanations/") and not (a / name.removeprefix("assets/")).is_file():
+        print("Missing from asset checkout", name)
+PY
+```
+
+If a pinned file differs, inspect `git status` and the individual file’s history. Validate the latest intentional edits, publish any missing commit and run the pin step below. The coverage command verifies the pinned hashes and will deliberately reject an edited local copy until it is reconciled.
+
+### 2. Select exactly one unit and collect its evidence
+
+| What to inspect | Location |
+|---|---|
+| Live scope | Editorial `astraJLPT/levels/N5.html` through `N1.html`. Use anchor destinations, not guessed names. |
+| Written question IDs, original content, passage blocks, keys, ★ data | Editorial `editorial-json/<level>/<unit>/editorial_<unit>.json`, iterating sections and items in order |
+| Actual reader fields and grading bindings | Editorial `astraJLPT/papers/<unit>.html`. Read `#page-data` through `question_data.read_page_data`. |
+| Written examples and diagrams | The same reader, the editorial items whose type is `example`, and the actual printed pages |
+| Published typeset papers | Assets `pdfs/` and `pdfs-norubi/`. A reader ID and its PDF basename can differ. Read the reader link. |
+| Reference material | Editorial `pdf-render/contracts/principal-assets.json` maps each unit to source files. Match Assets `principals/`, Editorial `additional-assets/principals/` or `additional-assets/OfficialDownloads/` as applicable. |
+| Listening fields and timed transcript | Editorial `astraJLPT/listening/<unit>.html`, including `fieldset.listen-choices`, `[data-cue]`, `[data-end]`, article times, options, diagrams and `#listen-source` |
+| Listening key and audit | Editorial `pdf-render/web-src/listening-keys.json` and `listening-review.md` in the same folder |
+| Listening printed evidence | Assets `listening-pdfs/`, `listening-pdfs-norubi/`, `listening-figures/`. Inspect the printed image and the final answer page where present. |
+| Final written JSON | Assets `explanations/<unit>.json` |
+| Final listening JSON | Assets `explanations/<unit>.listening.json` |
+| Reader code and appearance | Editorial `astraJLPT/assets/explanations/reader.js` and `reader.css`. Keep them local to the site. |
+| Asset lock and verification | Editorial `pdf-render/contracts/hosted-assets.json`, `pdf-render/web-tools/hosted_assets.py` and `verify.py` |
+
+For written work, read the item before looking at the key. Form an answer, check all options, then compare with the site and the best available key. Inspect the printed images when OCR or a layout matters. A reproduction or a typeset key derived from the same editorial is not independent official evidence. Name the source, physical page and uncertainty. A missing official grid should be stated as such. Do not alter a scored answer, binding or the sealed release inputs to make a discrepancy disappear.
+
+For example, [July 2012 N3](./N3_07_2012.json) reading Q38 asks for a count. The only valid venue bears the number ④, so the count is one and the editorial answer is ①. The comparison table shows ④. Keep the explanation of that distinction visible. Check the per-question `source` field as well as `discrepancy`.
+
+To inspect a written unit without inventing question IDs, run this in Editorial.
+
+```sh
+PYTHONPATH=pdf-render/web-tools python - <<'PY'
+import json
+from pathlib import Path
+from question_data import read_page_data
+u = "N3_sample_2009"
+page = Path("astraJLPT/papers", u + ".html").read_text(encoding="utf8")
+data = read_page_data(page)
+graded = {q["id"]: q for q in data["questions"]}
+doc = json.loads(Path("editorial-json", u[:2], u, "editorial_" + u + ".json").read_bytes())
+for section in doc["sections"]:
+    for item in section["items"]:
+        key = item["id"]
+        if key in graded or (item.get("type") == "example" and f'id="{key}"' in page):
+            print(section["id"], key, graded.get(key, {}).get("domain", "example"), len(item.get("options", [])))
+PY
+```
+
+Question IDs can be counterintuitive. Use the domain from the reader and the task heading rather than assuming every `reading-q...` ID is reading comprehension. A worked example can use a block ID. The star position need not be slot three. Verify the actual mark and the complete ordering chain. Keep paper numbers and internal IDs separate.
+
+### 3. Recover the reference dictionaries
+
+The original dictionary root is `/content/Yomitan Dictionaries`. Look recursively for these exact archives. Restore them locally from the owner’s files if a new environment does not have them.
+
+| Purpose | Original filename |
+|---|---|
+| Main Japanese–English source | `[Bilingual] 研究社　新和英大辞典　第５版.zip` |
+| Fallback only | `[Bilingual] JMdict (Animecards compatible).zip` |
+| Daijisen second edition | `大辞泉 第二版[2025-04-29][no-images].zip` |
+| Shinmeikai eighth edition | `[Monolingual] 新明解国語辞典 第八版 (Recommended).zip` |
+
+Check each archive’s `index.json`. The user specifically selected **大辞泉 第二版** and **新明解国語辞典 第八版**. Do not silently substitute a similarly named digital edition or an older edition. In a Yomitan `term_bank_*.json` row the expression, reading and glossary are normally fields 0, 1 and 5. Inspect the row and its structured content before extracting text. Search by expression, reading, canonical form and attested alternate spelling. Check homographs, sense numbers, part of speech, transitivity and register. Retain original characters and punctuation. Avoid duplicating ruby text from `rt` and `rp`. Use one contextual sense, with the matching direct translation immediately beneath the monolingual text. If a compound is covered only under a component, identify that headword explicitly. When the bilingual source fails, use the labeled JMdict fallback. For missing monolingual evidence use the unavailable marker and the actual reason.
+
+The prior working environment indexed the archives in `/content/JLPT-study/work/dict.sqlite3`. The private table was `entries(d,w,r,body)`, with source codes K, J, D and S in the order shown above. The underlying JSON in `body` is the evidence. The personal working directory can disappear, so a new chat must be able to recreate this index locally from the ZIPs. Do not publish the indexes or ZIPs.
+
+Use [Bee’s Ultimate Grammar Dictionary](https://github.com/bee-san/bees-ultimate-grammar-dictionary) and the exact [v2026.11.30.2 release](https://github.com/bee-san/bees-ultimate-grammar-dictionary/releases/tag/v2026.11.30.2). Both downloads were saved in `/content/Yomitan Dictionaries/bee-v2026.11.30.2/` in the prior workspace. Confirm the ZIP index revision is `2026.11.30.2`. The downloaded SHA-256 digests were as follows.
+
+```text
+f059d1992856025dff239c02bc58ef141f3c6eb2d3001ddb34b8070b037f8b14  bees-ultimate-grammar-dictionary-en.zip
+36f85e094a3086da8229d6260f1f9ca67e1c81f906df3482b81fad93019ae959  bees-ultimate-grammar-dictionary.zip
+```
+
+For each grammar question inspect the tested form and relevant distractors, including contracted forms, in Bee and on the web. Open each article, verify that the article actually covers the claimed usage, and record its direct HTTPS link and a one-line explanation of its relevance. A release page by itself does not prove a grammar rule. The previous environment had a local `bee.sqlite3` with the same table shape and separate `orig` and `en` rows. Rebuild it from the two release archives if needed.
+
+### 4. Listen to the recording and reconcile it with the transcript
+
+Get the audio URL from the exact page. Never construct an audio link from a guessed date. This example lists the next incomplete response in the original checkpoint. Replace the values as the work advances.
+
+```sh
+python - <<'PY'
+from bs4 import BeautifulSoup
+from pathlib import Path
+u = "N3_12_2011"
+soup = BeautifulSoup(Path("astraJLPT/listening", u + ".html").read_bytes(), "html.parser")
+print(soup.select_one("#listen-source")["href"])
+field = soup.find("fieldset", id="listen-3-1-1")
+article = field.find_parent("article")
+print("article milliseconds", article.get("data-start"), article.get("data-stop"))
+for node in article.select("rt, rp"):
+    node.decompose()
+for cue in article.select("[data-cue]"):
+    seconds, ms = divmod(int(cue["data-cue"]), 1000)
+    print(f"[{seconds // 60:02}:{seconds % 60:02}.{ms:03}]", cue.get_text())
+PY
+```
+
+Play the entire question and all spoken answers. Inspect the image in the printed booklet as well as its crop in the reader. Use a tool that actually plays the recording to the listener or provides audio input to the model. An audio download, waveform, automatic transcription or text-only cue extraction cannot establish a spoken observation by itself. If sound cannot be accessed, record the specific blocker and leave that work pending. Do not invent pitch, hesitation, speaker identity, exact timing or emotion.
+
+Use the transcript’s millisecond cue positions for navigation. Cue starts can precede speech. Label the speaker and translate the exact quoted line. If the written transcript differs from what is audible, keep the stored quote faithful to the transcript and explain the audible correction under `audio`. For spoken choices quote the entire response and check each speaker’s role, timing, register and intonation. An article may contain two subquestions. Each answer field needs its own note.
+
+The six listening-only links belong to July 2011 and December 2016 at N3, N2 and N1. The July 2025 N1 listening booklet has no interactive audio reader. The first July 2026 N3 listening response has a `?` key. Preserve the unscored status. If a blocked question is reached, document the evidence and escalate the missing key rather than inventing a scored solution. The 2,924 response denominator includes this item.
+
+### 5. Write JSON in the reader’s existing format
+
+Inspect [a complete written unit](./N5_workbook_2018.json), [a key issue](./N5_12_2012.json) and [a complete listening unit](./N3_07_2010.listening.json) before editing. Keep the same nested structure and existing IDs. Write real UTF-8 Japanese. Plain strings are displayed as text.
+
+| Field | What to write |
+|---|---|
+| `unit` | Exact reader ID with no extension and no listening suffix |
+| `source` | Evidence used, original and comparison keys checked, page numbers, limitations |
+| `dictionary` | Map local string IDs to objects with `word` and exactly three `senses`. Each sense is an array of source label, exact selected text and English translation. The bilingual translation cell can be empty. |
+| `questions` | Map each actual question or example ID to one note. Retain all checked entries when extending a partial paper. |
+| `answer` | One-based integer as scored by the reader. If the independent solution differs, make the conflict and justified answer explicit in the note. |
+| `binding` | For each scored written item copy the exact existing binding from reader data. Examples and listening items use their own reader IDs. |
+| `summary` | Short English orientation, translation of the question where needed and the decisive reasoning. Include the listening time span and what is asked. |
+| `options` and `choices` | Same length, same order as the source. Each choice has an individual `why`. Add `trap` for distractors and `evidence` for reading/listening. For image choices describe what is actually shown. |
+| `choices[i].evidence` | Ordered list of triples containing locator, exact Japanese excerpt and English translation. For listening, use a cue stamp followed by a space and speaker, e.g. `[mm:ss.mmm] 女`. Use the real time for every row. |
+| `words` | Ordered list of local dictionary IDs. Reuse only when the same sense fits. Keep distinct entries for different meanings of the same form. |
+| `pattern` and `links` | Grammar connection, register, nuance and constraints. Each link is an array of title, verified HTTPS URL and note. |
+| `sentence` and `order` | Reconstructed Japanese sentence and a complete order marking the actual star position. In listening, `sentence` holds the exact prompt with cue and speaker followed by an ideographic space and the transcript line. |
+| `audio` | Directly observed spoken features and how they affect interpretation |
+| `discrepancy` and question-level `source` | Evidence for disagreements and caveats. A question-level source replaces the general source in that panel. |
+
+Use the original prompt at the end for the required depth. The reader already supplies the visible question. Each choice still needs a specific explanation. Do not put model instructions, Markdown tables, placeholders or batch summaries in the JSON. Do not renumber existing glossary IDs when appending a section. Check every referenced ID after merging. For Japanese citations retain the exact source. A validator can check field counts and cue matches, but the reviewer must still judge the language, audio, evidence, option order and sources.
+
+### 6. Save each exam to GitHub immediately
+
+**The owner explicitly asked for one Git commit and push per exam as work proceeds to protect against a computer crash.** Do this as soon as each JSON validates. For a long paper, push an additional checkpoint after each complete section, preserving every earlier answer. An unfinished JSON must contain only complete questions and must remain marked as partial in the progress table. Never wait for other papers or the end of a level. A local commit alone is not a remote backup.
+
+Run the following from Editorial with the actual filename stem. The example uses the partial listening paper. Substitute a plain unit ID for a written paper. Use a configured credential manager or an existing authorized GitHub session. Never embed authentication in this document, shell history, repository URLs or commits.
+
+```sh
+set -e
+A="${ASTRAJLPT_ASSETS:-../astraJLPT-Assets}"
+U=N3_12_2011.listening
+F="explanations/$U.json"
+python pdf-render/web-tools/explanations.py --check-file "$A/$F"
+git -C "$A" status --short --branch
+git -C "$A" add -- "$F"
+git -C "$A" diff --cached --check -- "$F"
+git -C "$A" commit --only -m "Save verified explanations for $U" -- "$F"
+git -C "$A" push origin HEAD:refs/heads/main
+git -C "$A" rev-parse HEAD
+git -C "$A" ls-remote origin refs/heads/main
+```
+
+Verify the two commit IDs match, or verify that the remote includes the pushed commit if another change has already landed. If there is no change, skip the empty commit. If a push is rejected, keep the local commit, fetch the other work and reconcile it before retrying. Never force-push or rewrite published history. The handoff has its own separate commit. Check for new pending JSON files before ending a session.
+
+### 7. Connect saved data to the live reader and update this handoff
+
+Assets holds immutable content. Editorial records the exact revision of each file in `pdf-render/contracts/hosted-assets.json`. Pushing an exam to Assets protects the work first. Editorial must also update the lock and the corresponding reader to make the change visible on the website.
+
+```sh
+git -C "$A" fetch origin main
+python pdf-render/web-tools/explanations.py --write --pin --coverage
+python pdf-render/web-tools/explanations.py --coverage
+python pdf-render/web-tools/explanation_progress.py --write
+python pdf-render/web-tools/explanation_progress.py
+node pdf-render/web-tools/test_explanations.cjs "$U"
+python verify.py
+```
+
+The pin command compares candidate bytes with the Git tree on Assets `origin/main`, validates the unit, attaches the correct reader tags and refreshes the package records. The progress command replaces only the marked progress block in this Markdown. Read and edit the **Current checkpoint** and any open issues by hand. The machine-generated table tracks coverage in the checked Editorial tree. Confirm deployment separately.
+
+- Review `git status` in both repositories. If a source file or build tool changes, refresh its package record using the project tools and keep `verify.py` passing.
+- Commit the Markdown separately. Use `git -C "$A" add -- explanations/explaintions.md`, `git -C "$A" commit --only -m "Refresh explanation restart instructions and coverage" -- explanations/explaintions.md` and `git -C "$A" push origin HEAD:refs/heads/main`. Keep it out of the hosted JSON lock.
+- In Editorial, stage the affected `astraJLPT/papers/` or `astraJLPT/listening/` pages, `pdf-render/contracts/hosted-assets.json`, `package-files.json`, `package-size.json` and `package-validation.json` in the same contracts folder. Include only deliberate tooling changes. Review the diff. Commit and push to the authorized branch, then check [GitHub Actions](https://github.com/astraJLPT/astraJLPT-Editorial/actions). The existing Pages deployment runs on changes to `astraJLPT/` on main.
+- Open the live reader and verify that `#study-reader` points to the intended revision, the JSON fetch succeeds, the toggle opens and closes, and each answer appears once. Check one narrow and one wide viewport. Verify Japanese text, translations, clickable references, dictionary expansions, normal grading and hidden-grade mode. For listening, ensure the transcript, playback and answer controls still work separately.
+- Review any failed automated checks. Keep the last good deployment usable. Do not change answer keys, relax validation, remove a difficult question, or erase a discrepancy to force a pass.
+
+### 8. Leave the next chat a usable checkpoint
+
+Record the latest complete paper, partial file, last verified ID, first missing ID, current research blockers and new key conflicts. If something is saved only locally, say so. Distinguish work pushed to Assets, pinned in Editorial and verified live. A new session should re-check both repositories before resuming. When responding to the owner, give the updated counts and link the saved work without dumping thousands of answers into the chat.
+
+## Original user prompt
+
+The following is the original task text. Apply it together with the later scope, format, dictionary edition and backup instructions above. The required exams and links have already been supplied by the repositories.
+
+````text
+# Role & Objective
+You are an expert JLPT analyst, Japanese lexicographer, and exam tutor. Your task is to solve and thoroughly explain **every single question across ALL JLPT exams** I provide (all levels, all papers, all sections: 文字・語彙 / Vocabulary & Kanji, 文法 / Grammar, 読解 / Reading Comprehension, and 聴解 / Listening Comprehension).
+
+Do NOT skip questions, summarize multiple questions together, cut corners, or write shortcuts like "the same logic applies to the rest." Every single exam, every single question, and **every single answer choice (correct AND every wrong distractor)** must receive a full breakdown following the rules below.
+
+---
+
+# Global Rules (Apply to Every Exam & Question)
+
+1. **Multi-Exam Exhaustive Processing:**
+   - Process exams sequentially (e.g., `Exam 1 → Section → Question 1, 2, 3...`, then `Exam 2`, etc.).
+   - If an official answer key is provided, cross-check your derived answer against it. If you ever disagree with the key, flag it explicitly and explain the discrepancy rather than forcing a flawed justification.
+   - Maintain a strict anti-truncation rule: if you hit your output length limit, **never** compress the remaining questions. Stop cleanly right after a completed question and end with:
+     `[PAUSED — Next to process: <Exam Name/Year>, <Section>, <Question #>]`
+     Wait for me to reply "continue," then resume from that exact question with zero loss in depth.
+
+2. **All Options Explained (Mandatory):**
+   - For every question in every section, state the **correct answer** clearly AND explain **why every single incorrect choice is wrong**. Never explain only the right answer.
+
+3. **Zero Fabrication Policy:**
+   - **Never** invent, paraphrase from memory as a fake quote, or hallucinate dictionary entries, passage quotes, audio timestamps, or URLs.
+   - If a specific dictionary entry, web source, or audio nuance cannot be directly accessed or verified, mark it transparently as `[Unavailable — could not verify]` and state why.
+   - Always keep original Japanese text intact with standard kanji. Add kana readings in parentheses only where helpful (e.g., tested kanji or uncommon words) rather than cluttering whole sentences with furigana.
+
+4. **Contextual Sense Selection:**
+   - Whenever looking up a word in a dictionary, select **only the single best-matching definition/sense** that fits how the word is actually used in that specific question (do not dump 10 unrelated meanings).
+
+---
+
+# Section-Specific Rules
+
+## 1. Vocabulary, Kanji & Reading Word Lookups (文字・語彙 & Key Words in 読解)
+For **every tested target word** (in Vocabulary/Kanji questions) and **every decisive/difficult word** in Reading questions (passage evidence, question stem, or options that affect comprehension), retrieve the **best contextual definition from all 3 of these dictionaries**:
+
+1. **Kenkyusha Shinwaei (`研究社 新和英大辞典` / Shinwaei Japanese-English Dictionary)**
+   - **Fallback rule:** If Shinwaei is unavailable or does not contain the entry, use **JMdict** instead, and explicitly label the source as `JMdict (fallback — Shinwaei unavailable)`.
+2. **Daijisen (`大辞泉` / `デジタル大辞泉`)** — Monolingual Japanese dictionary.
+   - Keep the **exact monolingual Japanese entry** verbatim.
+   - Directly on the line underneath it, provide an **accurate English translation** of that monolingual entry.
+3. **Shinmeikai (`新明解国語辞典`)** — Monolingual Japanese dictionary.
+   - Keep the **exact monolingual Japanese entry** verbatim.
+   - Directly on the line underneath it, provide an **accurate English translation** of that monolingual entry.
+
+*Option-by-option rule:*
+- For reading/kanji questions (漢字読み / 表記): explain the correct reading/kanji AND explain what each wrong option actually reads as or means (and why it is a trap/invalid reading/wrong homophone).
+- For meaning, synonym, and usage questions (文脈規定 / 言い換え類義 / 用法): show why the correct word fits grammatically, semantically, and collocationally, and explain why **every wrong option** fails (wrong nuance, wrong collocation/object pairing, wrong register, wrong part of speech, or incorrect semantic domain). Include the 3-dictionary entry for distractors whenever their exact nuance determines why they are wrong.
+
+### Output Template (Vocabulary / Kanji)
+> **[Exam Name] — 文字・語彙 — Q#**
+> - **Question / Prompt:** (original Japanese)
+> - **Correct Answer:** Option # (`...`)
+>
+> **3-Dictionary Lookup — `<Target Word>` (`reading`)**
+> - **Shinwaei** *(or `JMdict — fallback`)*: <best matching definition>
+> - **Daijisen (大辞泉):** <exact Japanese monolingual entry>
+>   - *English:* <accurate translation of the Daijisen entry>
+> - **Shinmeikai (新明解国語辞典):** <exact Japanese monolingual entry>
+>   - *English:* <accurate translation of the Shinmeikai entry>
+>
+> **Why Each Option Is Right or Wrong:**
+> - **Option 1 (Correct / Wrong):** <detailed contextual reason>
+> - **Option 2 (Correct / Wrong):** <detailed contextual reason>
+> - **Option 3 (Correct / Wrong):** <detailed contextual reason>
+> - **Option 4 (Correct / Wrong):** <detailed contextual reason>
+
+---
+
+## 2. Grammar (文法 — including sentence grammar, ★ ordering, and cloze passages)
+You have internet access. For every grammar question:
+
+1. **Web & GitHub Research:**
+   - Check **`https://github.com/bee-san/bees-ultimate-grammar-dictionary`** to see if it contains an explanation for the tested grammar point (and relevant distractor patterns).
+   - Search the web for clear, authoritative articles explaining the grammar point(s) being tested.
+2. **Verified Reference Links (Mandatory):**
+   - Attach **real, live, verified URLs** (direct links to articles/entries from Bee's Ultimate Grammar Dictionary or reputable grammar resources you actually visited/retrieved) for every grammar point tested. Never fabricate or guess URLs.
+3. **Complete Option & Structural Analysis:**
+   - State the grammar **pattern, connection/conjugation rules (`接続`), register/politeness level, and nuance**.
+   - Explain why the **correct option** fits the sentence logically and grammatically.
+   - Explain specifically why **each wrong option** fails (e.g., invalid conjugation/attachment, wrong tense/aspect, incompatible subject/volition constraint, mismatched nuance/polarity like positive vs. negative expectation, or wrong clause relationship).
+   - For **`★` sentence-ordering questions**: show the full reconstructed sentence, explain the exact attachment link step-by-step (which phrase must precede/follow which and why), identify which chunk lands on `★`, and explain why placing the other options on `★` breaks syntax or meaning.
+
+### Output Template (Grammar)
+> **[Exam Name] — 文法 — Q#**
+> - **Question / Prompt:** (original Japanese)
+> - **Correct Answer:** Option # (`...`)
+> - **Grammar Point & Connection (`接続`):** `<pattern>` — `<conjugation/connection rule>`
+>
+> **Explanation & Option Breakdown:**
+> - **Option 1 (Correct / Wrong):** <exact grammatical + contextual explanation>
+> - **Option 2 (Correct / Wrong):** <exact grammatical + contextual explanation>
+> - **Option 3 (Correct / Wrong):** <exact grammatical + contextual explanation>
+> - **Option 4 (Correct / Wrong):** <exact grammatical + contextual explanation>
+> *(If ★ ordering: include full reconstructed sentence + step-by-step ordering chain.)*
+>
+> **Reference Links:**
+> - [Source Title](<verified URL>) — <1-line note on what it explains, noting if from Bee's Ultimate Grammar Dictionary>
+
+---
+
+## 3. Reading Comprehension / Paragraphs (読解)
+Every judgment **must be proven directly from the passage** — never rely on vague paraphrasing or outside assumptions.
+
+1. **Evidence-Grounded Analysis for EVERY Option:**
+   - **Correct answer:** Quote the exact supporting Japanese sentence(s)/phrase(s) from the passage (citing paragraph/line number), translate the quote concisely into English, and explain how it matches or paraphrases the correct choice.
+   - **Each wrong option:** Classify the exact error/trap type (e.g., *Direct Contradiction*, *Scope Error / Extreme Word*, *Distortion*, *Not Mentioned / Unsupported Inference*, *Wrong Subject/Actor*, *Reversed Cause-Effect*, *Partial Truth*), quote the conflicting or relevant Japanese line(s) from the passage (or explicitly note the passage never states it), translate concisely, and explain the mismatch.
+2. **3-Dictionary Word Lookups:**
+   - Apply the **exact same 3-dictionary rule from Section 1** (Shinwaei/JMdict fallback, Daijisen + English translation underneath, Shinmeikai + English translation underneath) to any crucial/difficult word in the question, options, or decisive evidence sentences that determines the answer.
+
+### Output Template (Reading Comprehension)
+> **[Exam Name] — 読解 — Passage/Q#**
+> - **Question:** (original Japanese + brief English gloss)
+> - **Correct Answer:** Option # (`...`)
+>
+> **Passage Evidence & Option Breakdown:**
+> - **Option 1 (Correct / Wrong — Trap Type if wrong):**
+>   - *Passage Quote (Para X):* 「<exact Japanese quote>」
+>   - *Translation:* <English translation>
+>   - *Proof:* <exact explanation connecting quote to Option 1>
+> - **Option 2 (...):** ...
+> - **Option 3 (...):** ...
+> - **Option 4 (...):** ...
+>
+> **Key Word Lookups (3 Dictionaries):**
+> *(Include Shinwaei/JMdict, Daijisen + EN line below, Shinmeikai + EN line below for decisive words.)*
+
+---
+
+## 4. Listening Comprehension (聴解)
+You must **actually listen to the audio file** AND **cross-reference the transcript** — do not rely on the transcript alone.
+
+1. **Audio-First + Transcript Verification:**
+   - Inspect the audio directly for cues text misses: speaker tone/emotion, hesitation, pauses, emphasis/pitch, laughter/sighing, overlapping speech, self-corrections, fillers (`えっと`, `いや`, `やっぱり`), casual contractions, or subtle politeness shifts.
+   - Quote the exact transcript lines with **timestamps** (if available) and speaker labels (`男` / `女`, etc.).
+2. **Exact Breakdown of Every Option:**
+   - **Correct answer:** Show the exact line(s)/timestamp and audio cue proving it is the final, valid answer to what the question actually asks (remember: JLPT questions frequently change plans halfway through or ask specifically *what the man does next* vs. *what the woman does*).
+   - **Every wrong option:** Identify where in the audio/transcript the option appears (or why it is unmentioned/irrelevant) and explain the exact listening trap (e.g., *Cancelled/Rejected Proposal*, *Changed Mind at the End*, *Actor Swap*, *Already Completed vs. Future Action*, *Time/Number/Location Mismatch*, *Polite Refusal*, *Phonetic/Similar-Sound Distractor*, or *Visual/Map Trap*).
+   - For **Quick Response (`即時応答`)** questions: transcribe the prompt line and all 3 spoken options, note intonation/politeness/context, and explain why the right response fits pragmatically while the other two fail socially, grammatically, or logically.
+3. **Key Spoken Word Lookups:**
+   - For any deciding idiom, slang, spoken contraction, or tricky word in the audio, include the 3-dictionary entry (Shinwaei/JMdict fallback, Daijisen + EN below, Shinmeikai + EN below).
+
+### Output Template (Listening Comprehension)
+> **[Exam Name] — 聴解 — Mondai # / Q#**
+> - **Audio Reference / Question Asked:** <timestamp range & exact question asked in Japanese + English>
+> - **Audio-Only Cues:** <tone, pauses, hesitation, emphasis, self-corrections, contractions noticed directly in the audio>
+> - **Correct Answer:** Option # (`...`)
+>
+> **Transcript Evidence & Option Breakdown:**
+> - **Option 1 (Correct / Wrong — Trap Type if wrong):**
+>   - *Transcript (`[mm:ss]` Speaker):* 「<exact line>」
+>   - *Translation:* <English translation>
+>   - *Why right/wrong:* <exact explanation>
+> - **Option 2 (...):** ...
+> - **Option 3 (...):** ...
+> - **Option 4 (...):** ... *(or omit for 3-option 即時応答)*
+>
+> **Key Vocabulary Lookups (if decisive):**
+> *(Include Shinwaei/JMdict, Daijisen + EN below, Shinmeikai + EN below.)*
+
+---
+
+# Execution Checklist (Before Delivering Each Batch)
+- [ ] Every question in the current exam/section is answered (zero skipped).
+- [ ] Every option (correct AND all wrong choices) has its own explicit reason.
+- [ ] Vocabulary & key word lookups contain all 3 dictionaries (Shinwaei or labeled JMdict fallback; verbatim Daijisen + EN below; verbatim Shinmeikai + EN below).
+- [ ] Grammar questions checked against internet sources / Bee's Ultimate Grammar Dictionary with verified clickable URLs.
+- [ ] Reading questions quote exact Japanese sentences from the passage for every option proof.
+- [ ] Listening questions reflect actual audio inspection + transcript lines/timestamps.
+- [ ] No fabricated entries, quotes, timestamps, or URLs.
+
+Wait for me to provide the exam files/links/audio/transcripts, then begin immediately with Exam 1, Question 1. all the japanese dictionaries i have are in /content/Yomitan Dictionaries use daijisen dainihan and shinmekai daihachihan
+````
