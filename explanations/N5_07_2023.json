@@ -1,0 +1,5022 @@
+{
+  "unit": "N5_07_2023",
+  "source": "Checked against the astraJLPT editorial key. An official key is [Unavailable — could not verify]. The supplied 13-page restored paper contains no answer grid.",
+  "dictionary": {
+    "10": {
+      "word": "新聞（しんぶん）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a newspaper",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "社会の出来事の報道や論評を、広い読者を対象に伝達するための定期刊行物。",
+          "A periodical conveying news and commentary on events in society to a wide readership."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "社会の新しい出来事を△速く（解説や批判などを加えて）報道する定期刊行物。",
+          "A periodical reporting recent events promptly or with explanation and criticism."
+        ]
+      ]
+    },
+    "106": {
+      "word": "水（みず）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "water",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "水素と酸素との化合物。純粋なものは無色・無味・無臭で、常温で液体。",
+          "A compound of hydrogen and oxygen. Pure water is colorless, tasteless, odorless and liquid at room temperature."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "泉からわき 川を流れ 海にたたえられたり 雨となって降って来たり する、冷たい液体。化学的には、水素と酸素の化合物としてとらえられる。",
+          "The cool liquid that wells up in springs, flows in rivers, fills seas and falls as rain. Chemically a compound of hydrogen and oxygen."
+        ]
+      ]
+    },
+    "108": {
+      "word": "万（まん）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "ten thousand",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "1000の10倍。",
+          "Ten times a thousand."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "千の十倍を表わす数詞。十の四乗に等しい。",
+          "The numeral for ten times one thousand, equal to ten to the fourth power."
+        ]
+      ]
+    },
+    "109": {
+      "word": "左（ひだり）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "(the) left",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "東に向いたとき北にあたる方。",
+          "The side facing north when one faces east."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "アナログ時計の文字盤に向かった時に、七時から十一時までの表示のある側。",
+          "When facing an analog clock, the side bearing the numbers seven through eleven."
+        ]
+      ]
+    },
+    "11": {
+      "word": "安い（やすい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版 〈廉い〉",
+          "inexpensive",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "他に比べて、また普通より値段が低い。安価である。",
+          "Priced lower than alternatives or the usual level. Inexpensive."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "何かに要する費用が思っていたよりも少なくてすむ様子だ。",
+          "Describes something costing less than expected."
+        ]
+      ]
+    },
+    "117": {
+      "word": "雨（あめ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "rain",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "大気中の水蒸気が冷えて雲ができ、雲の中で成長した水滴が地上に落ちてくる現象。また、その水滴。",
+          "The phenomenon in which atmospheric water vapor cools to form clouds and droplets grow inside them and fall to earth. Also the droplets."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "空間的・時間的にある範囲にわたって、空から水滴が降ってくる現象。また、その水滴。",
+          "Water droplets falling from the sky over a certain area and period, or those droplets themselves."
+        ]
+      ]
+    },
+    "122": {
+      "word": "枚（まい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版 〈-枚〉",
+          "something thin and flat",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "紙・板・皿などの薄く平たいものを数えるのに用いる。",
+          "Used to count thin, flat things such as paper, boards and plates."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "紙・板など、平たいもの。",
+          "Flat things such as paper and boards."
+        ]
+      ]
+    },
+    "124": {
+      "word": "匹（ひき）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版 〈-匹〉",
+          "2匹のリス　two squirrels",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版 〈ひき〉",
+          "動物・鳥・昆虫・魚などを数えるのに用いる。",
+          "Used to count animals, birds, insects, fish and similar creatures."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "ひろく動物をかぞえる語。",
+          "A counter for animals in general."
+        ]
+      ]
+    },
+    "125": {
+      "word": "寒い（さむい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "cold",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "温度の低さを不快に感じる。また、そう感じるほど温度が低い。",
+          "To feel uncomfortably cold, or to be cold enough to make someone feel that way."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "気温が低くて、快適に過ごすことが出来ない状態だ。",
+          "So cold that one cannot feel comfortable."
+        ]
+      ]
+    },
+    "129": {
+      "word": "太い（ふとい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "thick",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "棒状のものの径が大きい。周囲が大きい。",
+          "Having a large diameter or circumference, as of a rod."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "棒状のものの（すべての）側面の幅、また、線状・帯状のものの幅が、△比較の対象とする（一般に予測される）ものより広い様子だ。",
+          "Having broader sides in a rod-shaped object or greater width in a line or strip than the comparison case or usual expectation."
+        ]
+      ]
+    },
+    "131": {
+      "word": "時計（とけい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a timepiece",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "時刻を知り、また時間を計るのに使う器機。",
+          "An instrument for telling the time or measuring time."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "ぜんまいの弾力・電気などによって、時刻を示し、時間を計る器械。",
+          "A device using spring tension, electricity or the like to show and measure time."
+        ]
+      ]
+    },
+    "141": {
+      "word": "帰る（かえる）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "return",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "自分の家や、もといた場所に戻る。",
+          "To return home or to a previous location."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "（一時的に）他の△所（人の手）に移動していたものが、再びもとあった所や本来の所有者の所に移動する。",
+          "For someone or something temporarily elsewhere or in other hands to return to the original location or rightful owner."
+        ]
+      ]
+    },
+    "142": {
+      "word": "始まる（はじまる）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "begin; start",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "物事が行っていない状態から行う状態になる。行われだす。",
+          "For an activity to pass from inactivity to taking place. To begin."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "その時点からそれまでとは異なる新たな△行動が行なわれる（状態に移る）。",
+          "A new action or state different from what preceded it begins at that point."
+        ]
+      ]
+    },
+    "148": {
+      "word": "両親（りょうしん）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "(one's) parents",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "父親と母親。ふたおや。",
+          "Father and mother. Both parents."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "（その人を生み、育てた）父と母。",
+          "The father and mother who bore and raised a person."
+        ]
+      ]
+    },
+    "160": {
+      "word": "美味しい（おいしい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版 〈おいしい〉",
+          "delicious",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "食べ物の味がよい。",
+          "The food tastes good."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "「うまい㊀」の意のやや上品な表現。",
+          "A slightly more refined way to say うまい in the sense of delicious."
+        ]
+      ]
+    },
+    "163": {
+      "word": "午前（ごぜん）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "the morning",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "夜中の零時から正午までの間。",
+          "The interval from midnight to noon."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "真夜中の零時から正午までの間。",
+          "The interval between midnight and midday."
+        ]
+      ]
+    },
+    "164": {
+      "word": "午後（ごご）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "the afternoon",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "正午から夜の12時までの時間。",
+          "The time from noon to midnight."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "正午から夜の十二時までの間。",
+          "Between noon and midnight."
+        ]
+      ]
+    },
+    "166": {
+      "word": "授業（じゅぎょう）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a lesson",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "学校などで、学問や技芸を教え授けること。",
+          "Teaching academic subjects, techniques or arts at school or similar places."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "学業・技術を教え授けること。",
+          "Teaching academic subjects or skills."
+        ]
+      ]
+    },
+    "167": {
+      "word": "もう",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "another",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "現にある事物・状態などに、同じものを付け加える気持ちを表す語。さらに。",
+          "A word expressing the addition of something of the same kind to what is already there. Further."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "現在の状態にさらに同種のものを加える（必要がある）様子。",
+          "Describes adding, or needing to add, another of the same kind to an existing situation."
+        ]
+      ]
+    },
+    "169": {
+      "word": "教える（おしえる）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "teach",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "知識・学問・技能などを相手に身につけさせるよう導く。",
+          "To guide someone in gaining knowledge, education or skills."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "分かりやすく説明し、それを身に付けさせる。",
+          "To explain clearly so that someone acquires the knowledge or skill."
+        ]
+      ]
+    },
+    "17": {
+      "word": "円（えん）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a yen",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "日本の通貨単位。1円は100銭。",
+          "The Japanese currency unit. One yen is one hundred sen."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "明治以降の通貨の単位。銭の百倍。",
+          "A monetary unit dating from the Meiji era, equivalent to one hundred sen."
+        ]
+      ]
+    },
+    "170": {
+      "word": "習う（ならう）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "learn; be taught",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "知識や技術などの教えを受ける。教わる。学ぶ。",
+          "To receive instruction in knowledge or skills. To be taught. To learn."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "教わる。",
+          "To be taught."
+        ]
+      ]
+    },
+    "179": {
+      "word": "父（ちち）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "one's [a] father",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "両親のうちの男親のほう。ちちおや。実父・継父・養父ともにいう。",
+          "The male parent, including a biological father, stepfather or adoptive father."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "その人の男親。",
+          "The person’s male parent."
+        ]
+      ]
+    },
+    "180": {
+      "word": "天気（てんき）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "the weather",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "ある場所の、ある時刻の気象状態。気温・湿度・風・雲量などを総合した状態。",
+          "The atmospheric conditions at a given place and time, taking temperature, humidity, wind, cloud cover and other factors together."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "その時どきの、晴雨・気温・風のぐあいなどの状態。",
+          "Conditions at a given time, such as sunshine or rain, temperature and wind."
+        ]
+      ]
+    },
+    "188": {
+      "word": "土曜日（どようび）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "Saturday",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版 〈土曜〉",
+          "週の第7日。金曜の次の日。1週の最終の日。土曜日。",
+          "The seventh day of the week, following Friday. The last day in this reckoning. Saturday."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版 〈土曜〉",
+          "一週の第七日。金曜の次、日曜の前。土曜日②。",
+          "The seventh day of the week, after Friday and before Sunday. Saturday."
+        ]
+      ]
+    },
+    "189": {
+      "word": "四時（よじ）",
+      "senses": [
+        [
+          "JMdict (fallback — Shinwaei unavailable)",
+          "four o'clock",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "[Unavailable — could not verify]",
+          "No entry for 四時 read よじ was found. See 四 and 時 below."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "[Unavailable — could not verify]",
+          "No standalone よじ meaning four o’clock was found."
+        ]
+      ]
+    },
+    "19": {
+      "word": "来る（くる）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "come",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "こちらに近づいたり着いたりする。接近・到着する。訪れる。",
+          "To approach or arrive here. To come on a visit."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "何かが空間的・時間的に、自分の居る方へ△向かって近づく（移動して、そこに現在見られる）。",
+          "Something approaches the speaker in space or time, or moves toward them and is now present."
+        ]
+      ]
+    },
+    "190": {
+      "word": "四（よ）",
+      "senses": [
+        [
+          "JMdict (fallback — Shinwaei unavailable)",
+          "four",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "し。よっつ。よつ。多く、名詞の上に付いて用いる。",
+          "Four. Often placed before a noun."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "「四(シ)」の意の和語的表現。",
+          "The native Japanese equivalent of 四, read し."
+        ]
+      ]
+    },
+    "191": {
+      "word": "時（じ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "o'clock",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "助数詞。時刻を表すのに用いる。",
+          "A counter used to indicate clock time."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "[Unavailable — could not verify]",
+          "The entry for じ contains no separate clock-hour definition in this index."
+        ]
+      ]
+    },
+    "192": {
+      "word": "タクシー",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a taxi; a cab",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "貸し切りの形で旅客を運送する、営業用の乗用自動車。タキシー。",
+          "A commercial passenger car hired privately to carry passengers. Also タキシー."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "貸切自動車。",
+          "A car for private hire."
+        ]
+      ]
+    },
+    "193": {
+      "word": "大きい（おおきい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版 〈大きい, 大きな〉",
+          "big; large",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "ある物の形・容積・面積などが、広い空間・場所を占めている。",
+          "An object occupies considerable space in shape, volume or area."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "問題となるものが比較される他方を包み込んだ（とみなされる）状態になり、なおかつ余りがあると想定できる様子だ。",
+          "Large enough in comparison to be thought of as enclosing the other thing with room to spare."
+        ]
+      ]
+    },
+    "194": {
+      "word": "友達（ともだち）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a friend",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "互いに心を許し合って、対等に交わっている人。",
+          "Someone with whom one shares mutual trust and associates as an equal."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "一緒に何かをしたり 遊んだり して、気持の通い合っている人。友人。",
+          "Someone with whom one shares a bond through activities or play together. A friend."
+        ]
+      ]
+    },
+    "196": {
+      "word": "来年（らいねん）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "next year",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "今年の次の年。明年。来歳。",
+          "The year following the present one. Next year."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "ことしの次の年。",
+          "The year after this year."
+        ]
+      ]
+    },
+    "197": {
+      "word": "店（みせ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a store",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "商品を陳列して売る場所。商店。たな。",
+          "A place where goods are displayed and sold. A shop."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "商品を並べるなどして商売をする所。商店。",
+          "A place where one does business by displaying merchandise and the like. A shop."
+        ]
+      ]
+    },
+    "198": {
+      "word": "冷たい（つめたい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "cold",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "温度が低く感じられる。",
+          "Felt to be low in temperature."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "雪や氷に触ったときのように、そのものに触れて、刺すような痛みが感じられたり 皮膚の感覚が失われるように感じられたり する様子だ。",
+          "Describes a sensation on touching something like ice or snow, with a stinging pain or apparent loss of feeling in the skin."
+        ]
+      ]
+    },
+    "206": {
+      "word": "眼鏡（めがね）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "《a pair of》 glasses",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "近視・遠視・乱視などの視力を調整したり、強い光線から目を保護したりするために用いる、凹レンズ・凸レンズ・着色ガラスなどを使った器具。",
+          "A device using concave or convex lenses, tinted glass or the like to correct nearsightedness, farsightedness or astigmatism, or protect the eyes from intense light."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "目の悪い人がレンズなどを使って、△物が正しく見えるようにする（目を保護する）ために、目に当てるもの。がんきょう。",
+          "Something worn over the eyes using lenses or similar materials to let a person with poor sight see clearly or to protect the eyes. Also がんきょう."
+        ]
+      ]
+    },
+    "207": {
+      "word": "掛ける（かける）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "めがね[マスク]をかける　put on ┏one's eyeglasses [a gauze mask]",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "ひっかけて留める。",
+          "To secure something by hooking it in place."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "△何かで支え（一部分を固定するようにして）、高所から落ちないようにする。",
+          "To support something or secure part of it so it will not fall from a height."
+        ]
+      ]
+    },
+    "208": {
+      "word": "履く（はく）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "put on",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "履物を足につける。",
+          "To put footwear on one’s feet."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "足を保護する物を足先につける。",
+          "To put something on the feet to protect them."
+        ]
+      ]
+    },
+    "210": {
+      "word": "被る（かぶる）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "put on the head",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "頭や顔などにそれを覆うものを載せる。",
+          "To place something over the head or face to cover it."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "顔・頭をおおう。",
+          "To cover the face or head."
+        ]
+      ]
+    },
+    "216": {
+      "word": "磨く（みがく）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "brush [clean] 《one's teeth》",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "こすって汚れをとったり、つやを出したりする。",
+          "To rub to remove dirt or produce a shine."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "何かで こすって汚れを取り、表面を滑らかにしたり つやを出したり する。",
+          "To rub with something to remove dirt and smooth or polish the surface."
+        ]
+      ]
+    },
+    "22": {
+      "word": "アパート",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "an apartment ┏house [building]",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "1棟の建物をいくつかの独立した住居に仕切ったもの。また、その個々の住居。",
+          "A building divided into several self-contained homes, or any individual home in it."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "（共通の出入口がある）現代風の（二階以上ある）棟割長屋。",
+          "A modern version of partitioned row housing, typically with a common entrance and at least two stories."
+        ]
+      ]
+    },
+    "228": {
+      "word": "働く（はたらく）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "work",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "仕事をする。労働する。特に、職業として、あるいは生計を維持するために、一定の職に就く。",
+          "To work or labor. In particular, to hold a job professionally or to earn a living."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "からだ・頭を使って、仕事をする。",
+          "To do work using one’s body or mind."
+        ]
+      ]
+    },
+    "234": {
+      "word": "見せる（みせる）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "show",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "見えるようにする。人にわかるように示す。",
+          "To make visible. To demonstrate so someone can understand."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "△隠すことなく（隠しきれずに）見える状態にする。",
+          "To make visible without concealing, or through being unable to conceal fully."
+        ]
+      ]
+    },
+    "235": {
+      "word": "間違える（まちがえる）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "make a mistake",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "しそこなう。失敗する。しくじる。まちがう。",
+          "To do something incorrectly, fail, blunder or make a mistake."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "まちがいをする。",
+          "To make a mistake."
+        ]
+      ]
+    },
+    "236": {
+      "word": "勉強（べんきょう）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "study",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "学問や技芸などを学ぶこと。",
+          "Learning an academic subject, art or skill."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "物事についての知識や見識を深めたり 特定の資格を取得したり するために、今まで持っていなかった、学力・能力や技術を身につけること。",
+          "Acquiring academic ability, capabilities or skills one previously lacked to deepen knowledge or understanding or to obtain a qualification."
+        ]
+      ]
+    },
+    "240": {
+      "word": "買う（かう）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "buy; purchase",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "代金を払って自分の所有とする。",
+          "To make something one’s own by paying the price."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "△ほしい（価値があると認められる）物を、代金を払って自分の物とする。",
+          "To acquire something wanted or considered valuable by paying for it."
+        ]
+      ]
+    },
+    "249": {
+      "word": "家（うち）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "one's house",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "建物としての家。家屋。",
+          "A house as a building. A dwelling."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "自分の住む家。",
+          "The house in which one lives."
+        ]
+      ]
+    },
+    "260": {
+      "word": "出る（でる）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "go [step] out",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "そこから外へ行く。",
+          "To go outside from a place."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "境や限界を△越える（越えて外へ行く）。",
+          "To cross a boundary or limit, going beyond it to the outside."
+        ]
+      ]
+    },
+    "267": {
+      "word": "まで",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版 〈-迄〉",
+          "until…",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "動作・事柄の及ぶ距離的、時間的な限度・範囲・到達点を表す。",
+          "Indicates the distance or time limit, range or endpoint of an action or matter."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版 〈迄〉",
+          "「から」と照応して、動作が行なわれたり 作用が生じたり する時間や空間の範囲を表わす。",
+          "Paired with から, indicates the span of time or space in which an action or process occurs."
+        ]
+      ]
+    },
+    "269": {
+      "word": "また",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版 〈又〉",
+          "again",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版 〈又〉",
+          "前にあったことがもう一度繰り返されるさま。ふたたび。",
+          "Something that happened before is repeated once more. Again."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版 〈又〉",
+          "同じような状況が少し間を置いて繰り返されることを表わす。",
+          "A similar situation recurs after a short interval."
+        ]
+      ]
+    },
+    "270": {
+      "word": "笑う（わらう）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "laugh",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "喜び・うれしさ・おかしさ・照れくささなどの気持ちから、顔の表情をくずす。また、そうした気持ちで声を立てる。",
+          "To relax one’s expression through joy, happiness, amusement or embarrassment, or give voice to those feelings."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "うれしさ・おかしさなどをおさえきれず、目を細めたり 口許(モト)をゆるめたり 時には声を上げたり してその気持を表わす。",
+          "To express irrepressible delight or amusement by narrowing the eyes, relaxing the mouth and sometimes laughing aloud."
+        ]
+      ]
+    },
+    "274": {
+      "word": "来週（らいしゅう）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "next week",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "今週の次の週。次週。",
+          "The week after this one. Next week."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "今週の次の週。",
+          "The week after this week."
+        ]
+      ]
+    },
+    "276": {
+      "word": "スーパー",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a supermarket",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "「スーパーマーケット」または「スーパーストア」の略。",
+          "An abbreviation for supermarket or superstore."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版 〈スーパーマーケット〉",
+          "食料品を中心とする日用品を普通の小売店よりは安い値段で売るセルフサービス スタイルの、比較的広い店。スーパーストア⑥。",
+          "A relatively large self-service shop selling everyday goods, especially food, at lower prices than ordinary retail stores. Also called a superstore."
+        ]
+      ]
+    },
+    "277": {
+      "word": "使う（つかう）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "use",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "物などをある目的のために用いる。道具・材料などを役立たせる。使用する。利用する。",
+          "To employ something for a purpose. To make use of tools or materials."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "ある事のために、それを△材料（道具・手段）として役に立てる。",
+          "To put something to use as material, a tool or a means for a purpose."
+        ]
+      ]
+    },
+    "278": {
+      "word": "遊びに来る（あそびにくる）",
+      "senses": [
+        [
+          "JMdict (fallback — Shinwaei unavailable)",
+          "to visit",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "[Unavailable — could not verify]",
+          "No separate entry for the full expression was found. 来る carries the direction of movement."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "[Unavailable — could not verify]",
+          "The index has no standalone definition for this whole phrase. See 来る for the motion toward the narrator."
+        ]
+      ]
+    },
+    "281": {
+      "word": "火曜日（かようび）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "Tuesday",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版 〈火曜〉",
+          "週の第3日。月曜の次の日。火曜日。",
+          "The third day of the week in this reckoning. The day after Monday. Tuesday."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版 〈火曜〉",
+          "一週の第三日。月曜の次、水曜の前。火曜日②。",
+          "The third day of the week, following Monday and preceding Wednesday. Tuesday."
+        ]
+      ]
+    },
+    "288": {
+      "word": "会社（かいしゃ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a company",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "会社法に基づいて設立された法人。",
+          "A corporation established under the Companies Act."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "営利事業を共同の目的として作った社団法人。",
+          "An incorporated association formed for a common business purpose of making a profit."
+        ]
+      ]
+    },
+    "301": {
+      "word": "テーブル",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a table",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "卓。食卓。",
+          "A table. A dining table."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "いすに掛けた人が△食事（向かい合って話）をしたり 物を載せておいたり するのに用いる、足のある台。",
+          "A stand with legs on which seated people place things, eat or talk face to face."
+        ]
+      ]
+    },
+    "302": {
+      "word": "売る（うる）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "sell",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "代金と引き換えに品物や権利などを相手に渡す。",
+          "To transfer goods, rights or the like to someone in return for payment."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "代金と引換えに（物や権利などを）人に渡す。",
+          "To hand things or rights over to someone in exchange for payment."
+        ]
+      ]
+    },
+    "314": {
+      "word": "母（はは）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a mother",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "親のうち、女性のほう。実母・義母・継母の総称。",
+          "The female parent. A general term covering biological mothers, mothers by marriage or adoption and stepmothers."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "その人の女親。",
+          "One’s female parent."
+        ]
+      ]
+    },
+    "315": {
+      "word": "兄（あに）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "an ┏elder [*older] brother",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "きょうだいのうち、年上の男。",
+          "An older male sibling."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "（自分と）親が同じ、年上の男性。",
+          "An older male with the same parent or parents as oneself."
+        ]
+      ]
+    },
+    "317": {
+      "word": "姉（あね）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "an ┏elder [*older] sister",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "きょうだいのうち、年上の女。",
+          "An older female sibling."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "（自分と）親が同じ、年上の女性。",
+          "An older female with the same parent or parents as oneself."
+        ]
+      ]
+    },
+    "32": {
+      "word": "食べる（たべる）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "eat",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "食物をかんで、のみこむ。",
+          "To chew food and swallow it."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "（日常的な行為として）食物をとる。",
+          "To take food as an everyday activity."
+        ]
+      ]
+    },
+    "33": {
+      "word": "洗う（あらう）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "wash",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "水などを使って汚れを取り去る。",
+          "To remove dirt with water or the like."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "水・湯や薬品をそそいだり それらの中ですすいだり などして、汚れやあぶらなどを落とす。",
+          "To remove dirt or grease by pouring or rinsing with water, hot water or chemicals."
+        ]
+      ]
+    },
+    "337": {
+      "word": "直ぐ（すぐ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "at once; immediately",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "時間をおかないさま。ただちに。",
+          "Without allowing time to pass. Immediately."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "何かがあってから時間を置かずに次の事が行なわれる様子。",
+          "The next thing happens with no time gap after something has occurred."
+        ]
+      ]
+    },
+    "341": {
+      "word": "掛かる（かかる）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "take; 〔金が〕 cost",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "時間・費用・労力などが必要とされる。費やされる。要する。",
+          "Time, money or effort is required or expended. To take or require."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "それだけの△時間（費用・手間）が必要とされる。",
+          "That amount of time, expense or effort is required."
+        ]
+      ]
+    },
+    "342": {
+      "word": "時間（じかん）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "(the) time",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "ある時刻と他の時刻との間の長さ。ある長さをもつ時。",
+          "The length of the interval between two times. A duration."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "「時間㊀」の中で何かが始まった時点から終わる時点に至るまでの、限られた範囲。また、その長さ。",
+          "A limited interval of time from when something starts until it finishes, or its length."
+        ]
+      ]
+    },
+    "346": {
+      "word": "五千円（ごせんえん）",
+      "senses": [
+        [
+          "JMdict (fallback — Shinwaei unavailable)",
+          "[Unavailable — could not verify] Neither the supplied Shinwaei nor JMdict index has this exact price as a separate headword. Its three components follow.",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "[Unavailable — could not verify]",
+          "No standalone price entry in 大辞泉. Read the numeral, multiplier and currency in sequence below."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "[Unavailable — could not verify]",
+          "No independent headword for this amount in 新明解. The components are indexed separately."
+        ]
+      ]
+    },
+    "347": {
+      "word": "五（ご）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "five",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "数の名。4の次、6の前の数。いつつ。いつ。",
+          "The number after four and before six. Five."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "四に一を加えた数を表わす基数詞。",
+          "The cardinal numeral representing the result of adding one to four."
+        ]
+      ]
+    },
+    "348": {
+      "word": "千（せん）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a thousand",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "100の10倍。10の3乗。",
+          "Ten times a hundred. Ten cubed."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "百の十倍を表わす数詞。",
+          "The numeral for ten times one hundred."
+        ]
+      ]
+    },
+    "349": {
+      "word": "何か月（なんかげつ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版 〈何箇月〉",
+          "how many months",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "[Unavailable — could not verify]",
+          "No separate entry for the full question word was found. See 何 and か月 below."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "[Unavailable — could not verify]",
+          "This compound is not separately indexed here. Its two parts follow."
+        ]
+      ]
+    },
+    "350": {
+      "word": "何（なん）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版 〈何箇月〉",
+          "how many months",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "名詞または名詞に準じる語に付いて、数量・程度などが疑問または不定であることを表す。",
+          "Attaches to a noun or noun-like expression to indicate an unknown or unspecified quantity or degree."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "数が不定であることを表わす。",
+          "Indicates that the number is unspecified."
+        ]
+      ]
+    },
+    "351": {
+      "word": "か月（かげつ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版 〈-箇月〉",
+          "《…》 months",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "助数詞。月数を数えるのに用いる。",
+          "A counter used to count months."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版 〈箇月〉",
+          "月の数をかぞえるのに用いる語。",
+          "A word used for counting months."
+        ]
+      ]
+    },
+    "352": {
+      "word": "電話（でんわ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "telephone [phone, call, ring] sb",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "電話機を用いて通話すること。",
+          "Conversing by telephone."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "電話機を通して話をすること。また、その話。",
+          "Speaking over the telephone, or the conversation itself."
+        ]
+      ]
+    },
+    "353": {
+      "word": "金曜日（きんようび）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "Friday",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版 〈金曜〉",
+          "週の第6日。木曜の次の日。金曜日。",
+          "The sixth day of the week in this reckoning. The day following Thursday. Friday."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版 〈金曜〉",
+          "一週の第六日。木曜の次、土曜の前。金曜日③。",
+          "The sixth day of the week, after Thursday and before Saturday. Friday."
+        ]
+      ]
+    },
+    "354": {
+      "word": "右（みぎ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "the right",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "東に向いたとき南にあたる方。",
+          "The side that points south when one faces east."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "アナログ時計の文字盤に向かった時に、一時から五時までの表示のある側。",
+          "The side where the numerals one through five appear when facing an analog clock."
+        ]
+      ]
+    },
+    "355": {
+      "word": "親分（おやぶん）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a boss",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "侠客きょうかく・ばくち打ちなどの仲間で、頭かしらとして頂く人。",
+          "A person recognized as chief by a group such as gamblers or traditional gang members."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "部下の生殺与奪の権を握る、グループ・閥などの長。ボス。",
+          "The head of a group or faction who holds power over the lives of subordinates. A boss."
+        ]
+      ]
+    },
+    "356": {
+      "word": "バス",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a bus",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "大型の乗り合い自動車。多数の人を一定の路線・運賃で運ぶ。",
+          "A large shared passenger vehicle carrying many people along a set route for a set fare."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "数十人乗れるように座席を配置した、大型の乗合自動車。",
+          "A large shared passenger vehicle with seating arranged to accommodate several dozen people."
+        ]
+      ]
+    },
+    "357": {
+      "word": "吸う（すう）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "たばこを吸う　smoke",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "気体や液体を、口や鼻からからだの中に引き入れる。",
+          "To draw a gas or liquid into the body through the mouth or nose."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "引きつけるような力で、何かの中に取り入れたり 何かの中から取り出したり する。",
+          "To draw something into or out of something else by suction or an attractive force."
+        ]
+      ]
+    },
+    "358": {
+      "word": "呼ぶ（よぶ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "call; call out",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "声をあげてこちらに来させる。",
+          "To call out to have someone come over."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "自分の所へ来るように、声をかける。",
+          "To call to someone to come to where one is."
+        ]
+      ]
+    },
+    "359": {
+      "word": "浴びる（あびる）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "シャワーを浴びる　take [have] a shower",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "水・湯などを勢いよくからだに受ける。",
+          "To let a stream of water or hot water fall on one’s body."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "湯・水や日光をからだに受け、その影響を被る。",
+          "To receive hot water, water or sunlight on the body and experience its effects."
+        ]
+      ]
+    },
+    "360": {
+      "word": "煙草（たばこ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "tobacco",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版 〈莨〉",
+          "タバコの葉を乾燥・加工したもの。火をつけて吸煙する。",
+          "Dried, processed tobacco leaves. Tobacco is lit and the smoke inhaled."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "広い葉をかわかして同名の嗜好品(シコウヒン)を作り、火をつけて吸う。",
+          "Its broad leaves are dried to make a product of the same name consumed for pleasure, which is lit and smoked."
+        ]
+      ]
+    },
+    "361": {
+      "word": "靴（くつ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "《a pair of》 shoes",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "足を覆うように作った履物の総称。",
+          "A general term for footwear made to cover the foot."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "革・ゴム・布・木などで作った履物で、その中に足を入れて歩くもの。",
+          "Footwear made of leather, rubber, cloth, wood or similar materials into which the foot is inserted for walking."
+        ]
+      ]
+    },
+    "362": {
+      "word": "帽子（ぼうし）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a hat",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "寒暑やほこり・直射日光などを防ぎ、また身なりを整えるために頭にかぶるもの。",
+          "Something worn on the head for protection from cold, heat, dust or direct sunshine, or to complete one’s appearance."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "頭にかぶり、寒暑・ほこりを防ぎ、身なりを整えるもの。",
+          "Something worn on the head to protect against cold, heat and dust and make one’s appearance presentable."
+        ]
+      ]
+    },
+    "363": {
+      "word": "涼しい（すずしい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "cool; refreshing",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "温度や湿度が程よくて気持ちがいい。さわやかだ。",
+          "Comfortable and refreshing because the temperature and humidity are just right."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "（今までの）不快な暑さが感じられない気温になり、快適に過ごせる状態だ。",
+          "Conditions have cooled enough to be comfortable, with the previous oppressive heat gone."
+        ]
+      ]
+    },
+    "364": {
+      "word": "低い（ひくい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "〔数値が小さい〕 low",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "数値・数量が小さい。",
+          "Small in numerical value or quantity."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "そのものの程度を示す数値が△比較の対象とする（一般に予測される）ものより小さいと認められる状態だ。",
+          "The numerical measure of a property is smaller than the comparison value or what is generally expected."
+        ]
+      ]
+    },
+    "365": {
+      "word": "冷蔵庫（れいぞうこ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a refrigerator",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "内部を冷却し、飲食物を低温で保存する箱形の容器や室。",
+          "A box-shaped container or room whose interior is cooled to preserve food and drink at low temperatures."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "飲食物を保存したり 冷やしたり するために電力などで低温を保たせる機能を備えた箱。",
+          "A box equipped to maintain a low temperature using electricity or the like for keeping or cooling food and drink."
+        ]
+      ]
+    },
+    "366": {
+      "word": "病院（びょういん）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a hospital",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "患者を収容し、医師または歯科医師が診察・治療を行う施設。",
+          "A facility where patients are admitted and examined and treated by physicians or dentists."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "△病気にかかった（けがをした）人を二十人以上収容して、診察・治療を行なう施設。",
+          "A facility accommodating at least twenty sick or injured people for examination and treatment."
+        ]
+      ]
+    },
+    "367": {
+      "word": "薬（くすり）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "(a) medicine",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "病気や傷の治療のために、あるいは健康の保持・増進に効能があるものとして、飲んだり、塗ったり、注射したりするもの。",
+          "A substance taken, applied or injected to treat an illness or injury or to maintain or promote health."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "病気・傷を治すために、飲み、塗り、または注射するもの。",
+          "Something taken, applied or injected to treat illness or injury."
+        ]
+      ]
+    },
+    "368": {
+      "word": "医者（いしゃ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a doctor",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "病人の診察・治療を職業とする人。医師。",
+          "A person whose work is to examine and treat sick people. A physician."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "病人やけが人の診断をして、適切な治療をほどこして、もとの健康なからだに戻すことを職業とする人。",
+          "A person whose profession is to diagnose sick or injured people and administer suitable treatment to restore their health."
+        ]
+      ]
+    },
+    "369": {
+      "word": "風邪（かぜ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a cold",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "鼻・のど・気管などのカタル性炎症。",
+          "Catarrhal inflammation of the nose, throat, windpipe or related areas."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "ライノウイルス⑤・アデノウイルス⑤などによる感染症。",
+          "An infection caused by rhinoviruses, adenoviruses or the like."
+        ]
+      ]
+    },
+    "37": {
+      "word": "暗い（くらい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "dark",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "光が弱い。光が少なくて、物がよく見えない。",
+          "The light is weak. There is too little light to see well."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "（そこで何かをするのに必要な）光が十分でない状態だ。",
+          "Having insufficient light for what one needs to do there."
+        ]
+      ]
+    },
+    "370": {
+      "word": "飲む（のむ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "薬を飲む　take [have, drink] medicine",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "飲食物を口から体内に送りこむ。",
+          "To take something one eats or drinks into the body by mouth."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "のどを通して体内に収める。",
+          "To take something into the body through the throat."
+        ]
+      ]
+    },
+    "371": {
+      "word": "二人（ふたり）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "two persons [people]",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "人数が2であること。二個の人。ににん。",
+          "A headcount of two. Two people. Also read ににん."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "人の数をかぞえるとき、数が 二であることを表わす。",
+          "Indicates a total of two when counting people."
+        ]
+      ]
+    },
+    "372": {
+      "word": "二つ（ふたつ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "two",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "数の名。一つの次、三つの前の自然数。に。ふう。2個。",
+          "The natural number after one and before three. Two items."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "ものの（個）数をかぞえるとき、数が二であることを表わす。",
+          "Indicates a count of two when counting individual things."
+        ]
+      ]
+    },
+    "373": {
+      "word": "ちょっと",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "(just) a little; slightly",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "物事の数量・程度や時間がわずかであるさま。",
+          "Small in quantity, degree or duration."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版 〈一寸〉",
+          "数量・程度がわずかであって、問題にするほどでもない様子。",
+          "So slight in quantity or degree as to be of little concern."
+        ]
+      ]
+    },
+    "374": {
+      "word": "ずっと",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "all the ┏time [way]",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "同じ状況が長く続いているさま。その間じゅう。",
+          "One situation continues for a long time, throughout that period."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "物事が、ある時点や地点から、△とぎれる（途中でとどまる）ことなく続いている様子。",
+          "Something continues without interruption or stopping from a certain time or place."
+        ]
+      ]
+    },
+    "375": {
+      "word": "とても",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "very",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "程度のはなはだしいさま。非常に。たいへん。とっても。",
+          "To a marked degree. Very, exceedingly."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版 〈迚も〉",
+          "並の程度を超えていると判断する様子。",
+          "Judged to exceed the ordinary degree."
+        ]
+      ]
+    },
+    "376": {
+      "word": "少し（すこし）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a little; a bit; slightly",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "数量・程度などがわずかであるさま。ちょっと。",
+          "Slight in quantity or degree. A little."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "数量・程度が△わずかである（たいしたものではない）様子。",
+          "Small or insignificant in quantity or degree."
+        ]
+      ]
+    },
+    "377": {
+      "word": "難しい（むずかしい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "hard; difficult",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "理解や習得がしにくい。複雑でわかりにくい。難解である。",
+          "Hard to understand or master. Complex and difficult to grasp."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "何らかの対処を必要とする事柄について、容易に△解決（克服）することができない状態だ。「むつかしい」とも。",
+          "A situation requiring action that cannot easily be resolved or overcome. Also むつかしい."
+        ]
+      ]
+    },
+    "379": {
+      "word": "晩御飯（ばんごはん）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "the evening meal",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "ばんめしを丁寧にいう語。",
+          "A polite way to say ばんめし, the evening meal."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版 〈晩飯〉",
+          "晩の食事。",
+          "The meal eaten in the evening."
+        ]
+      ]
+    },
+    "380": {
+      "word": "食べ物（たべもの）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "food",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "食用にするもの。",
+          "Things intended to be eaten."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "動物が生命を維持するのに必要な、穀物・野菜や肉など（を料理したもの）の総称。",
+          "A general term for grain, vegetables, meat and similar foods or dishes made with them which animals need to survive."
+        ]
+      ]
+    },
+    "381": {
+      "word": "初めて（はじめて）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "for the first time",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "今までに経験していない事が起こるさま。最初に。",
+          "Something not previously experienced occurs. For the first time."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "当人にとって今回がその事を経験する最初である様子。",
+          "This is the first occasion on which the person has experienced the matter in question."
+        ]
+      ]
+    },
+    "382": {
+      "word": "銀行（ぎんこう）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a bank",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "預金や定期積金の受け入れ、資金の貸付け、手形割引、為替取引などを行う金融機関。",
+          "A financial institution that accepts deposits and installment savings, lends money, discounts bills and handles exchange transactions."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "金銭の預入れ・貸付け・為替取引・手形割引などをおもな業務とする金融機関。",
+          "A financial institution whose main services include deposits, lending, exchange transactions and bill discounting."
+        ]
+      ]
+    },
+    "383": {
+      "word": "頃（ごろ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版 〈-頃〉",
+          "about…; around…",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "時を表す語に付いて、その前後を漠然と示す。",
+          "Attaches to an expression of time and indicates roughly the period on either side of it."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "[Unavailable — could not verify]",
+          "The ごろ entry in the supplied index gives suitability senses. A matching definition for approximate clock time under this reading could not be verified."
+        ]
+      ]
+    },
+    "384": {
+      "word": "半（はん）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "9 時半　half past nine",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "正時から30分過ぎた時。",
+          "A time thirty minutes after the hour."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "二分の一。半分（にする）。",
+          "One half. Half, or to divide in half."
+        ]
+      ]
+    },
+    "385": {
+      "word": "もう一回（もういっかい）",
+      "senses": [
+        [
+          "JMdict (fallback — Shinwaei unavailable)",
+          "once more; once again",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "[Unavailable — could not verify]",
+          "No independent definition for もう一回 was found here. See もう and 一回."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "[Unavailable — could not verify]",
+          "The supplied index has no entry for this complete phrase. Its components follow."
+        ]
+      ]
+    },
+    "386": {
+      "word": "夏休み（なつやすみ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "the summer ┏vacation [holidays]",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "学校・会社などで、夏季に設けられた休暇。暑中休暇。夏期休暇。",
+          "A holiday provided in summer by a school, company or similar institution. Summer vacation."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "夏に、暑さを避けて学校などの授業や講義を休みにすること。また、その期間。",
+          "Suspending school classes or lectures in summer to avoid the heat, or the period of that break."
+        ]
+      ]
+    },
+    "387": {
+      "word": "国（くに）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "one's (native [home]) country",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "生まれ育った土地。郷里。故郷。",
+          "The place where one was born and raised. One’s home region or native place."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "自分の生まれ育った所。故郷。いなか。",
+          "The place where one grew up. One’s home area or hometown."
+        ]
+      ]
+    },
+    "388": {
+      "word": "日本人（にほんじん）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a Japanese (person)",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "日本国の国民。日本の国籍をもつ人。にっぽんじん。",
+          "A citizen of Japan, someone with Japanese nationality. Also にっぽんじん."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "狭義では、日本国籍を有する人",
+          "In the narrow sense, a person with Japanese nationality."
+        ]
+      ]
+    },
+    "389": {
+      "word": "電車（でんしゃ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a train; an electric train",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "駆動用電動機を装置し、架線あるいは軌道から得る電気を動力源として走行する鉄道車両。",
+          "A rail vehicle equipped with a traction motor and powered by electricity from overhead wires or the track."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "電力でレールの上を走る装置が付いている車両（から成る列車）。",
+          "A railcar fitted to run on rails using electric power, or a train consisting of such cars."
+        ]
+      ]
+    },
+    "390": {
+      "word": "日本（にほん）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "Japan",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "わが国の国号。アジア大陸の東方にあり、北海道・本州・四国・九州および周辺諸島からなる島国。首都、東京。",
+          "The name of Japan, an island country east of continental Asia comprising Hokkaido, Honshu, Shikoku, Kyushu and surrounding islands. The capital is Tokyo."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "「ひのもと」を音読した語で、我が国の称。",
+          "The Sino-Japanese reading of ひのもと, the name of Japan."
+        ]
+      ]
+    },
+    "391": {
+      "word": "お母さん（おかあさん）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "mother",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "第三者がその人の母親を親しみを込めて呼ぶ語。",
+          "A warm way for someone else to refer to a person’s mother."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版 〈御母さん〉",
+          "また、相手や話題にしている第三者の母親を指して言う。",
+          "Also used to refer to the mother of the listener or of a third person being discussed."
+        ]
+      ]
+    },
+    "392": {
+      "word": "自分（じぶん）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "oneself",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "反射代名詞。その人自身。おのれ。",
+          "A reflexive pronoun meaning the very person in question. Oneself."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "行動したり 何かを感じたり する、当のその人。",
+          "The very person performing the action or experiencing a feeling."
+        ]
+      ]
+    },
+    "393": {
+      "word": "庭（にわ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a garden",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "屋敷内で、ある広さをもって空けてある地面。",
+          "An area of open ground on a residential property."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "敷地の中で、建物や道路が設けられていない、広い空地。",
+          "A broad open space within the grounds that has no buildings or roads."
+        ]
+      ]
+    },
+    "394": {
+      "word": "取る（とる）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "〔農業で〕 get a ┏yield [crop] of",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "生きていくための、えものや作物を手に入れる。収穫したり、捕獲したりする。",
+          "To obtain game or crops for food, by harvesting or catching them."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "何らかの（必要があって）その物をもとの場所から移して一時自分の手の中に置く。",
+          "To move something from its original place for some purpose and hold it temporarily in one’s hand."
+        ]
+      ]
+    },
+    "395": {
+      "word": "作る（つくる）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "raise; grow; cultivate",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "農作物などを、世話したり力を注いだりして、育てあげる。",
+          "To bring crops or the like to maturity through care and effort."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "（苦労・努力を重ねて）役立つものに仕上げる。",
+          "To turn something into a useful product through work and effort."
+        ]
+      ]
+    },
+    "396": {
+      "word": "呉れる（くれる）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "give; let sb have",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "人が自分に、または自分の側の者にものを与える。",
+          "Someone gives something to oneself or someone on one’s side."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版 〈くれる〉",
+          "与える。",
+          "To give."
+        ]
+      ]
+    },
+    "397": {
+      "word": "見る（みる）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "observe; look 《at…》",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "目で事物の存在などをとらえる。視覚に入れる。眺める。",
+          "To perceive something with one’s eyes. To bring it into view or look at it."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "目を対象に向けて、その存在・形・様子を自分で確かめる。",
+          "To direct the eyes at an object and personally ascertain its existence, shape or condition."
+        ]
+      ]
+    },
+    "398": {
+      "word": "嫌い（きらい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "disliking",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "きらうこと。いやだと思うこと。また、そのさま。",
+          "Disliking something or finding it unpleasant. Also that state."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "嫌う△こと（様子だ）。",
+          "Disliking something or a state of dislike."
+        ]
+      ]
+    },
+    "399": {
+      "word": "今日（きょう）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "today",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "今過ごしている、この日。本日。こんにち。",
+          "The day one is now passing. This day, today."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "今何かを△して（話して）いる、その日。こんにち。",
+          "The day on which one is currently acting or speaking. Today."
+        ]
+      ]
+    },
+    "400": {
+      "word": "いつも",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版 〈何時も〉",
+          "usually",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "普通の場合。ふだん。平生。",
+          "In the ordinary case. Ordinarily or usually."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版 〈何時も〉",
+          "それが特別の事ではなく、ごく日常的に繰り返されている様子。",
+          "A matter that recurs in everyday life without being exceptional."
+        ]
+      ]
+    },
+    "401": {
+      "word": "日曜日（にちようび）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版 〈日曜(日)〉",
+          "Sunday",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版 〈日曜〉",
+          "週の第1日。土曜の次の日。日曜日。",
+          "The first day of the week in this reckoning, the day after Saturday. Sunday."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版 〈日曜〉",
+          "一週の第一日。日曜日③。週の始まりを月曜とすれば、一週の週末。",
+          "The first day of the week, Sunday. When the week begins on Monday it is the final day of that week."
+        ]
+      ]
+    },
+    "402": {
+      "word": "東（ひがし）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "east",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "太陽の出る方角。東方。",
+          "The direction of sunrise. East."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "春分の日の朝、太陽の出る方角の称。",
+          "The direction in which the sun rises on the morning of the spring equinox."
+        ]
+      ]
+    },
+    "403": {
+      "word": "西（にし）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "west",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "太陽の沈む方角。西方。",
+          "The direction of sunset. West."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "春分の日の夕方、太陽の沈む方角の称。",
+          "The direction in which the sun sets on the evening of the spring equinox."
+        ]
+      ]
+    },
+    "404": {
+      "word": "公園（こうえん）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a (public) park",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "市街地などに設けられた公共施設としての庭園や遊園地。",
+          "A garden or recreation ground provided as a public facility in a town or similar area."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "市街地などで、木や草花などを植え、子供の遊ぶ設備を整えたりして作った、公衆のためのいこいの場所。",
+          "A public place of relaxation created in a town or similar area with trees, flowers and play facilities for children."
+        ]
+      ]
+    },
+    "405": {
+      "word": "教室（きょうしつ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a course (of instruction); lessons",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "学習指導や技芸の教授をする所。また、その組織や催し。",
+          "A place for instruction in studies or skills, or the organization or event providing that instruction."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "希望者をつのり教養を身につけさせたり 技芸を修得させたり するための△催し（会場）。",
+          "An event or venue recruiting interested people to gain knowledge or learn a skill."
+        ]
+      ]
+    },
+    "406": {
+      "word": "選ぶ（えらぶ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "choose",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "多くの中から目的や基準にかなうものを取り出す。選択する。",
+          "To pick out from many possibilities what meets a purpose or criterion. To select."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "条件を備える最も好ましいものとして、幾つかの中からそれ△を取り出す（に決める）。",
+          "To pick or decide on the best of several options meeting the requirements."
+        ]
+      ]
+    },
+    "407": {
+      "word": "一回（いっかい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "once",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "一度。ひとたび。",
+          "One time. Once."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "その回数が単数であることを表わす語。",
+          "A word indicating a count of one occurrence."
+        ]
+      ]
+    },
+    "50": {
+      "word": "雪（ゆき）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "snow",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "雲の中で水蒸気が昇華し、成長した氷の結晶となって降ってくる白いもの。",
+          "White material that falls as ice crystals formed and grown from water vapor in clouds."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "冬、空から降ってくる、細かい氷の結晶。",
+          "Small crystals of ice that fall from the sky in winter."
+        ]
+      ]
+    },
+    "51": {
+      "word": "曇り（くもり）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "cloudiness",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "雲で空が覆われている状態。",
+          "A state in which clouds cover the sky."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "曇っている△こと（状態）。また、そのような空模様。",
+          "The state of being cloudy, or the sky in that state."
+        ]
+      ]
+    },
+    "52": {
+      "word": "晴れ（はれ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "sunny [clear, fair] weather",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "空の晴れること。天気がよいこと。",
+          "The sky clearing. Fine weather."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "空が晴れていること。",
+          "A clear sky."
+        ]
+      ]
+    },
+    "53": {
+      "word": "風（かぜ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a wind",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "空気のほぼ水平方向の運動。",
+          "Movement of air in a roughly horizontal direction."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "接する人間に知覚される程度の速さを持った空気の流れ。",
+          "Air flowing fast enough for a person in contact with it to feel."
+        ]
+      ]
+    },
+    "58": {
+      "word": "上（うえ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "机の上の本　a book on a desk",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "物の表面。",
+          "The surface of an object."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "外に現われている所。表面。",
+          "The part exposed on the outside. The surface."
+        ]
+      ]
+    },
+    "6": {
+      "word": "多い（おおい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "many",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "数や量がたくさんある。",
+          "To be numerous or plentiful."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "同種の他のものや従前に比べて△数量や割合が大きい（傾向が著しい）と認められる様子だ。",
+          "Describes a quantity or proportion judged large, or a tendency judged pronounced, compared with similar things or the previous situation."
+        ]
+      ]
+    },
+    "61": {
+      "word": "下（した）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "under the table",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "場所・位置が低いこと。低いところ。",
+          "Being lower in location or position. A lower place."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "低い（方にある）△こと（所）。",
+          "Being in a lower position, or that place."
+        ]
+      ]
+    },
+    "80": {
+      "word": "出口（でぐち）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "an exit; a way out",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "内から外へ出る口。",
+          "An opening leading from inside to outside."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "内から外へ出る所。",
+          "The place through which one goes out."
+        ]
+      ]
+    },
+    "84": {
+      "word": "一緒（いっしょ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "together",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "ともに同じことをすること。",
+          "Doing the same thing together."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "二人以上の人が△同じ（連れだって）行動をする△こと（様子）。",
+          "Two or more people doing the same thing or acting together."
+        ]
+      ]
+    },
+    "86": {
+      "word": "今（いま）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "now",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "過去と未来との境になる時。現在。ただいま。",
+          "The time at the boundary between past and future. The present. Now."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "その話し手や書き手が△何かをしている（何かの状態にある）瞬間を静止的にとらえたもの。現在の時点。",
+          "The moment at which the speaker or writer is doing something or is in some state, viewed as a fixed point in time."
+        ]
+      ]
+    },
+    "87": {
+      "word": "もっと",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "more",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "事物の程度や状態が、さらにその度を強めるさま。いっそう。",
+          "Something increasing further in degree or intensity. Still more."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "ある程度にまで至っている現状に、それ以上の△こと（状態）を△予測（要求）する様子。",
+          "Expecting or asking for something beyond the degree or state already reached."
+        ]
+      ]
+    },
+    "92": {
+      "word": "困る（こまる）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "be perplexed",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "ある物事をどう判断・処理してよいかわからず悩む。",
+          "To worry because one does not know how to judge or handle a situation."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "うまく処置出来なくて、何かに頼りたい気持になる。",
+          "To feel one needs help because one cannot deal with the situation adequately."
+        ]
+      ]
+    },
+    "96": {
+      "word": "明日（あした）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "tomorrow",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "今日の次の日。あす。みょうにち。",
+          "The day after today, also あす or みょうにち."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "「あす」の口頭語的表現。",
+          "The conversational expression for あす (tomorrow)."
+        ]
+      ]
+    },
+    "99": {
+      "word": "野菜（やさい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "vegetables",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "食用とする植物の総称。",
+          "A general term for plants eaten as food."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "副食にするために畑などに作る植物。あおもの。",
+          "Plants grown in fields or similar places to accompany a staple food. Vegetables."
+        ]
+      ]
+    }
+  },
+  "questions": {
+    "vocab-q001": {
+      "answer": 3,
+      "summary": "Please buy this cup. All four verbs can take コップを and end in って before ください. The character 買 determines which request it is.",
+      "options": [
+        "つかって",
+        "あらって",
+        "かって",
+        "うって"
+      ],
+      "choices": [
+        {
+          "why": "つかって is 使って from 使う, “use.” It would ask someone to use the cup. The extra つ at the start belongs to the verb 使う."
+        },
+        {
+          "why": "あらって is 洗って from 洗う, “wash.” Washing a cup makes sense, but it requires 洗 and its stem あら."
+        },
+        {
+          "why": "かって is 買って. With the verb 買う（かう）, replace う with って to make the て form. Adding ください turns it into a polite request to buy the cup."
+        },
+        {
+          "why": "うって is 売って, “sell,” from 売る（うる）. It is the action performed on the other side of a sale and requires 売."
+        }
+      ],
+      "binding": "229e4912cf29ac9dd7c5ce68c8a0eb3428ab8ca6bab0ef52888d877b4ce55562",
+      "words": [
+        "240",
+        "277",
+        "33",
+        "302"
+      ]
+    },
+    "vocab-q002": {
+      "answer": 1,
+      "summary": "The exit is over there. 出口 is a compound noun. Read the first part as the stem of 出る and listen for the change from く to ぐ in the second part.",
+      "options": [
+        "でぐち",
+        "でるぐち",
+        "だぐち",
+        "だすぐち"
+      ],
+      "choices": [
+        {
+          "why": "でぐち combines 出（で）, “going out,” and 口（くち）, “opening.” The initial consonant of くち becomes voiced in this compound, giving ぐち."
+        },
+        {
+          "why": "でるぐち retains the full dictionary form 出る. The compound uses the stem で, so it has no る between the two parts."
+        },
+        {
+          "why": "だぐち gives 出 the sound associated with 出す（だす）, “take something out.” The exit through which one goes out is formed with で."
+        },
+        {
+          "why": "だすぐち would have to insert the entire transitive verb 出す before the second part. 出口 contains neither that す nor the initial だ."
+        }
+      ],
+      "binding": "9c690e3410046dfad944cdfd547671cc1411ec1f8d709629d901810605560e6c",
+      "words": [
+        "80",
+        "260"
+      ]
+    },
+    "vocab-q003": {
+      "answer": 4,
+      "summary": "I’ll go to Japan next year. The two characters together refer to the single year that follows the current one.",
+      "options": [
+        "まいねん",
+        "まいとし",
+        "らいとし",
+        "らいねん"
+      ],
+      "choices": [
+        {
+          "why": "まいねん is 毎年, “every year.” That would describe a recurring trip and would require 毎 at the beginning."
+        },
+        {
+          "why": "まいとし is another common reading of 毎年. It likewise describes repetition and begins with the wrong character for the printed 来."
+        },
+        {
+          "why": "らいとし begins with the correct らい, but switches to the standalone reading とし for 年. The established compound 来年 takes ねん."
+        },
+        {
+          "why": "らいねん combines 来（らい）, “coming,” with 年（ねん）, “year.” This gives the future time for いきます."
+        }
+      ],
+      "binding": "044d4b4150b63ad4b70d81719faebff301322ee828c7fbfde42b61406dcd40aa",
+      "words": [
+        "196"
+      ]
+    },
+    "vocab-q004": {
+      "answer": 2,
+      "summary": "My father is away from home right now. The family member is identified by the single character 父.",
+      "options": [
+        "はは",
+        "ちち",
+        "あに",
+        "あね"
+      ],
+      "choices": [
+        {
+          "why": "はは is 母, one’s mother. It is the corresponding term for the other parent and uses a different kanji."
+        },
+        {
+          "why": "ちち is the ordinary reading for 父 when speaking about one’s own father. Read the full topic 父は aloud as ちちわ because the particle は sounds like わ."
+        },
+        {
+          "why": "あに means one’s older brother and is written 兄. It would identify a male sibling in the same generation as the speaker."
+        },
+        {
+          "why": "あね means one’s older sister and is written 姉. It changes both the family relationship and the character."
+        }
+      ],
+      "binding": "f20f83d6239d304ac42d969b03f53d3cc65282a5f3ed0a7c2919fb7d9ba62845",
+      "words": [
+        "179",
+        "314",
+        "315",
+        "317"
+      ]
+    },
+    "vocab-q005": {
+      "answer": 3,
+      "summary": "That coat is 5,000 yen. Break 五千円 into the multiplier 五, the unit 千 and the currency 円. Keep both ん and the following え audible in せんえん.",
+      "options": [
+        "ごさんえん",
+        "ごまんえん",
+        "ごせんえん",
+        "ごめんえん"
+      ],
+      "choices": [
+        {
+          "why": "ごさんえん uses さん, the ordinary reading for 三, “three.” It fails to read the multiplier unit 千, so the sounds do not express five thousand."
+        },
+        {
+          "why": "ごまんえん would be 五万円, or 50,000 yen. 万 multiplies five by ten thousand, producing a price ten times as large."
+        },
+        {
+          "why": "ごせんえん is 五（ご）＋千（せん）＋円（えん）. 千 keeps the initial せ in 五千. Say ご・せ・ん・え・ん."
+        },
+        {
+          "why": "ごめんえん gives 千 the sound めん. The sound sequence ごめん may be familiar from apologies, but めん is no reading of the numeral 千 in this price."
+        }
+      ],
+      "binding": "425405ab0802711c10f34f05f194130efaf181b7ca8d31ab97f19ae3ba7273f9",
+      "words": [
+        "346",
+        "347",
+        "348",
+        "17",
+        "108"
+      ]
+    },
+    "vocab-q006": {
+      "answer": 2,
+      "summary": "I got up at four this morning. The に after 四時 marks an exact clock time.",
+      "options": [
+        "よんじ",
+        "よじ",
+        "くじ",
+        "きゅうじ"
+      ],
+      "choices": [
+        {
+          "why": "よんじ extends the common number reading よん to a clock hour. In the conventional reading of 四時, 四 takes よ and the ん drops out."
+        },
+        {
+          "why": "よじ is 四（よ）＋時（じ）. Four o’clock is one of the hours to memorize as a unit because 四 changes its usual counting form."
+        },
+        {
+          "why": "くじ is a real clock expression, 九時, “nine o’clock.” The first character would be 九."
+        },
+        {
+          "why": "きゅうじ begins with the numeral 九 using its ordinary counting reading きゅう. It gives the wrong number, and the normal clock form for nine is くじ."
+        }
+      ],
+      "binding": "098a95cf9b480348eb25a77a217754bc4754723a621c38facafa6e8dafaac43e",
+      "words": [
+        "189",
+        "190",
+        "191"
+      ]
+    },
+    "vocab-q007": {
+      "answer": 1,
+      "summary": "How many months has Tanaka worked here? The question asks for elapsed months of employment. Keep the question word and the month counter together.",
+      "options": [
+        "なんかげつ",
+        "なにかげつ",
+        "なんかがつ",
+        "なにかがつ"
+      ],
+      "choices": [
+        {
+          "why": "なんかげつ is 何（なん）＋か月（かげつ）. It asks for a number of months. A reply such as 三か月, “three months,” gives the duration that fits this slot."
+        },
+        {
+          "why": "なにかげつ gets the month counter right but uses the independent reading なに for 何. Before the counter か月, the conventional form is なん."
+        },
+        {
+          "why": "なんかがつ starts with the required なん but uses がつ. That reading appears in names of calendar months such as 七月（しちがつ）. Here the length of employment calls for かげつ."
+        },
+        {
+          "why": "なにかがつ combines two mistaken readings. Use なん when asking for the number and げつ for 月 within this duration counter."
+        }
+      ],
+      "binding": "3ee8f6945704d2c9b2e641fc0002c884533a28a9660f3f215894ad26c2773bc6",
+      "words": [
+        "349",
+        "350",
+        "351",
+        "228"
+      ],
+      "source": "The editorial supplies the final か provisionally in PD-003. The reading of 何か月 is unaffected. Checked against the astraJLPT editorial key. An official key is [Unavailable — could not verify]. The supplied 13-page restored paper contains no answer grid."
+    },
+    "vocab-q008": {
+      "answer": 4,
+      "summary": "I’ll phone my family. かぞくに gives the person being called. Look for the noun でんわ that takes します to form the action “call by phone.”",
+      "options": [
+        "雲語",
+        "電語",
+        "雲話",
+        "電話"
+      ],
+      "choices": [
+        {
+          "why": "雲語 begins with 雲（くも／うん）, “cloud,” and ends with 語（ご）, “word” or “language.” Both differ from the required sounds. The shared 雨 and 言 elements can make the pair look familiar."
+        },
+        {
+          "why": "電語 gets 電（でん）right. The second character has 吾 on the right, making it 語, usually ご in compounds. The phone word needs 話（わ）."
+        },
+        {
+          "why": "雲話 ends with the right character for わ but starts with 雲. The cloud character contains 云 below 雨. The electrical character 電 has a bent, extended stroke below."
+        },
+        {
+          "why": "電話 combines 電（でん）and 話（わ）. Recognize 舌 to the right of 言 in 話. 家族に電話します is a standard expression for calling one’s family."
+        }
+      ],
+      "binding": "33222b60035b9cda543a67059039efd24b38d661ea2d219a80c47686e35fbd63",
+      "words": [
+        "352"
+      ]
+    },
+    "vocab-q009": {
+      "answer": 1,
+      "summary": "There are more boxes of this color than of any other color. いちばん makes a comparison of quantity, and the underlined adjective is おおい.",
+      "options": [
+        "多い",
+        "夕い",
+        "大い",
+        "太い"
+      ],
+      "choices": [
+        {
+          "why": "多い is おおい, “numerous.” 多 represents おお and the closing い stays in kana. このいろのはこがいちばん多い compares how many boxes there are in each color."
+        },
+        {
+          "why": "夕 appears twice in the shape of 多. A single 夕 means “evening,” as in 夕方（ゆうがた）. 夕い does not spell the adjective for “many.”"
+        },
+        {
+          "why": "大 suggests size. 大きい（おおきい）would describe a large box and requires きい. 大い is not the standard spelling of おおい meaning “numerous.”"
+        },
+        {
+          "why": "太い reads ふとい and describes thickness or girth. Its final い is correct as an adjective ending, but the stem and the property being compared are different."
+        }
+      ],
+      "binding": "174eca0d40df8d576da64699609f9b9e8055a40fb9af0bf13f739224b6306c04",
+      "words": [
+        "6",
+        "193",
+        "129"
+      ]
+    },
+    "vocab-q010": {
+      "answer": 3,
+      "summary": "Today is Friday. The weekly ending よう日 is already supplied, so read only the first character to distinguish the days.",
+      "options": [
+        "水よう日",
+        "火よう日",
+        "金よう日",
+        "土よう日"
+      ],
+      "choices": [
+        {
+          "why": "水よう日 is すいようび, Wednesday. The water character contributes すい."
+        },
+        {
+          "why": "火よう日 is かようび, Tuesday. The fire character contributes か."
+        },
+        {
+          "why": "金よう日 is きんようび, Friday. 金 provides exactly the required きん, followed by the common ようび."
+        },
+        {
+          "why": "土よう日 is どようび, Saturday. 土 has the voiced reading ど in this weekday name."
+        }
+      ],
+      "binding": "80173c6685125c146c73cd33b72cc7c909131155a88bdee2279613dc66c50cc9",
+      "words": [
+        "353",
+        "281",
+        "188"
+      ]
+    },
+    "vocab-q011": {
+      "answer": 2,
+      "summary": "The book to the left of the dictionary is the textbook. The noun before に names a position measured from the dictionary.",
+      "options": [
+        "右",
+        "左",
+        "上",
+        "下"
+      ],
+      "choices": [
+        {
+          "why": "右 reads みぎ, “right.” It would put the book on the opposite side. Look for 口 at the bottom of 右."
+        },
+        {
+          "why": "左 reads ひだり, “left.” Its lower part is 工. じしょの左にある identifies the book by its position on that side of the dictionary."
+        },
+        {
+          "why": "上 reads うえ in this location expression and would place the book above or on top of the dictionary. The question specifies a horizontal position."
+        },
+        {
+          "why": "下 reads した here, “below” or “under.” It would put the book beneath the dictionary."
+        }
+      ],
+      "binding": "8a48ef0aa32a796e47beaeaf47fa3d1ab36e119962cc972042387ca0fd811b35",
+      "words": [
+        "109",
+        "354",
+        "58",
+        "61"
+      ]
+    },
+    "vocab-q012": {
+      "answer": 1,
+      "summary": "The newspaper is over there. Two of the look-alike characters can supply the sound しん. Use the meaning of the whole word to determine the spelling.",
+      "options": [
+        "新聞",
+        "親聞",
+        "新分",
+        "親分"
+      ],
+      "choices": [
+        {
+          "why": "新聞 is 新（しん）, “new,” plus 聞（ぶん）. Look for 斤 on the right of 新 and 耳 inside 門 in 聞. Together they form the word for a newspaper."
+        },
+        {
+          "why": "親聞 looks and can sound close because 親 can also read しん. Its right side is 見. 親 refers to a parent or closeness, and substituting it for 新 loses the word for a newspaper."
+        },
+        {
+          "why": "新分 keeps 新, and 分 can indeed read ぶん, as in 半分. Here the second character must be 聞. Being able to produce the same sounds does not make 新分 the spelling of “newspaper.”"
+        },
+        {
+          "why": "親分 is a genuine word, おやぶん, a boss or leader. It uses 親 read おや and 分 read ぶん. The resulting noun denotes a person."
+        }
+      ],
+      "binding": "d668298769c46c2710b0d5bf47fe24d93a01ab6014257749cab06017ea5d5585",
+      "words": [
+        "10",
+        "355"
+      ]
+    },
+    "vocab-q013": {
+      "answer": 4,
+      "summary": "Vegetables are cheap at the supermarket I usually go to. わたしがいつもいく modifies the place, and やさいがやすい tells us what is sold there at low prices.",
+      "options": [
+        "バス",
+        "アパート",
+        "タクシー",
+        "スーパー"
+      ],
+      "choices": [
+        {
+          "why": "バス means “bus.” It could be the means of going somewhere, as in バスで行く. In this sentence it would have to be the place where the speaker regularly finds inexpensive vegetables."
+        },
+        {
+          "why": "アパート is an apartment building. It could be a place someone often visits, but identifying a residential building as the retailer of inexpensive vegetables would need special context."
+        },
+        {
+          "why": "タクシー is a taxi. A passenger takes one to the shops. Its fare could be cheap, but the stated subject of やすい is やさい, the vegetables."
+        },
+        {
+          "why": "スーパー means a supermarket, a regular shopping destination with produce for sale. Read the structure as ［わたしがいつもいくスーパー］は［やさいがやすい］. The shop is the topic and the vegetables are what cost little."
+        }
+      ],
+      "binding": "f93cd662c868d7420d548cb8a1ec2633d7c912cb4979347256347d0e98d8fc94",
+      "words": [
+        "276",
+        "99",
+        "11",
+        "356",
+        "22",
+        "192"
+      ]
+    },
+    "vocab-q014": {
+      "answer": 1,
+      "summary": "Please do not smoke here. Every choice can form a negative request with ください. The decision comes from the verb that takes たばこ as its object.",
+      "options": [
+        "すわないで",
+        "みがかないで",
+        "よばないで",
+        "あびないで"
+      ],
+      "choices": [
+        {
+          "why": "すわないで comes from 吸う（すう）. Change the final う to わ before ない, then add でください. たばこを吸う is the ordinary collocation for smoking, and ここでは sets the area where it is prohibited."
+        },
+        {
+          "why": "みがかないで is the negative request form from 磨く, “brush” or “polish.” 歯を磨く is a typical pairing. Cigarettes are not an object that one normally brushes or polishes."
+        },
+        {
+          "why": "よばないで comes from 呼ぶ, “call” or “summon.” A person or taxi can be called over. 煙草 is neither someone being summoned nor a name being called out here."
+        },
+        {
+          "why": "あびないで is from 浴びる, as in シャワーを浴びる. The verb suggests receiving a shower or exposure from outside. It does not mean to draw cigarette smoke in."
+        }
+      ],
+      "binding": "8e21a71391b4ed16e626f86d06735c03c9d95b59763a48f7b642bfed6afe9295",
+      "words": [
+        "360",
+        "357",
+        "216",
+        "358",
+        "359"
+      ]
+    },
+    "vocab-q015": {
+      "answer": 3,
+      "summary": "This morning I put on a new hat. あたらしい can describe all four items. The past verb かぶりました selects something worn over the head.",
+      "options": [
+        "とけい",
+        "くつ",
+        "ぼうし",
+        "めがね"
+      ],
+      "choices": [
+        {
+          "why": "とけい means “watch” or “clock.” A wristwatch is normally put on with 腕時計をする or 腕時計をつける. It fastens around the wrist."
+        },
+        {
+          "why": "くつ are shoes. Use 靴を履く（はく）when putting them on the feet. かぶる would locate the item at the head."
+        },
+        {
+          "why": "ぼうし is a hat and takes the verb かぶる. 帽子をかぶりました means the speaker put the hat on. The past tense places the action this morning."
+        },
+        {
+          "why": "めがね are glasses. Though worn on the face, the frames are supported on the ears and nose. The standard expression is 眼鏡をかける."
+        }
+      ],
+      "binding": "b70b1730d998b585b02d779966275054c44525bdda276bf790f23e5ccbd9bbe6",
+      "words": [
+        "210",
+        "362",
+        "131",
+        "361",
+        "206",
+        "207",
+        "208"
+      ]
+    },
+    "vocab-q016": {
+      "answer": 3,
+      "summary": "The water in the refrigerator is cold, isn’t it? The topic is みず itself. Distinguish a cold substance, cold surroundings and a low numerical temperature.",
+      "options": [
+        "さむい",
+        "すずしい",
+        "つめたい",
+        "ひくい"
+      ],
+      "choices": [
+        {
+          "why": "さむい describes feeling cold or weather and air cold enough to cause discomfort. The water is an object whose temperature can be sensed by touch or taste."
+        },
+        {
+          "why": "すずしい describes pleasantly cool conditions, often the air or a breeze that relieves the heat. It does not normally describe the chill of a refrigerated drink."
+        },
+        {
+          "why": "つめたい describes something cold to the touch or the mouth. 水は冷たい fits both the object and the fact that it has been kept in the refrigerator."
+        },
+        {
+          "why": "ひくい means “low.” 水の温度が低い would describe the water’s temperature as a low value. The actual topic is water, with no 温度 or other measurable level named."
+        }
+      ],
+      "binding": "2e7aa291301a3eeead223f9facebf31d71a6789f8031d473842a4be4712014e1",
+      "words": [
+        "365",
+        "106",
+        "198",
+        "125",
+        "363",
+        "364"
+      ]
+    },
+    "vocab-q017": {
+      "answer": 2,
+      "summary": "My head hurts, so I’ll take some medicine. The clause ending in から gives the reason. The missing noun is the object of をのみます.",
+      "options": [
+        "びょういん",
+        "くすり",
+        "いしゃ",
+        "かぜ"
+      ],
+      "choices": [
+        {
+          "why": "びょういん is a hospital. One could say 病院へ行きます to describe seeking care, but a facility is not something that can be taken by mouth."
+        },
+        {
+          "why": "くすり means medicine. 薬を飲む is how Japanese expresses taking oral medicine, including tablets. The sentence now links the headache to the speaker’s stated action."
+        },
+        {
+          "why": "いしゃ is a doctor. One might say 医者に診てもらいます to have a doctor examine the problem. A doctor cannot fill the object slot of 飲む here."
+        },
+        {
+          "why": "かぜ could be 風邪, “a cold,” or 風, “wind.” One catches a cold with 風邪をひく and takes cold medicine with 風邪薬を飲む. Neither the illness itself nor wind is the intended thing to take."
+        }
+      ],
+      "binding": "4ce0afb4441e1738a3eadb590bf86f71d21035babfe4c313bc7c6d6ace5fb6e7",
+      "words": [
+        "367",
+        "370",
+        "366",
+        "368",
+        "369",
+        "53"
+      ]
+    },
+    "vocab-q018": {
+      "answer": 2,
+      "summary": "There are two cats at our place. All four options suggest the number two. The counter must suit the living creatures named by ねこ.",
+      "options": [
+        "ふたり",
+        "にひき",
+        "ふたつ",
+        "にまい"
+      ],
+      "choices": [
+        {
+          "why": "ふたり is 二人, two people. います also works for people, but the noun being counted here is cats. In an ordinary count of animals use the animal counter."
+        },
+        {
+          "why": "にひき is 二匹. 匹 counts small animals such as cats, with the ordinary ひ sound after 二. In ねこが二匹います the count goes directly before the verb without an extra particle."
+        },
+        {
+          "why": "ふたつ is 二つ, the general native count of two things. A plain count of cats normally uses the more specific animal counter 匹."
+        },
+        {
+          "why": "にまい is 二枚, for two thin, flat things such as sheets of paper. It could count two photographs of cats, but ねこがいます tells us there are living cats."
+        }
+      ],
+      "binding": "7ab5dc52b4d21ad734120eaab26fc51abd1fb571f22044afdf637af5ed70e312",
+      "words": [
+        "124",
+        "371",
+        "372",
+        "122"
+      ]
+    },
+    "vocab-q019": {
+      "answer": 4,
+      "summary": "Tokyo has nice weather. Choose the normal weather-report equivalent of いいてんき, keeping the location unchanged.",
+      "options": [
+        "とうきょうはゆきです。",
+        "とうきょうはくもりです。",
+        "とうきょうはあめです。",
+        "とうきょうははれです。"
+      ],
+      "choices": [
+        {
+          "why": "ゆき is snow. The original gives no sign of snow falling. Someone could enjoy snow, but that personal preference is extra information."
+        },
+        {
+          "why": "くもり means cloudy or overcast conditions. It specifies cloud cover where the ordinary reading of いい天気 suggests fair skies."
+        },
+        {
+          "why": "あめ means rain. This would report precipitation in Tokyo, while the speaker is giving the usual expression for fair weather."
+        },
+        {
+          "why": "はれ means clear or sunny weather. 東京は晴れです is the closest straightforward report of the conditions described by 東京はいい天気です."
+        }
+      ],
+      "binding": "15a498eb005372b58b2394f530b17cdbd271a3f4437968029521466dddf187b5",
+      "words": [
+        "180",
+        "52",
+        "50",
+        "51",
+        "117"
+      ]
+    },
+    "vocab-q020": {
+      "answer": 4,
+      "summary": "We learned difficult kanji in class. The subject is unstated, so preserve the role of the person doing the action. 習う puts that person on the receiving side of instruction.",
+      "options": [
+        "じゅぎょうでむずかしいかんじをみせました。",
+        "じゅぎょうでむずかしいかんじをおしえました。",
+        "じゅぎょうでむずかしいかんじをまちがえました。",
+        "じゅぎょうでむずかしいかんじをべんきょうしました。"
+      ],
+      "choices": [
+        {
+          "why": "みせました means “showed.” It describes displaying the kanji to someone. A person who shows the characters has not necessarily learned them in that class."
+        },
+        {
+          "why": "おしえました means “taught.” A teacher can 教える the very kanji the students 習う. Substitution assigns the speaker the other participant’s role."
+        },
+        {
+          "why": "まちがえました means “made a mistake with.” Difficulty makes an error conceivable, but the original does not say anyone got a character wrong."
+        },
+        {
+          "why": "べんきょうしました means “studied.” The phrase keeps the same person engaged in learning those kanji during the lesson. 勉強する is broader than 習う because it can also describe independent study, but 授業で supplies the classroom context here."
+        }
+      ],
+      "binding": "92b4a9f1f5d12f5b1062a24fa77efe6ce670f6e660bed1b2a35fb2ecc4cdacae",
+      "words": [
+        "166",
+        "377",
+        "170",
+        "234",
+        "169",
+        "235",
+        "236"
+      ]
+    },
+    "vocab-q021": {
+      "answer": 3,
+      "summary": "This room is a little dark, isn’t it? Here くらい is the adjective 暗い. The adverb immediately before it sets the degree of darkness.",
+      "options": [
+        "このへやはずっとくらいですね。",
+        "このへやはとてもくらいですね。",
+        "このへやはすこしくらいですね。",
+        "このへやはもっとくらいですね。"
+      ],
+      "choices": [
+        {
+          "why": "ずっとくらい most naturally suggests “dark the whole time” without a comparison. With a reference point it can also mean “much darker.” Neither duration nor a large difference expresses a slight degree."
+        },
+        {
+          "why": "とてもくらい means “very dark.” The adjective stays the same, but とても makes the judgment substantially stronger than ちょっと."
+        },
+        {
+          "why": "すこしくらい means “a little dark.” 少し and ちょっと can both indicate a small degree directly before the adjective. The ending ですね preserves the appeal for agreement."
+        },
+        {
+          "why": "もっとくらい means “darker” or “even darker,” implying a comparison with another room or an earlier condition. The original only qualifies how dark the room is."
+        }
+      ],
+      "binding": "7d1a545e42557c4d42729f394e00b6f9a7c67e66678fbf27246064be6696e453",
+      "words": [
+        "373",
+        "376",
+        "374",
+        "375",
+        "87",
+        "37"
+      ]
+    },
+    "reading-q001": {
+      "answer": 4,
+      "summary": "I get on the subway at Higashi Station and get off at Nishi Station. First separate the boarding point from the vehicle.",
+      "options": [
+        "と",
+        "を",
+        "が",
+        "に"
+      ],
+      "choices": [
+        {
+          "why": "と after a noun would suggest a companion, as in 友だちと乗る. You can ride with a friend, but the subway here is what the passenger boards."
+        },
+        {
+          "why": "を is tempting because one says 地下鉄を降りる when leaving the subway. The blank belongs to 乗って, the boarding action, so the particle used for leaving cannot go here."
+        },
+        {
+          "why": "が would make ちかてつ the subject of 乗って, as though the subway itself were getting on something. The traveler performs both actions."
+        },
+        {
+          "why": "に attaches to the vehicle. Read the first clause in two groups, 東駅で and ちかてつに乗って. The station is where the boarding occurs and the subway is what the speaker boards."
+        }
+      ],
+      "binding": "61ba03ed655d78b3683e3299b76c839589a6a4c77750d4a00ad798012cc40041",
+      "pattern": "Vehicle＋に乗る. The station takes で as the place of the action. に indicates what one gets onto. 乗る becomes 乗って to link boarding to getting off. The final おります makes the route description polite.",
+      "sentence": "東駅でちかてつに乗って、西駅でおります。",
+      "links": [
+        [
+          "Tofugu · に",
+          "https://www.tofugu.com/japanese-grammar/particle-ni/",
+          "Why the vehicle being boarded takes に with 乗る."
+        ],
+        [
+          "Bee’s · に",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/5f945f18ef58973201d6/",
+          "The target, location or direction of an action."
+        ],
+        [
+          "Bee’s · で",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/a2e54fdcf32b8ceaa593/",
+          "Means, setting or circumstances, including 一人で."
+        ],
+        [
+          "Bee’s · を",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/98aa8c57ac91533629ca/",
+          "Direct objects and paths of movement."
+        ],
+        [
+          "Bee’s · と",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/427566260604d16fb4a9/",
+          "Linking nouns in a complete list."
+        ],
+        [
+          "Bee’s · が",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/e3b21956ce958d2599e4/",
+          "Subject marking and the contrasting conjunction."
+        ]
+      ]
+    },
+    "reading-q002": {
+      "answer": 2,
+      "summary": "I travel once a year, in spring or autumn. 毎年1回 limits the speaker to one trip and makes the two seasons alternatives.",
+      "options": [
+        "も",
+        "か",
+        "の",
+        "は"
+      ],
+      "choices": [
+        {
+          "why": "も would add spring to something else. “Both in spring and in autumn” would usually be 春も秋も and suggest two occasions, in conflict with 毎年1回. The printed 秋に also leaves the pair incomplete."
+        },
+        {
+          "why": "か yields ［春か秋］に. In a given year the trip takes place in one of the two seasons, exactly matching the stated frequency of once a year."
+        },
+        {
+          "why": "の would make spring a modifier of autumn, as though 秋 belonged to 春. These are independent time choices, with neither specifying a type of the other."
+        },
+        {
+          "why": "は could introduce spring as a topic. 春は秋に would then attach “in autumn” to a statement about spring, with no expression of a choice between the seasons."
+        }
+      ],
+      "binding": "fcad48e63f2d91e2b3f42df63a6f44a09362542b954d98fc3247ca18eb46107e",
+      "pattern": "Noun＋か＋noun gives alternatives. The following に marks the whole phrase 春か秋 as the time. This か sits between the seasons inside a polite statement. It does not turn the sentence into a question.",
+      "sentence": "私は毎年1回、春か秋に旅行をします。",
+      "links": [
+        [
+          "IMABI · Or",
+          "https://imabi.org/or/",
+          "Placing か between alternative noun phrases."
+        ],
+        [
+          "Bee’s · か",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/f500b3b07ce5e1c78cea/",
+          "Questions and alternatives."
+        ],
+        [
+          "Bee’s · も",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/06ccdf06d7529eb8ab46/",
+          "An additional participant or surprising quantity."
+        ],
+        [
+          "Bee’s · の",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/3b2e79bc719379948597/",
+          "Modifier relationships and omitted nouns."
+        ],
+        [
+          "Bee’s · は",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/de77c92e700013835c3f/",
+          "The topic and contrast marker."
+        ],
+        [
+          "Bee’s · に",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/5f945f18ef58973201d6/",
+          "The target, location or direction of an action."
+        ]
+      ]
+    },
+    "reading-q003": {
+      "answer": 4,
+      "summary": "My father eats sushi with his hands. I use chopsticks. The second sentence identifies what the contrast is about.",
+      "options": [
+        "が",
+        "と",
+        "に",
+        "で"
+      ],
+      "choices": [
+        {
+          "why": "が would make 手 the grammatical subject of 食べます, effectively saying that the hands do the eating. The hands are a means the father uses."
+        },
+        {
+          "why": "と would represent either a companion or a link between nouns. The father does not eat in the company of a hand. The next sentence points to a contrast between two ways of eating."
+        },
+        {
+          "why": "に can mark a target or destination, as in 手に取る, “take in one’s hand.” There is no movement onto the hand governed by 食べます here."
+        },
+        {
+          "why": "で answers “using what?” 手で食べます parallels はしを使います. 食べる takes the instrument with で, whereas 使う takes the thing used as its object with を."
+        }
+      ],
+      "binding": "03d6de832333c2d55fcc4f110ed17d0674797dbc124b9239008814b2622fdf21",
+      "pattern": "Instrument＋で＋action. すしを is the food eaten. 手で gives the means of eating it. 父は and 私は establish contrasting topics, and both clauses use polite present forms to describe habits.",
+      "sentence": "父はすしを手で食べます。私ははしを使います。",
+      "links": [
+        [
+          "Tofugu · で",
+          "https://www.tofugu.com/japanese-grammar/particle-de/",
+          "Using で for the tool or means used in an action."
+        ],
+        [
+          "Bee’s · で",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/a2e54fdcf32b8ceaa593/",
+          "Means, setting or circumstances, including 一人で."
+        ],
+        [
+          "Bee’s · を",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/98aa8c57ac91533629ca/",
+          "Direct objects and paths of movement."
+        ],
+        [
+          "Bee’s · が",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/e3b21956ce958d2599e4/",
+          "Subject marking and the contrasting conjunction."
+        ],
+        [
+          "Bee’s · と",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/427566260604d16fb4a9/",
+          "Linking nouns in a complete list."
+        ],
+        [
+          "Bee’s · に",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/5f945f18ef58973201d6/",
+          "The target, location or direction of an action."
+        ]
+      ]
+    },
+    "reading-q004": {
+      "answer": 1,
+      "summary": "The Minamimachi library is larger than the Kitamachi library. The library with より is the standard of comparison.",
+      "options": [
+        "の",
+        "と",
+        "を",
+        "も"
+      ],
+      "choices": [
+        {
+          "why": "の gives 南町としょかんのほう, “the Minamimachi library of the two.” The whole expression takes が, and the predicate 大きい assigns the greater size to it."
+        },
+        {
+          "why": "と can join two comparable items, as in AとBとどちらが大きいですか. Here より already marks the benchmark. と does not attach B to the noun ほう in this statement."
+        },
+        {
+          "why": "を marks an object or path. ほう is a noun, and the predicate 大きい describes a property. Neither takes 南町としょかん as a direct object."
+        },
+        {
+          "why": "も can mean “also,” as in 南町としょかんも大きいです. Inserting it here would leave ほうが without its required link to the name of the library and would not single that library out for the comparison."
+        }
+      ],
+      "binding": "29ceb95a2657c95ceef9098f63b70a704b135c9823c34964a49f0ff766c41969",
+      "pattern": "AよりBのほうが＋adjective. With a noun B, use の to link it to the comparison noun ほう. が marks the selected side as the one displaying the greater degree. 大きいです states the comparison politely.",
+      "sentence": "北町としょかんより南町としょかんのほうが大きいです。",
+      "links": [
+        [
+          "Bunpro · より～のほうが",
+          "https://bunpro.jp/grammar_points/%E3%82%88%E3%82%8A-%E3%81%AE%E3%81%BB%E3%81%86%E3%81%8C",
+          "The comparison standard and the item singled out."
+        ],
+        [
+          "Bee’s · より",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/1b57d2427f26a059944e/",
+          "The benchmark in comparisons."
+        ],
+        [
+          "Bee’s · のほうが",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/1e0b298f6e6f1a09737c/",
+          "The side singled out in a comparison."
+        ],
+        [
+          "Bee’s · の",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/3b2e79bc719379948597/",
+          "Modifier relationships and omitted nouns."
+        ],
+        [
+          "Bee’s · と",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/427566260604d16fb4a9/",
+          "Linking nouns in a complete list."
+        ],
+        [
+          "Bee’s · を",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/98aa8c57ac91533629ca/",
+          "Direct objects and paths of movement."
+        ],
+        [
+          "Bee’s · も",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/06ccdf06d7529eb8ab46/",
+          "An additional participant or surprising quantity."
+        ]
+      ]
+    },
+    "reading-q005": {
+      "answer": 3,
+      "summary": "There is a supermarket, a bookshop and the like near my home. Work back from the printed があります to see what has to form one noun phrase.",
+      "options": [
+        "と",
+        "も",
+        "など",
+        "か"
+      ],
+      "choices": [
+        {
+          "why": "と would normally link two named things as in スーパーと本屋. After a list already opened by や, a final と directly before が has no noun to introduce or predicate that licenses it."
+        },
+        {
+          "why": "も can mark an additional shop in 本屋もあります. That would replace the subject particle が here. The printed が would instead make the invalid sequence もがあります."
+        },
+        {
+          "why": "など can close the whole non-exhaustive list and still be followed by が. The examples are shops near home, and the sentence allows other facilities as well."
+        },
+        {
+          "why": "か can coordinate alternatives in スーパーか本屋, “a supermarket or a bookshop.” The earlier や already introduces coexisting examples. Putting か after the last one would leave 本屋かが with no such alternative structure."
+        }
+      ],
+      "binding": "c6e3ae6286d8b0e26ed287d6227f5b0cbb3082de1071c75430cf0cc2b683bcce",
+      "pattern": "AやBなど＋が＋あります. や introduces examples and など indicates that the list could continue. The place うちの近く takes には. The sentence politely states which facilities exist there.",
+      "sentence": "うちの近くにはスーパーや本屋などがあります。",
+      "links": [
+        [
+          "JLPT Sensei · など",
+          "https://jlptsensei.com/learn-japanese-grammar/%E3%81%AA%E3%81%A9-nado-meaning/",
+          "How to leave a list open after examples."
+        ],
+        [
+          "Bee’s · や",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/6a8f5a639349d9400aaa/",
+          "A list giving representative examples."
+        ],
+        [
+          "Bee’s · など",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/c02a6f347e300f2c53a2/",
+          "Illustrative list items."
+        ],
+        [
+          "Bee’s · が",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/e3b21956ce958d2599e4/",
+          "Subject marking and the contrasting conjunction."
+        ],
+        [
+          "Bee’s · ある",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/82b6cc40ee9a47a969e6/",
+          "Existence of things."
+        ],
+        [
+          "Bee’s · と",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/427566260604d16fb4a9/",
+          "Linking nouns in a complete list."
+        ],
+        [
+          "Bee’s · も",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/06ccdf06d7529eb8ab46/",
+          "An additional participant or surprising quantity."
+        ],
+        [
+          "Bee’s · か",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/f500b3b07ce5e1c78cea/",
+          "Questions and alternatives."
+        ]
+      ]
+    },
+    "reading-q006": {
+      "answer": 3,
+      "summary": "B asks what yesterday’s seaside visit was like. A describes the beautiful surroundings and the many fish.",
+      "options": [
+        "だれ",
+        "どれ",
+        "どう",
+        "いつ"
+      ],
+      "choices": [
+        {
+          "why": "だれでしたか asks “Who was it?” That could pursue the identity of the friend, but A gives no name or description of a person in the reply."
+        },
+        {
+          "why": "どれでしたか asks “Which one was it?” It assumes a set of possible choices. No such set has been presented, and A does not identify one member of a group."
+        },
+        {
+          "why": "どうでしたか asks “How was it?” とてもきれいでした answers with an evaluation in exactly the same past tense. The detail about the fish then illustrates the experience."
+        },
+        {
+          "why": "いつでしたか asks when. A already said きのう, and the reply gives a description instead of another time expression."
+        }
+      ],
+      "binding": "fb325dc5f759abc6836aa6bf117d53aeecb98c4de734b438117dff09e62cda6d",
+      "pattern": "どう＋でしたか asks for a description or evaluation of a past experience. でした is polite past and か marks a question. そうですか first acknowledges A’s news. Compare the present question どうですか.",
+      "sentence": "A「きのう、ともだちと海へ行きました。」　B「そうですか。どうでしたか。」　A「とてもきれいでした。魚がたくさんいました。」",
+      "links": [
+        [
+          "JLPT Sensei · どう",
+          "https://jlptsensei.com/learn-japanese-vocabulary/%E3%81%A9%E3%81%86-dou-meaning/",
+          "Asking how someone finds an experience or situation."
+        ],
+        [
+          "Bee’s · どう",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/d1a5f020535e98da1fa6/",
+          "Asking how."
+        ],
+        [
+          "Bee’s · でした",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/1ee73a40b18d3c02a408/",
+          "Polite past copula."
+        ],
+        [
+          "Bee’s · 誰",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/47c9a42683e927d525fc/",
+          "The ordinary question word for a person."
+        ],
+        [
+          "Bee’s · どれ",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/009b9f874df5741c7763/",
+          "Selecting one of three or more choices."
+        ],
+        [
+          "Bee’s · いつ",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/bb855b2edb8fa2185f19/",
+          "The question word for a point in time."
+        ]
+      ]
+    },
+    "reading-q007": {
+      "answer": 4,
+      "summary": "On the phone, A asks if B has finished the homework. いいえ rules out a response reporting completion.",
+      "options": [
+        "よく",
+        "あまり",
+        "もう",
+        "まだ"
+      ],
+      "choices": [
+        {
+          "why": "よく typically means “often” or “well” when modifying a verb. Neither a frequency nor a judgment about quality answers whether the particular assignment is finished."
+        },
+        {
+          "why": "あまり normally combines with a negative verb or adjective to limit degree, as in あまり進んでいません, “I haven’t made much progress.” The fixed です gives it no such predicate."
+        },
+        {
+          "why": "もう means “already” when used for completion, as in もう終わりました. That answer would go with はい. もうです by itself cannot express the continuing lack of completion here."
+        },
+        {
+          "why": "まだです means “not yet.” Its short form is possible because 終わりましたか supplies the exact action that is still pending. It agrees with the initial いいえ."
+        }
+      ],
+      "binding": "5ac32935dee269063d617be95c37b21ed5372674991b67bdf7103644d2bf8ef5",
+      "pattern": "まだです is the polite short answer to a completion question. Here it stands for まだ終わっていません, “I haven’t finished yet.” The unfinished state continues up to the time of the call.",
+      "sentence": "（電話で）　A「しゅくだいは終わりましたか。」　B「いいえ、まだです。」",
+      "links": [
+        [
+          "JLPT Sensei · まだ",
+          "https://jlptsensei.com/learn-japanese-grammar/%E3%81%BE%E3%81%A0-mada-meaning/",
+          "How まだ signals that something remains undone."
+        ],
+        [
+          "Bee’s · まだ",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/319df777c4a488b2760e/",
+          "Something continuing or not yet done."
+        ],
+        [
+          "Bee’s · もう",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/325983163ae7cae745c4/",
+          "Time and changed circumstances."
+        ],
+        [
+          "Bee’s · よく",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/d3835cc7f63a98614b42/",
+          "Frequency and degree."
+        ],
+        [
+          "Bee’s · あまり",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/3aa6f3040273db9e705e/",
+          "Limited degree with a negative."
+        ],
+        [
+          "Bee’s · ている",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/dfde08df0a3af9c919d6/",
+          "Activity in progress, state or habit."
+        ]
+      ]
+    },
+    "reading-q008": {
+      "answer": 1,
+      "summary": "When it is cold, I don’t want to get out of bed. Identify the word class of さむい before selecting a time expression.",
+      "options": [
+        "ときは",
+        "のときは",
+        "まえに",
+        "のまえに"
+      ],
+      "choices": [
+        {
+          "why": "ときは attaches directly to the complete い-adjective さむい. は sets “when it’s cold” as the topic or condition, and から marks the place one would leave."
+        },
+        {
+          "why": "のときは works after a noun, for example 冬のとき. さむい already modifies the noun とき by itself, so an intervening の would give the wrong connection."
+        },
+        {
+          "why": "まえに would refer to a time before something happens. To say “before it gets cold,” one could use さむくなるまえに. Bare さむいまえに does not supply that change of state."
+        },
+        {
+          "why": "のまえに attaches to a noun, as in 冬のまえに. The printed word is an adjective. This choice also moves the reluctance to a time before the cold conditions."
+        }
+      ],
+      "binding": "e0c566fb4ecb6e1d7ad0cc680a50cf758850de2b3913978c5ec3958e856ab389",
+      "pattern": "い-adjective＋とき＋は gives the condition under which the statement holds. 出る becomes 出たい, then 出たくありません in the polite negative. The speaker describes a recurring reluctance to leave the bed in cold conditions.",
+      "sentence": "さむいときはベッドから出たくありません。",
+      "links": [
+        [
+          "JLPT Sensei · とき",
+          "https://jlptsensei.com/learn-japanese-grammar/%E6%99%82-%E3%81%A8%E3%81%8D-toki-meaning/",
+          "Adjectives, nouns and verbs before とき."
+        ],
+        [
+          "Bee’s · とき",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/3ec9b1831a404c0276b8/",
+          "A time clause with a preceding modifier."
+        ],
+        [
+          "Bee’s · は",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/de77c92e700013835c3f/",
+          "The topic and contrast marker."
+        ],
+        [
+          "Bee’s · 前に",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/8c8827052d68b70ca1f1/",
+          "An event before which something happens."
+        ],
+        [
+          "Bee’s · の",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/3b2e79bc719379948597/",
+          "Modifier relationships and omitted nouns."
+        ],
+        [
+          "Bee’s · たい",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/819bac9f6ddfd587cd8d/",
+          "Desire expressed through the verb stem."
+        ],
+        [
+          "Bee’s · から",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/9985533827ce5beedbe9/",
+          "Source, starting point or reason."
+        ]
+      ]
+    },
+    "reading-q009": {
+      "answer": 2,
+      "summary": "The teacher points to the bicycle parking area over there, then tells the student what to avoid doing here. Contrast あそこ with ここ.",
+      "options": [
+        "おきませんか",
+        "おかないでくださいね",
+        "おきますか",
+        "おいてくださいね"
+      ],
+      "choices": [
+        {
+          "why": "おきませんか uses the polite negative question to invite or suggest parking here. That would direct the student to the very spot the teacher has distinguished from the parking area."
+        },
+        {
+          "why": "おかないでくださいね requests “Please don’t leave your bicycle here.” The か in おかない comes from the negative form of おく. The voiced で connects it to ください."
+        },
+        {
+          "why": "おきますか asks whether the student is going to park here. The teacher has identified the proper area, and はい、わかりました acknowledges an instruction rather than stating an intention to park."
+        },
+        {
+          "why": "おいてくださいね is the affirmative instruction “Please put it here.” Its form is grammatical, but it sends the student to ここ when the teacher has just identified あそこ as the place for bicycles."
+        }
+      ],
+      "binding": "b30012a254339afb52b352f0bbbc79680bbd0ad082ac0fdaa3f60229b960fc38",
+      "pattern": "Verb in the ない form＋でください＋ね. 置く（おく）becomes 置かない, then 置かないでください. This is a polite negative instruction. ね makes it sound like a reminder inviting cooperation. The student acknowledges the direction.",
+      "sentence": "（学校で）　先生「あ、じてんしゃをおくところはあそこです。ここにじてんしゃをおかないでくださいね。」　学生「はい、わかりました。」",
+      "links": [
+        [
+          "JLPT Sensei · ないでください",
+          "https://jlptsensei.com/learn-japanese-grammar/%E3%81%AA%E3%81%84%E3%81%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84-naide-kudasai-meaning/",
+          "How a negative verb forms a request to refrain."
+        ],
+        [
+          "Bee’s · ないでください",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/12f3c42e79787435f54c/",
+          "A request to refrain from an action."
+        ],
+        [
+          "Bee’s · てください",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/8e21283b4614d3fac566/",
+          "Requests built on a verb in the て form."
+        ],
+        [
+          "Bee’s · ませんか",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/b003a8c5af9a659d32f6/",
+          "Polite negative questions and invitations."
+        ],
+        [
+          "Bee’s · ね",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/9e228bcc5ed49ae30ec7/",
+          "Inviting agreement or softening a reminder."
+        ],
+        [
+          "Bee’s · ます",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/b3a9c08179162f2d2b03/",
+          "The polite nonpast form."
+        ],
+        [
+          "Bee’s · か",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/f500b3b07ce5e1c78cea/",
+          "Questions and alternatives."
+        ]
+      ],
+      "source": "The editorial corrects the missing voicing mark in choice 2, おかないて → おかないで (PD-004, reference PDF p. 7). Checked against the astraJLPT editorial key. An official key is [Unavailable — could not verify]. The supplied 13-page restored paper contains no answer grid."
+    },
+    "reading-b001": {
+      "answer": 4,
+      "summary": "There is a pen on the desk. The printed example illustrates how to mark the piece at the star after reconstructing the whole sentence.",
+      "options": [
+        "が",
+        "に",
+        "上",
+        "ペン"
+      ],
+      "choices": [
+        {
+          "why": "が has to follow ペン and close the four pieces immediately before あります. At the star it would precede the noun it must mark or put a different chunk between the subject and predicate."
+        },
+        {
+          "why": "に belongs in the second slot after the complete place expression つくえの上. At the third slot it would leave only one position for the two pieces ペン and が."
+        },
+        {
+          "why": "上 completes つくえの in the first slot. Putting 上 at the star would leave の next to a particle or make the pen part of an unrelated phrase such as つくえのペン."
+        },
+        {
+          "why": "ペン starts ペンが after the completed location phrase. Only slot 3 has both に immediately to the left and room for が to the right. This is why the worked example marks option 4."
+        }
+      ],
+      "pattern": "Object＋の＋position → に → thing＋が → あります. First form つくえの上. The location then takes に. ペン is the object that exists, so it takes が before polite あります.",
+      "sentence": "つくえの上にペンがあります。",
+      "links": [
+        [
+          "Tokyo University of Foreign Studies · あります／います",
+          "https://www.coelang.tufs.ac.jp/mt/ja/gmod/courses/c01/lesson02/step1/explanation/005.html",
+          "Identifying a place with に and an existing object with が."
+        ],
+        [
+          "Bee’s · ある",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/82b6cc40ee9a47a969e6/",
+          "Existence of things."
+        ],
+        [
+          "Bee’s · に",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/5f945f18ef58973201d6/",
+          "The target, location or direction of an action."
+        ],
+        [
+          "Bee’s · が",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/e3b21956ce958d2599e4/",
+          "Subject marking and the contrasting conjunction."
+        ],
+        [
+          "Bee’s · の",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/3b2e79bc719379948597/",
+          "Modifier relationships and omitted nouns."
+        ]
+      ],
+      "source": "Unscored example. The worked solution in the paper gives 3 → 2 → 4 → 1 and marks option 4.",
+      "order": "3 → 2 → ★ 4 → 1"
+    },
+    "reading-q010": {
+      "answer": 3,
+      "summary": "I always take a walk while listening to music. Identify which action connects to the printed います, then fit the accompanying action before it.",
+      "options": [
+        "聞き",
+        "さんぽして",
+        "ながら",
+        "おんがくを"
+      ],
+      "choices": [
+        {
+          "why": "聞き follows its object おんがくを and immediately precedes ながら. It belongs second. In slot 3 there would be no room for both ながら and the walking verb before います."
+        },
+        {
+          "why": "さんぽして is the only chunk ending in て. It goes last to produce さんぽしています. Putting it on the star would interrupt that connection and leave います without the required て form."
+        },
+        {
+          "why": "ながら goes after the stem 聞き and before the main activity さんぽして. That places it at the star and identifies listening as what accompanies the walk."
+        },
+        {
+          "why": "おんがくを is the object of 聞き, so it opens the first phrase. At the star it would be next to さんぽして or leave no room for both 聞きながら and さんぽして."
+        }
+      ],
+      "binding": "44f16d7ba1346b9365f9499f0ebd8d5d6524ecb5f43d8d16f4574937c588df26",
+      "pattern": "Verb stem＋ながら → main verb in て form＋います. Join おんがくを to 聞く, remove ます from 聞きます, then join 聞き to ながら. Both actions have the same subject. With いつも, the polite main predicate describes a habit.",
+      "sentence": "私はいつもおんがくを聞きながらさんぽしています。",
+      "links": [
+        [
+          "JLPT Sensei · ながら",
+          "https://jlptsensei.com/learn-japanese-grammar/%E3%81%AA%E3%81%8C%E3%82%89-nagara-meaning/",
+          "The ます stem and two simultaneous actions."
+        ],
+        [
+          "Bee’s · ながら",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/74e81139ebd44e11ad61/",
+          "The first action as background to a simultaneous main action."
+        ],
+        [
+          "Bee’s · を",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/98aa8c57ac91533629ca/",
+          "Direct objects and paths of movement."
+        ],
+        [
+          "Bee’s · ている",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/dfde08df0a3af9c919d6/",
+          "Activity in progress, state or habit."
+        ]
+      ],
+      "order": "4 → 1 → ★ 3 → 2"
+    },
+    "reading-q011": {
+      "answer": 3,
+      "summary": "Ishikawa thinks Hayashi’s birthday is today. Kiyama corrects the date to next month. Start with the date being rejected.",
+      "options": [
+        "今日",
+        "来月",
+        "なくて",
+        "では"
+      ],
+      "choices": [
+        {
+          "why": "今日 belongs first because it repeats the proposition Kiyama is denying. In slot 3 it would break ではなくて or end up as part of the correction instead of the rejected date."
+        },
+        {
+          "why": "来月 is the replacement date and goes immediately before ですよ. At the star it would leave another piece between the positive answer and the copula."
+        },
+        {
+          "why": "なくて follows では to form the negative connective. In slot 3 it finishes the rejection of 今日 and leaves slot 4 open for 来月."
+        },
+        {
+          "why": "では follows 今日 and starts the negative construction. If では occupied the star, なくて and the correcting noun would both have to fit into the one remaining slot."
+        }
+      ],
+      "binding": "43ba37453d31e70d65eaeb41666d214a663c30572c9080d5da5420a2b17d7c98",
+      "pattern": "Noun A＋ではなくて＋noun B＋です. Take ではない, change the final い to くて, and supply the correction B. いいえ signals disagreement, and the polite ですよ presents new information to the listener.",
+      "sentence": "石川「今日は林さんのたんじょうびですね。」　木山「いいえ、林さんのたんじょうびは今日ではなくて来月ですよ。」",
+      "links": [
+        [
+          "Bunpro · ではなくて／じゃなくて",
+          "https://bunpro.jp/grammar_points/%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8F%E3%81%A6-%E3%81%98%E3%82%83%E3%81%AA%E3%81%8F%E3%81%A6",
+          "Replacing a mistaken identification with a correction."
+        ],
+        [
+          "Bee’s · ではなくて",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/007cf1846aaa85af7637/",
+          "A negative link that introduces a correction."
+        ],
+        [
+          "Bee’s · ではない",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/6f4329dd4f726dc5f95b/",
+          "The negative form of a noun predicate."
+        ],
+        [
+          "Bee’s · くて",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/db85b4b3fa5e94e99a46/",
+          "Connecting an い-adjective to the next description."
+        ]
+      ],
+      "order": "1 → 4 → ★ 3 → 2"
+    },
+    "reading-q012": {
+      "answer": 2,
+      "summary": "When I was a child, I wanted a blue bicycle. First complete 子どもの, then identify what the speaker wanted.",
+      "options": [
+        "が",
+        "じてんしゃ",
+        "ころ",
+        "青い"
+      ],
+      "choices": [
+        {
+          "why": "が marks the thing wanted. It belongs after the complete phrase 青いじてんしゃ and directly before ほしかったです. At the star it would precede the head noun or strand another chunk after が."
+        },
+        {
+          "why": "じてんしゃ is the noun between its modifier 青い and the particle が. With 子どものころ complete in slot 1 and 青い in slot 2, the bicycle belongs in slot 3."
+        },
+        {
+          "why": "ころ attaches immediately to the printed 子どもの. Moving this time noun to the star would lose the childhood time frame and put the time expression where the desired object belongs."
+        },
+        {
+          "why": "青い must introduce the noun it describes. It belongs in slot 2. At the star there would be room for じてんしゃ or が, but not both in the required order."
+        }
+      ],
+      "binding": "3f19f46961c47d25a7e9f93df93ca299cbc273da64a056c2ed8887b9ffff05f2",
+      "pattern": "Life stage＋のころ → い-adjective＋noun＋が → ほしかったです. The time expression first identifies childhood. 青い directly describes the bicycle. Change ほしい to ほしかった and add です for the polite past of a desire.",
+      "sentence": "私は子どものころ青いじてんしゃがほしかったです。",
+      "links": [
+        [
+          "JLPT Sensei · がほしい",
+          "https://jlptsensei.com/learn-japanese-grammar/%E3%81%8C%E3%81%BB%E3%81%97%E3%81%84-ga-hoshii-%E3%81%8C%E6%AC%B2%E3%81%97%E3%81%84-meaning/",
+          "The particle on a desired thing and adjectival inflection."
+        ],
+        [
+          "Bee’s · 欲しい",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/7bfe7863d351e8662b81/",
+          "How to express a desire for a particular thing."
+        ],
+        [
+          "Bee’s · が",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/e3b21956ce958d2599e4/",
+          "Subject marking and the contrasting conjunction."
+        ],
+        [
+          "Bee’s · ころ",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/a2c9771751e3e144ead5/",
+          "A period associated with a life stage or event."
+        ],
+        [
+          "Bee’s · の",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/3b2e79bc719379948597/",
+          "Modifier relationships and omitted nouns."
+        ],
+        [
+          "JLPT Sensei · ころ／ごろ",
+          "https://jlptsensei.com/learn-japanese-grammar/%E9%A0%83-%E3%81%93%E3%82%8D-%E3%81%94%E3%82%8D-meaning/",
+          "How a noun with の specifies a period of life."
+        ]
+      ],
+      "order": "3 → 4 → ★ 2 → 1"
+    },
+    "reading-q013": {
+      "answer": 1,
+      "summary": "After doing chores such as watering the garden flowers and cleaning my room, I went shopping. The two forms based on する do different jobs.",
+      "options": [
+        "した",
+        "そうじを",
+        "あとで",
+        "したり"
+      ],
+      "choices": [
+        {
+          "why": "した is the list-closing する in the た form. It follows the second たり and precedes あとで, so it lands on the star. It turns both example chores into the completed activity."
+        },
+        {
+          "why": "そうじを completes へやの in slot 1 and gives the object of the second chore. Putting it in slot 3 would detach it from の and leave too little room for the verb and あとで."
+        },
+        {
+          "why": "あとで ends the time clause just before the printed comma. It must follow the complete list ending in した. At the star it would leave one unsatisfied chunk between the time marker and the clause boundary."
+        },
+        {
+          "why": "したり attaches to そうじを in slot 2 to match the earlier やったり. Moving it to the star would put the closing した in the wrong place or leave したりあとで, which lacks the required completed verb."
+        }
+      ],
+      "binding": "359766ab37107ce8db070b79c8c7968e24ac120b085f1136cb592047a90f66fe",
+      "pattern": "Vたり、Vたりする → Vたり、Vたりした＋あとで. First make へやのそうじを. Match やったり with したり, then put the する that completes the entire list into the plain past した. あとで places the polite past shopping trip after those chores.",
+      "sentence": "きょうはにわの花に水をやったり、へやのそうじをしたりしたあとで、買い物に行きました。",
+      "links": [
+        [
+          "JLPT Sensei · たり～たりする",
+          "https://jlptsensei.com/learn-japanese-grammar/%E3%81%9F%E3%82%8A%EF%BD%9E%E3%81%9F%E3%82%8A%E3%81%99%E3%82%8B-tari-tari-suru-meaning/",
+          "Building an illustrative list of activities with り."
+        ],
+        [
+          "Bee’s · たり",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/064630472c6982ba48a0/",
+          "The plain past form plus り for illustrative actions."
+        ],
+        [
+          "Bee’s · たりする",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/e28103a0c5b76219099b/",
+          "Using する to complete the list."
+        ],
+        [
+          "Bee’s · た",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/4cef96814184d968c644/",
+          "Plain past in a clause."
+        ],
+        [
+          "Bee’s · 後で",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/184c1a3ae90a8bf6651c/",
+          "A subsequent action."
+        ],
+        [
+          "JLPT Sensei · 後で",
+          "https://jlptsensei.com/learn-japanese-grammar/%E5%BE%8C%E3%81%A7-%E3%81%82%E3%81%A8%E3%81%A7-ato-de-meaning/",
+          "The form of the completed action before あとで."
+        ]
+      ],
+      "source": "The fixed opening uses the editorial restoration of やったり (PD-007, reference PDF p. 8). Checked against the astraJLPT editorial key. An official key is [Unavailable — could not verify]. The supplied 13-page restored paper contains no answer grid.",
+      "order": "2 → 4 → ★ 1 → 3"
+    },
+    "reading-q014": {
+      "answer": 2,
+      "summary": "Jones is still listing the library’s holdings. Foreign books are followed by an additional category, CDs and DVDs.",
+      "options": [
+        "だから",
+        "それから",
+        "すぐ",
+        "もう"
+      ],
+      "choices": [
+        {
+          "why": "だから means “therefore.” A library’s having foreign books is not offered as the cause of its having CDs and DVDs. The repeated も presents parallel examples."
+        },
+        {
+          "why": "それから continues the list with “and also.” It adds a different type of material to the books and magazines already mentioned. No claim about when the media arrived is needed."
+        },
+        {
+          "why": "すぐ would put the focus on immediacy, as though the CDs appeared right after a prior event. These sentences describe what was available. They do not tell us about an action done quickly."
+        },
+        {
+          "why": "もう might mean “already” or “one more,” depending on the construction. There is no earlier stage by which the CDs were expected to arrive and no count such as もう一つ. The writer is simply adding information."
+        }
+      ],
+      "binding": "eef867c03fb7040038a36c36c405028b2889f45fb943d98a381f3828d0ae162e",
+      "pattern": "Completed sentence＋それから、next sentence. This neutral connector can introduce further information in a list. Both surrounding clauses use polite past もありました to present more things the writer found on the same visit.",
+      "sentence": "外国の本もありました。それから、CDやDVDもありました。",
+      "links": [
+        [
+          "JLPT Sensei · それから",
+          "https://jlptsensei.com/learn-japanese-grammar/%E3%81%9D%E3%82%8C%E3%81%8B%E3%82%89-sore-kara-meaning/",
+          "Using それから to introduce another item or event."
+        ],
+        [
+          "Bee’s · それから",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/f791d1edc8db5d2c1714/",
+          "Addition or temporal succession."
+        ],
+        [
+          "Bee’s · だから",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/7ff97b2f65b6ae3f7b97/",
+          "A consequence following a reason."
+        ],
+        [
+          "Bee’s · すぐ",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/d05c91f864ef6c93868f/",
+          "An action with little or no delay."
+        ],
+        [
+          "Bee’s · もう",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/325983163ae7cae745c4/",
+          "Time and changed circumstances."
+        ],
+        [
+          "Bee’s · も",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/06ccdf06d7529eb8ab46/",
+          "An additional participant or surprising quantity."
+        ],
+        [
+          "Bee’s · ある",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/82b6cc40ee9a47a969e6/",
+          "Existence of things."
+        ]
+      ]
+    },
+    "reading-q015": {
+      "answer": 1,
+      "summary": "Jones borrowed a magazine and a DVD on the first visit. また introduces a wish to borrow such items again.",
+      "options": [
+        "かりたいです",
+        "かりてください",
+        "かりませんか",
+        "かりていますか"
+      ],
+      "choices": [
+        {
+          "why": "かりたいです naturally keeps the borrower as 私 and expresses what that person wants to do on a return visit. The topic and the items connect directly to the previous sentence."
+        },
+        {
+          "why": "かりてください turns the ending into an instruction to listeners, “please borrow them.” Although the essay is read to classmates, the previous borrowing was the writer’s own, and また would now assume a previous loan to the listeners."
+        },
+        {
+          "why": "かりませんか could invite others to borrow items together. There has been no move from the first-person account to making joint plans, and the fixed ending of the essay is a statement."
+        },
+        {
+          "why": "かりていますか asks whether someone is borrowing or has items out on loan. It switches the focus to another person’s current activity, leaving the writer’s first visit and また disconnected."
+        }
+      ],
+      "binding": "8160ae50f4d4b23921e692f36ead7d955fc123649eb48ddde2affc729b05147c",
+      "pattern": "Verb stem＋たいです gives the speaker’s own desire in polite language. Remove ます from かります and add たいです. The place of borrowing takes で. また points forward to a repeat of the action in かりました.",
+      "sentence": "私は旅行のざっしとえいがのDVDをかりました。また西としょかんでざっしやDVDをかりたいです。",
+      "links": [
+        [
+          "JLPT Sensei · たい",
+          "https://jlptsensei.com/learn-japanese-grammar/%E3%81%9F%E3%81%84-tai-meaning/",
+          "A verb stem expressing what the speaker wants to do."
+        ],
+        [
+          "Bee’s · たい",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/819bac9f6ddfd587cd8d/",
+          "Desire expressed through the verb stem."
+        ],
+        [
+          "Bee’s · また",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/35a08bff92ef5b1fbc23/",
+          "Repetition and expressions for meeting again."
+        ],
+        [
+          "Bee’s · てください",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/8e21283b4614d3fac566/",
+          "Requests built on a verb in the て form."
+        ],
+        [
+          "Bee’s · ませんか",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/b003a8c5af9a659d32f6/",
+          "Polite negative questions and invitations."
+        ],
+        [
+          "Bee’s · ている",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/dfde08df0a3af9c919d6/",
+          "Activity in progress, state or habit."
+        ]
+      ]
+    },
+    "reading-q016": {
+      "answer": 4,
+      "summary": "Chin has just introduced a favorite restaurant. The next sentence gives its name, Haru.",
+      "options": [
+        "の",
+        "で",
+        "と",
+        "は"
+      ],
+      "choices": [
+        {
+          "why": "の already connects 食堂 to 名前. A second の would treat 名前 as a modifier of 春, where the sentence needs to identify what the name is."
+        },
+        {
+          "why": "で could mark a location or means before an action, or connect nominal predicates. Here the name itself is being identified. There is no action or first complete assertion for で to connect."
+        },
+        {
+          "why": "と can mark the words of a name before a naming verb, as in 「春」といいます. In that construction it follows the name, and いいます supplies the predicate. The gap here comes before 「春」."
+        },
+        {
+          "why": "は separates the known topic 食堂の名前 from its value 「春」です. The next sentence then uses 「春」 as a place one can visit, confirming that this is the restaurant’s name."
+        }
+      ],
+      "binding": "6090906e7979cb31859ce81ba679e60e84916c3f405773c9b1907c81f079cf4a",
+      "pattern": "N₁のN₂＋は＋proper name＋です. The restaurant is already established. 食堂の名前 becomes the topic and the quoted name is the new information. です makes this a polite identifying sentence.",
+      "sentence": "北町には私の好きな食堂があります。食堂の名前は「春」です。",
+      "links": [
+        [
+          "Tae Kim · Introduction to particles",
+          "https://guidetojapanese.org/learn/grammar/particlesintro",
+          "How は introduces a topic for a following comment."
+        ],
+        [
+          "Bee’s · は",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/de77c92e700013835c3f/",
+          "The topic and contrast marker."
+        ],
+        [
+          "Bee’s · の",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/3b2e79bc719379948597/",
+          "Modifier relationships and omitted nouns."
+        ],
+        [
+          "Bee’s · で",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/a2e54fdcf32b8ceaa593/",
+          "Means, setting or circumstances, including 一人で."
+        ],
+        [
+          "Bee’s · と",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/427566260604d16fb4a9/",
+          "Linking nouns in a complete list."
+        ],
+        [
+          "Bee’s · です",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/36c7185f86fcf0b45b00/",
+          "Polite sentences with a nominal predicate."
+        ]
+      ]
+    },
+    "reading-q017": {
+      "answer": 3,
+      "summary": "After eating at Haru and buying ice cream, Chin goes home. The sentence follows one person’s usual sequence of actions.",
+      "options": [
+        "来ます",
+        "来るからです",
+        "帰ります",
+        "帰るからです"
+      ],
+      "choices": [
+        {
+          "why": "来ます means “comes” toward a reference point. It would fit an account of a visitor coming to the speaker’s house. Here Chin is the person finishing an outing and returning to their own home, for which 帰る is the ordinary choice."
+        },
+        {
+          "why": "来るからです means “it is because someone comes.” Along with the unsuitable direction, it adds a reason clause. The preceding statement that an ice cream shop is next door does not call for an explanation of this kind."
+        },
+        {
+          "why": "帰ります completes the routine in order. The person who has eaten and bought ice cream returns home. に marks the destination and the final ます matches the essay’s polite narration."
+        },
+        {
+          "why": "帰るからです gets the return verb right but means “it is because I go home.” That presents the routine as a reason for something previously stated. The paragraph simply reports related places and what the writer usually does at them."
+        }
+      ],
+      "binding": "8eabff732b8b5a52f0742d77867dcc56a464cb9f4c7f0ba8f459c8ca5495ee65",
+      "pattern": "Vてから → Vて → destination＋に帰ります. 食べてから puts eating first. 買って links the purchase to the final action. いつも makes the polite nonpast a habitual statement. 帰る describes a return to one’s home or base.",
+      "sentence": "いつも「春」でごはんを食べてから、アイスを買って、家に帰ります。",
+      "links": [
+        [
+          "JLPT Sensei · 帰る",
+          "https://jlptsensei.com/learn-japanese-vocabulary/%E5%B8%B0%E3%82%8B-%E3%81%8B%E3%81%88%E3%82%8B-kaeru-meaning/",
+          "Returning home or to a place one belongs."
+        ],
+        [
+          "Bee’s · 来る",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/792ec616b4c0fa018bb5/",
+          "Motion toward the reference point."
+        ],
+        [
+          "Bee’s · からだ",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/55a5b00745e50c4e272a/",
+          "Presenting the reason for a fact."
+        ],
+        [
+          "Bee’s · てから",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/f730cc893541ff4735d1/",
+          "Temporal sequence."
+        ],
+        [
+          "Bee’s · に",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/5f945f18ef58973201d6/",
+          "The target, location or direction of an action."
+        ],
+        [
+          "Bee’s · ます",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/b3a9c08179162f2d2b03/",
+          "The polite nonpast form."
+        ]
+      ],
+      "words": [
+        "141",
+        "19"
+      ]
+    },
+    "reading-q018": {
+      "answer": 4,
+      "summary": "What will the writer do tomorrow? Separate the visit next week from the preparation tomorrow. The missing object of 買いに行きます comes from the preceding sentence.",
+      "options": [
+        "うちに友だちがあそびに来ます。",
+        "うちで友だちとばんご飯を食べます。",
+        "店に食べ物を買いに行きます。",
+        "店にテーブルを買いに行きます。"
+      ],
+      "choices": [
+        {
+          "why": "The visit is real, but 来週 directly dates it next week. あした appears only later, in the sentence about what the writer will do to prepare.",
+          "evidence": [
+            [
+              "Paragraph 1",
+              "来週はじめてうちに友だちがあそびに来ます。",
+              "Next week a friend is coming over to my place for the first time."
+            ]
+          ],
+          "trap": "Wrong day"
+        },
+        {
+          "why": "The writer wants to have dinner with the visitor. 食べたい expresses the wish, and there is no statement that they will eat together tomorrow. The upcoming visit motivates a separate errand.",
+          "evidence": [
+            [
+              "Paragraph 1",
+              "来週はじめてうちに友だちがあそびに来ます。",
+              "Next week a friend is coming over for the first time."
+            ],
+            [
+              "Paragraph 1",
+              "いっしょにばんご飯を食べたいですが",
+              "I would like to have dinner together, but…"
+            ]
+          ],
+          "trap": "Intention mistaken for tomorrow’s plan"
+        },
+        {
+          "why": "The dinner could suggest groceries, but the writer never says food is missing. ですから connects the errand directly to the lack of a table. The proposed food purchase is an unsupported substitution.",
+          "evidence": [
+            [
+              "Paragraph 1",
+              "うちにはテーブルがありません。",
+              "There is no table at my place."
+            ],
+            [
+              "Paragraph 1",
+              "ですから、あした店に買いに行きます。",
+              "So tomorrow I’ll go to the store to buy one."
+            ]
+          ],
+          "trap": "Wrong purchase"
+        },
+        {
+          "why": "あした fixes the date and 店に identifies the destination. 買いに gives the purpose. Since テーブル is the immediately preceding missing item, supplying テーブルを after 店に recovers the object of the purchase.",
+          "evidence": [
+            [
+              "Paragraph 1",
+              "うちにはテーブルがありません。ですから、あした店に買いに行きます。",
+              "I have no table at home. So tomorrow I’ll go to the store to buy one."
+            ]
+          ],
+          "trap": ""
+        }
+      ],
+      "binding": "2bb4ffcb036ab463dcc288c0c6f318ab2acefdd78f8daa49a5c6763652876a5d",
+      "words": [
+        "96",
+        "274",
+        "381",
+        "194",
+        "278",
+        "19",
+        "84",
+        "379",
+        "32",
+        "249",
+        "301",
+        "380",
+        "197",
+        "240"
+      ]
+    },
+    "reading-q019": {
+      "answer": 4,
+      "summary": "What does Kitayama want Kuroki to know? Keep track of who will do the calling and what happens just before it.",
+      "options": [
+        "11時半ごろ電話してください。",
+        "11時半ごろY電気に行きます",
+        "11時半ごろ会社に帰ってください。",
+        "11時半ごろもう一回電話します。"
+      ],
+      "choices": [
+        {
+          "why": "Kitayama already made the first call. The quoted 電話します promises another call by that same speaker. 電話してください would ask Kuroki to do it, changing a promise into a request.",
+          "evidence": [
+            [
+              "Memo · line 5",
+              "Y電気の北山さんから電話がありました。",
+              "There was a call from Kitayama at Y Electric."
+            ],
+            [
+              "Memo · line 6",
+              "会社に帰ってから、すぐにまた電話します。",
+              "I’ll phone again as soon as I return to the office."
+            ]
+          ],
+          "trap": "Caller reversed"
+        },
+        {
+          "why": "Being back at the office around 11:30 is a timing clue. The named outward trip is to the bank. The message does not announce a trip to Y Electric at that time. It promises a call after returning.",
+          "evidence": [
+            [
+              "Memo · line 6",
+              "今から銀行へ行きますから、11時半ごろまで会社にいません。",
+              "I’m going to the bank now, so I’ll be out of the office until around 11:30."
+            ],
+            [
+              "Memo · line 6",
+              "会社に帰ってから、すぐにまた電話します。",
+              "As soon as I get back to the office, I’ll call again."
+            ]
+          ],
+          "trap": "Background detail mistaken for message"
+        },
+        {
+          "why": "Kitayama is the person leaving and returning. 帰ってから puts that return before Kitayama’s call. There is no request that Kuroki return to the office.",
+          "evidence": [
+            [
+              "Memo · line 6",
+              "今から銀行へ行きますから",
+              "because I’m going to the bank now"
+            ],
+            [
+              "Memo · line 6",
+              "会社に帰ってから、すぐにまた電話します。",
+              "I’ll call again as soon as I get back to the office."
+            ]
+          ],
+          "trap": "Wrong actor and speech act"
+        },
+        {
+          "why": "The anticipated return is around 11:30. すぐに makes the next call follow it immediately, and また means the same as もう一回 in this option. The time is approximate rather than an exact appointment.",
+          "evidence": [
+            [
+              "Memo · line 6",
+              "11時半ごろまで会社にいません。会社に帰ってから、すぐにまた電話します。",
+              "I’ll be out of the office until around 11:30. I’ll call again as soon as I get back."
+            ]
+          ],
+          "trap": ""
+        }
+      ],
+      "binding": "2b026a3f25ed15b2d499e3b28be1dfd62bbc7c138d907a04096df985099a5e08",
+      "words": [
+        "352",
+        "86",
+        "382",
+        "384",
+        "383",
+        "267",
+        "288",
+        "141",
+        "337",
+        "269",
+        "385",
+        "167",
+        "407"
+      ]
+    },
+    "reading-q020": {
+      "answer": 2,
+      "summary": "Where did Minji and the friend go during summer vacation? Identify the speaker of the invitation before deciding whose parents and which country are involved.",
+      "options": [
+        "日本にある「私」のりょうしんの家",
+        "日本にある友だちのりょうしんの家",
+        "「私」の国にある友だちの家",
+        "「私」の国にある「私」のりょうしんの家"
+      ],
+      "choices": [
+        {
+          "why": "The subject introducing the quotation is the friend. Inside it, the person saying 帰ります is going to that person’s own parents. Minji receives the invitation. Nothing assigns this home to Minji’s parents.",
+          "evidence": [
+            [
+              "Paragraph 1",
+              "大学の日本人の友だちが「8月にりょうしんの家に帰ります。いっしょに行きませんか。東京から電車で3時間かかりますが、すずしいですよ。」",
+              "My Japanese friend at university said, “I’m going back to my parents’ home in August. Would you like to come along? It takes three hours by train from Tokyo, but it’s cool there.”"
+            ]
+          ],
+          "trap": "Possessor reversed"
+        },
+        {
+          "why": "The invitation identifies the friend’s parents’ home and describes reaching it by train from Tokyo. Minji excludes going back to Minji’s own country, and the next paragraph confirms they took the proposed trip. Of the stated alternatives, these clues select the friend’s parents’ home in Japan.",
+          "evidence": [
+            [
+              "Paragraph 1",
+              "大学の日本人の友だちが「8月にりょうしんの家に帰ります。いっしょに行きませんか。東京から電車で3時間かかりますが、すずしいですよ。」",
+              "My Japanese friend at university said, “I’m going back to my parents’ house in August. Shall we go together? It takes three hours by train from Tokyo, but it’s cool there.”"
+            ],
+            [
+              "Paragraph 1",
+              "私は夏休みに国に帰りませんから",
+              "since I won’t return to my own country during the vacation"
+            ],
+            [
+              "Paragraph 2",
+              "私たちは夏休みが始まってから、すぐ行きました。",
+              "We went as soon as summer vacation began."
+            ]
+          ],
+          "trap": ""
+        },
+        {
+          "why": "The first sentence is the friend’s invitation and specifies a parental home. The second is Minji’s own statement ruling out travel to Minji’s country. The passage never locates the friend’s own residence there.",
+          "evidence": [
+            [
+              "Paragraph 1",
+              "8月にりょうしんの家に帰ります。",
+              "I’m returning to my parents’ home in August."
+            ],
+            [
+              "Paragraph 1",
+              "私は夏休みに国に帰りませんから",
+              "since I won’t go back to my country during summer vacation"
+            ]
+          ],
+          "trap": "Wrong country and destination"
+        },
+        {
+          "why": "This would require the very trip home that Minji says will not happen. The mother who appears at the destination is explicitly the friend’s mother, in keeping with the friend’s invitation.",
+          "evidence": [
+            [
+              "Paragraph 1",
+              "私は夏休みに国に帰りませんから、うれしかったです。",
+              "I was glad because I wasn’t going back to my own country during summer vacation."
+            ],
+            [
+              "Paragraph 2",
+              "友だちのお母さんはにわでやさいに水をやっていました。",
+              "My friend’s mother was watering vegetables in the garden."
+            ]
+          ],
+          "trap": "Direct contradiction and wrong family"
+        }
+      ],
+      "binding": "6937d81bb711db0d9ea943bec9bc586d85b3f2f5e012ef78267b21de6e37fe8d",
+      "words": [
+        "386",
+        "388",
+        "194",
+        "148",
+        "249",
+        "141",
+        "84",
+        "389",
+        "342",
+        "341",
+        "387",
+        "390",
+        "142",
+        "337",
+        "391"
+      ]
+    },
+    "reading-q021": {
+      "answer": 3,
+      "summary": "Why did Minji eat the vegetable that day? Look for the cause attached to 食べました. The earlier actions and the later verdict on the flavor answer different questions.",
+      "options": [
+        "自分でとったやさいだったから",
+        "友だちが作ったやさいだったから",
+        "友だちのお母さんが「私」を見ていたから",
+        "友だちが「おいしいですよ。」と言ったから"
+      ],
+      "choices": [
+        {
+          "why": "お母さんが identifies the subject of both とって and 洗いました. Minji was the recipient, so the proposed reason that Minji personally picked it fails before the question of motivation even arises.",
+          "evidence": [
+            [
+              "Paragraph 2",
+              "お母さんがやさいを一つとって、水で洗いました。",
+              "The mother picked one vegetable and washed it with water."
+            ]
+          ],
+          "trap": "Wrong person picked it"
+        },
+        {
+          "why": "The garden activity is attributed to the mother. Nothing says the friend grew the vegetable, and the closing remark gives Minji’s opinion after tasting it. Neither line supplies the proposed reason for eating.",
+          "evidence": [
+            [
+              "Paragraph 2",
+              "友だちのお母さんはにわでやさいに水をやっていました。",
+              "My friend’s mother was watering the vegetables in the garden."
+            ],
+            [
+              "Paragraph 3",
+              "お母さんのやさいはとてもおいしかったです。",
+              "The mother’s vegetable was delicious."
+            ]
+          ],
+          "trap": "Unsupported grower and cause"
+        },
+        {
+          "why": "でも announces the exception to Minji’s usual behavior. The second から attaches directly to お母さんが見ていました and explains 食べました. Minji is the person eating under the mother’s gaze.",
+          "evidence": [
+            [
+              "Paragraph 2",
+              "私はやさいがきらいですから、いつもは食べません。でも、お母さんが見ていましたから、食べました。",
+              "I dislike vegetables, so I usually don’t eat them. But the mother was watching, so I ate it."
+            ]
+          ],
+          "trap": ""
+        },
+        {
+          "why": "The mother makes the comment about flavor when offering the vegetable. The friend speaks only after Minji has eaten. Even the mother’s assurance about taste is separate from the explicitly stated reason that she was watching.",
+          "evidence": [
+            [
+              "Paragraph 2",
+              "お母さんがやさいを一つとって、水で洗いました。そして、「どうぞ。おいしいですよ。」と言って、くれました。",
+              "The mother picked a vegetable, washed it and gave it to me, saying, “Here you are. It’s delicious.”"
+            ],
+            [
+              "Paragraph 2",
+              "友だちが「今日は食べましたね。」とわらいました。",
+              "My friend laughed and said, “You ate it today, didn’t you?”"
+            ]
+          ],
+          "trap": "Speaker swap"
+        }
+      ],
+      "binding": "9f38eb26c2e996ab04e84d1b72b3389fa9e569bfc70065af7883db500d347cad",
+      "words": [
+        "392",
+        "394",
+        "395",
+        "99",
+        "393",
+        "33",
+        "391",
+        "396",
+        "397",
+        "398",
+        "400",
+        "399",
+        "92",
+        "194",
+        "160",
+        "270"
+      ]
+    },
+    "reading-q022": {
+      "answer": 1,
+      "summary": "Mina wants a tennis class in East Park on Sunday morning. Which class should she attend? Check the weekday, time and park separately in each schedule row.",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "choices": [
+        {
+          "why": "The weekday column has 日 for Sunday. The whole 9–11 session falls before noon, and 東こうえん is the requested park. All three conditions hold for this class.",
+          "evidence": [
+            [
+              "Schedule · row A",
+              "A日①4月3日、②10日、③17日9時〜11時東こうえん",
+              "A. Sundays, April 3, 10 and 17, from 9 to 11 a.m. in East Park."
+            ]
+          ],
+          "trap": ""
+        },
+        {
+          "why": "This class has the correct weekday and the same morning hours as A. Its final field says 西, west. Mina specifically needs 東, east.",
+          "evidence": [
+            [
+              "Schedule · row B",
+              "B日①4月10日、②17日、③24日9時〜11時西こうえん",
+              "B. Sundays, April 10, 17 and 24, from 9 to 11 a.m. in West Park."
+            ]
+          ],
+          "trap": "Wrong park"
+        },
+        {
+          "why": "The hours and the park match. The weekday immediately after C is 土, short for 土曜日. Saturday morning does not meet the Sunday condition.",
+          "evidence": [
+            [
+              "Schedule · row C",
+              "C土①5月7日、②14日、③21日9時〜11時東こうえん",
+              "C. Saturdays, May 7, 14 and 21, from 9 to 11 a.m. in East Park."
+            ]
+          ],
+          "trap": "Wrong weekday"
+        },
+        {
+          "why": "The row has both 日 and 東こうえん. Converting the 24-hour times gives 2 to 4 in the afternoon. Mina asked for 午前, the morning.",
+          "evidence": [
+            [
+              "Schedule · row D",
+              "D日①5月15日、②22日、③29日14時〜16時東こうえん",
+              "D. Sundays, May 15, 22 and 29, from 2 to 4 p.m. in East Park."
+            ]
+          ],
+          "trap": "Wrong time of day"
+        }
+      ],
+      "binding": "81754be2b7f6784b3adf54ae7799ce23dde52bdc637523edc6c65885e749c41a",
+      "words": [
+        "401",
+        "163",
+        "164",
+        "402",
+        "403",
+        "404",
+        "170",
+        "405",
+        "406",
+        "188",
+        "191"
+      ],
+      "source": "The schedule quotes follow the editorial table in row order. The lesson numbers are provisionally restored in PD-011. Weekdays, times and places match the reference PDF, p. 13. Checked against the astraJLPT editorial key. An official key is [Unavailable — could not verify]. The supplied 13-page restored paper contains no answer grid."
+    }
+  }
+}
