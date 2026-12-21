@@ -1,0 +1,1567 @@
+{
+  "unit": "N3_07_2026",
+  "source": "Partial practice reconstruction. Checked against the site’s editorial key and the available solved passages of the comparison PDF. Official key [Unavailable — could not verify].",
+  "dictionary": {
+    "1001": {
+      "word": "思い出す（おもいだす）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "remember; recall; recollect",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "過去のこと、忘れていたことを心によみがえらせる。",
+          "To bring past or forgotten things back to mind."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "忘れていた事を何かの機会に思い浮かべる。",
+          "To think again of something forgotten when the occasion arises."
+        ]
+      ]
+    },
+    "1068": {
+      "word": "浅い（あさい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "shallow",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "表面から底まで、また入り口から奥までの距離が短い。深さが少ない。",
+          "The distance from surface to bottom or entrance to back is short. Little depth."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "△比較の対象とする（一般に予測される）ものと比べ、底・奥までの距離が短い様子だ。",
+          "The distance to the bottom or back is short relative to a comparison or the usual expectation."
+        ]
+      ]
+    },
+    "1269": {
+      "word": "内容（ないよう）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "content(s)",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "文章や話などの中で伝えようとしている事柄。意味。",
+          "What a text or conversation intends to convey. Meaning."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "そのものの内部を構成していて、そのものを価値づけるもの。",
+          "What constitutes the inside of something and gives it value."
+        ]
+      ]
+    },
+    "1326": {
+      "word": "欠席（けっせき）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "absence",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "出席すべき会合などに出ないこと。",
+          "Failing to attend a gathering or the like at which one should be present."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "出るべき会合などに出ないこと。",
+          "Failing to attend a meeting one should attend."
+        ]
+      ]
+    },
+    "1415": {
+      "word": "容器（ようき）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a receptacle",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "物を入れるうつわ。",
+          "A vessel for holding things."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "中に何かを入れるためのもの。",
+          "Something for putting things in."
+        ]
+      ]
+    },
+    "1417": {
+      "word": "イメージ（いめーじ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "an image",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "ある物事についていだく全体的な感じ。",
+          "The overall feeling one has about something."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "そのものの全体的な印象。",
+          "The general impression of something."
+        ]
+      ]
+    },
+    "1430": {
+      "word": "珍しい（めずらしい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "rare",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "見聞きすることがまれである。",
+          "Rarely seen or heard."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "一般には見たり 聞いたり することがほとんど△予測（期待）できなかったりする物や事柄に接する様子だ。",
+          "Encountering something one would ordinarily hardly expect to see or hear."
+        ]
+      ]
+    },
+    "1570": {
+      "word": "眩しい（まぶしい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "dazzling",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "光が強すぎて、まともに見にくい。",
+          "The light is too intense to look at directly."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "そのものの△発する（反射する）光が強過ぎて、見続けていられない様子だ。",
+          "The light emitted or reflected is too strong to keep looking at."
+        ]
+      ]
+    },
+    "1852": {
+      "word": "結ぶ（むすぶ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "tie (up)",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "ひもなど、細長いものを組んでつなぐ。",
+          "To intertwine and connect long, thin things such as cords."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "二度からめて輪を作った糸などの両端を引っ張って、すぐにはほどけないようにする。",
+          "To pull on both ends of thread looped twice so it will not come undone easily."
+        ]
+      ]
+    },
+    "2031": {
+      "word": "不要（ふよう）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "unnecessary",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "必要でないこと。",
+          "Being unnecessary."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "（さしあたっては）必要でない△こと（様子）。",
+          "Being unnecessary for the time being."
+        ]
+      ]
+    },
+    "2156": {
+      "word": "暖かい（あたたかい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "warm",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "寒すぎもせず、暑すぎもせず、程よい気温である。",
+          "The air is at a pleasant temperature, neither too cold nor too hot."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "適度の温度があって、寒さ・冷たさなどによる不快感を受けることがない様子だ。",
+          "The temperature is moderate and causes no discomfort from cold."
+        ]
+      ]
+    },
+    "2282": {
+      "word": "厳しい（きびしい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "tough",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "いいかげんな対処が許されないさま。困難が多くて、大変なさま。",
+          "Calling for more than a halfhearted response. Very demanding because of many difficulties."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "安易な気持では対処できない状況に置かれ、それ△を克服する（に耐え抜く）のに大変な努力が要る様子だ。",
+          "A situation that cannot be dealt with casually and demands great effort to overcome or endure."
+        ]
+      ]
+    },
+    "2344": {
+      "word": "空席（くうせき）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "an empty [a free, a vacant, an unoccupied] seat [place, table]",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "空いている座席。",
+          "An unoccupied seat."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "あいている座席。",
+          "A vacant seat."
+        ]
+      ]
+    },
+    "2345": {
+      "word": "不足（ふそく）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "(a) shortage",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "足りないこと。十分でないこと。",
+          "There being too little of something. Insufficiency."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "足りない△こと（部分）。",
+          "Falling short or the amount missing."
+        ]
+      ]
+    },
+    "2346": {
+      "word": "フィルム（ふぃるむ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "(a) film",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "連続的に2に写しとった映像。特に、映画のこと。",
+          "Images recorded in sequence on photographic film, especially a motion picture."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "映画。フイルム⓪とも。",
+          "A movie."
+        ]
+      ]
+    },
+    "2347": {
+      "word": "タイトル（たいとる）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "〔表題〕 a title",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "表題。題名。",
+          "A heading or title."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "（表）題。",
+          "A title."
+        ]
+      ]
+    },
+    "2348": {
+      "word": "覚える（おぼえる）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "remember",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "見聞きした事柄を心にとどめる。",
+          "Keeping what one has seen or heard in mind."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "経験した事や習得した事を、忘れられないものとして心にとどめる。",
+          "Keeping what one has experienced or learned in mind so it is not forgotten."
+        ]
+      ]
+    },
+    "306": {
+      "word": "丸い（まるい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "round",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "円または球の形をしている。",
+          "Having the shape of a circle or sphere."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "△円（球）の形をしている様子だ。",
+          "Circular or spherical in form."
+        ]
+      ]
+    },
+    "372": {
+      "word": "軽い（かるい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "light",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "目方が少ない。",
+          "Having little weight."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "△比較の対象とする（一般に予測される）状態と比べ、その物を支え持ったり 動かしたり するのに、大きさから受ける感じほどの力を必要としない状態だ。",
+          "Requiring less effort to hold or move than one would expect from the size or from comparison."
+        ]
+      ]
+    },
+    "482": {
+      "word": "深い（ふかい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "deep",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "表面から底まで、また入り口から奥までの距離が長い。",
+          "A long way from the surface to the bottom or from the entrance to the back."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "底・奥までの距離が△比較の対象とする（一般に予測される）ものより長い様子だ。",
+          "The distance to the bottom or back is greater than in a comparison case or than generally expected."
+        ]
+      ]
+    },
+    "651": {
+      "word": "包む（つつむ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "wrap",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "物を、紙や布などの中に入れてすっかりおおう。",
+          "Put something inside paper or cloth so it is entirely covered."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "一枚の紙や布を使い、形にそって一面におおうようにする。",
+          "Cover the whole surface with a sheet of paper or cloth following the shape of the object."
+        ]
+      ]
+    },
+    "652": {
+      "word": "運ぶ（はこぶ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "carry; convey",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "物や人をある場所から他の場所へ移す。移動させる。",
+          "Move goods or people from one place to another."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "人や物を、手で持ったり 車に乗せたり して、ほかの所へ移す。",
+          "Move people or goods elsewhere by carrying them or putting them in a vehicle."
+        ]
+      ]
+    },
+    "870": {
+      "word": "選ぶ（えらぶ）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "choose",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "多くの中から目的や基準にかなうものを取り出す。",
+          "Pick out something that meets a purpose or standard from among many."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "条件を備える最も好ましいものとして、幾つかの中からそれ△を取り出す（に決める）。",
+          "Pick or decide on the most desirable option meeting the conditions."
+        ]
+      ]
+    },
+    "887": {
+      "word": "チケット（ちけっと）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a ticket",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "切符。入場券・乗車券・食券など。",
+          "A ticket for admission, transportation, food or the like."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "乗車券・入場券・食券・預り証などの、証拠となる紙片。切符。",
+          "A paper token serving as evidence of payment or entitlement, such as a travel ticket, admission ticket, meal ticket or receipt."
+        ]
+      ]
+    },
+    "894": {
+      "word": "種類（しゅるい）",
+      "senses": [
+        [
+          "Shinwaei · 研究社 新和英大辞典 第5版",
+          "a kind; a sort",
+          ""
+        ],
+        [
+          "Daijisen · 大辞泉 第二版",
+          "ある基準でみて性質・形態などが共通するものを分類し、それぞれのまとまりとしたもの。",
+          "Groups of things sharing properties or forms under a particular criterion."
+        ],
+        [
+          "Shinmeikai · 新明解国語辞典 第八版",
+          "大きく見れば同じ範疇(ハンチュウ)に属するものについて、共通性によって他と区別され、大きく類を成す一つのまとまり。",
+          "A group distinguished by shared features within a broader category."
+        ]
+      ]
+    }
+  },
+  "questions": {
+    "vocab-q002": {
+      "answer": 4,
+      "summary": "“Please give me the shallower container.” The comparison with ほう concerns the distance from the rim to the bottom.",
+      "options": [
+        "まるい",
+        "ふかい",
+        "かるい",
+        "あさい"
+      ],
+      "choices": [
+        {
+          "why": "まるい would be 丸い, round. A container can certainly be round, but the character 丸 concerns its shape."
+        },
+        {
+          "why": "ふかい spells 深い, deep. It uses the same dimension as 浅い but selects the opposite container in the pair."
+        },
+        {
+          "why": "かるい spells 軽い, light in weight. It would ask for the one that weighs less, regardless of depth."
+        },
+        {
+          "why": "浅い reads あさい. The stem あさ and ending い modify ほう, selecting the shallower one among the containers."
+        }
+      ],
+      "binding": "22b41d6b4f9709f0296920046ae61aa87ff4d8fce90d51d0fa3264de3eb4bdfc",
+      "words": [
+        "1068",
+        "306",
+        "482",
+        "372",
+        "1415"
+      ]
+    },
+    "vocab-q004": {
+      "answer": 1,
+      "summary": "“This shop has many kinds of cheese.” The count is of varieties, expressed with 種類.",
+      "options": [
+        "しゅるい",
+        "しゅれい",
+        "しゅうるい",
+        "しゅうれい"
+      ],
+      "choices": [
+        {
+          "why": "種類 is しゅるい. 種 contributes one short しゅ and 類 gives るい. The small ゅ combines with し to form a single mora."
+        },
+        {
+          "why": "しゅれい keeps the first sound but substitutes れい for るい. 例 can read れい and mean an example. The second character here is 類, a class or kind."
+        },
+        {
+          "why": "しゅうるい gives the right ending, but the extra う lengthens 種. Compare the longer しゅう in 周, which is absent here."
+        },
+        {
+          "why": "しゅうれい both lengthens しゅ and changes る to れ. It could spell 秀麗, an expression for outstanding beauty, unrelated to the variety of cheeses."
+        }
+      ],
+      "binding": "448c556943b7cc7db33a151db08b9dbe02f49b6b71e49ea9bfed282799b6dcf2",
+      "words": [
+        "894"
+      ]
+    },
+    "vocab-q012": {
+      "answer": 3,
+      "summary": "“Please wrap it quickly.” The polite request uses the て form of a verb ending in む.",
+      "options": [
+        "運んで",
+        "結んで",
+        "包んで",
+        "選んで"
+      ],
+      "choices": [
+        {
+          "why": "運んで reads はこんで, from 運ぶ, to carry or transport. It has the same nasal ending, but asks the listener to move something."
+        },
+        {
+          "why": "結んで reads むすんで, from 結ぶ, to tie. Tying a ribbon can be part of wrapping a gift, but むす is the wrong stem for つつんで."
+        },
+        {
+          "why": "包む means to wrap or enclose something. A final む changes to んで in this form, giving precisely 包んで（つつんで）before ください."
+        },
+        {
+          "why": "選んで is えらんで from 選ぶ, to choose. It asks the listener to select an item and cannot supply the sound つつ."
+        }
+      ],
+      "binding": "c28ebb8551c41221c78a50b74d537d20921021c6e3ef20c1a006e1bcdeb975d1",
+      "words": [
+        "651",
+        "652",
+        "1852",
+        "870"
+      ],
+      "source": "The comparison PDF confirms the answer text. The editorial log marks distractor order as provisional. Option numbers here follow the displayed practice version."
+    },
+    "vocab-q016": {
+      "answer": 4,
+      "summary": "“The movie theater I went to with a friend yesterday was very quiet, with lots of empty seats.” すいていて describes sparse attendance.",
+      "options": [
+        "不要",
+        "欠席",
+        "不足",
+        "空席"
+      ],
+      "choices": [
+        {
+          "why": "不要 means unnecessary. It describes whether something is needed. To count unwanted items one could say 不要な物が多い, but the theater’s occupancy tells us nothing about usefulness."
+        },
+        {
+          "why": "欠席 counts people absent from an event they were expected to attend, as in a class. A quiet cinema gives no evidence that particular people failed to show up."
+        },
+        {
+          "why": "不足 is a shortage. A shortage of seats would usually follow from a crowd. Here there is ample room, and no other resource is said to be in short supply."
+        },
+        {
+          "why": "空席 is a seat with no occupant. 空席が多かった describes the visible result of すいていて and counts the seats directly."
+        }
+      ],
+      "binding": "44477a70bf054f1401286d83f574f9d33571a2bf178fb927ff7fa3b537d25723",
+      "words": [
+        "2344",
+        "2031",
+        "1326",
+        "2345"
+      ]
+    },
+    "vocab-q018": {
+      "answer": 2,
+      "summary": "“I remember the film’s content well, but I can’t recall its title.” The contrast is between what the film is about and what it is called.",
+      "options": [
+        "フィルム",
+        "タイトル",
+        "チケット",
+        "イメージ"
+      ],
+      "choices": [
+        {
+          "why": "フィルム is film, including the physical material for recording images. The missing piece of information is something the speaker is trying to recall, with no reference to a print or recording medium."
+        },
+        {
+          "why": "タイトル is the name of the work. Remembering what happened while being unable to retrieve the name is exactly the contrast between 覚えている and 思い出せない."
+        },
+        {
+          "why": "チケット is the admission ticket. A person might forget where it was kept, but that would call for a location such as チケットの置き場所. No ticket transaction appears here."
+        },
+        {
+          "why": "イメージ is an impression or mental picture. It overlaps with what the speaker remembers about the movie. There is no indication of a particular image to recall separately from its contents."
+        }
+      ],
+      "binding": "285c5e7af7ade52c24ef9846e15ad50f269afa1ca33d757153046fe3d2fce0e4",
+      "words": [
+        "2347",
+        "2346",
+        "887",
+        "1417",
+        "1269",
+        "2348",
+        "1001"
+      ]
+    },
+    "vocab-q020": {
+      "answer": 1,
+      "summary": "“Coming out suddenly from the dark into a bright place, I shut my eyes reflexively.” The adjective in くて supplies the immediate cause.",
+      "options": [
+        "まぶしくて",
+        "きびしくて",
+        "めずらしくて",
+        "あたたかくて"
+      ],
+      "choices": [
+        {
+          "why": "まぶしい describes light so dazzling it is hard to keep one’s eyes open. まぶしくて connects that sensation to the unplanned reaction in 閉じてしまった."
+        },
+        {
+          "why": "きびしい can describe harsh conditions, as in 日差しが厳しい. The prompt specifies a sudden change in brightness, with no indication of severe weather or prolonged exposure."
+        },
+        {
+          "why": "めずらしい means unusual or rare. Changing from darkness to light is enough to trigger the reaction without any suggestion of novelty."
+        },
+        {
+          "why": "あたたかい means warm. The two locations are contrasted by brightness alone. Warmth might encourage someone to relax, but it does not explain the immediate defensive reaction here."
+        }
+      ],
+      "binding": "5aead7ccf9eea62a6f922050df7a2dafa1260d280c11c838e4703aaab6d2d63e",
+      "words": [
+        "1570",
+        "2282",
+        "1430",
+        "2156"
+      ]
+    },
+    "reading-q004": {
+      "answer": 4,
+      "summary": "“I’m finally getting used to the job.” Working twice a week for three months, with a lot to learn at first, makes the progress feel hard won.",
+      "options": [
+        "結局",
+        "さっき",
+        "今にも",
+        "ようやく"
+      ],
+      "choices": [
+        {
+          "why": "結局 presents the final outcome after considering alternatives or developments. It could conclude an account of how things turned out, but 慣れてきた focuses on gradual progress after an initially difficult period."
+        },
+        {
+          "why": "さっき means a short while ago. It would locate a specific event in the recent past, whereas the point is progress accumulated over weeks."
+        },
+        {
+          "why": "今にも predicts something on the verge of happening, often with そうだ. 慣れてきた says the adjustment has already begun."
+        },
+        {
+          "why": "ようやく highlights the time and effort before the long-awaited change. It ties 最初は大変だった directly to the speaker’s current progress."
+        }
+      ],
+      "binding": "beb7452b5fafe6d94e8b7470f70e263bb4717ff2d7d1fd9bc7f7f27d563dad65",
+      "pattern": "ようやく is an adverb before the predicate. Verb て + くる in the plain past 慣れてきた describes a change that has developed up to the present.",
+      "sentence": "3か月前から週に2回、コンビニでアルバイトをしている。覚えることが多くて最初は大変だったが、ようやく仕事に慣れてきた。",
+      "links": [
+        [
+          "Bunpro · ようやく",
+          "https://bunpro.jp/vocabs/%E3%82%88%E3%81%86%E3%82%84%E3%81%8F?deck_id=2118",
+          "Reaching an outcome after time or effort."
+        ],
+        [
+          "Bee’s · ようやく",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/c7bf31a411e6815c8819/",
+          "Reaching an outcome after time or effort."
+        ],
+        [
+          "Bee’s · 結局",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/9a3017542ef8e9629c9d/",
+          "Announcing the ultimate result or conclusion."
+        ],
+        [
+          "Bee’s · てくる",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/b4ac2012bf79f6404023/",
+          "An action or change extending toward a reference point."
+        ],
+        [
+          "Bee’s · 今にも",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/61ce77b29c50eb66a238/",
+          "Something apparently just about to occur."
+        ]
+      ]
+    },
+    "reading-q005": {
+      "answer": 3,
+      "summary": "“The ramen shop near us is popular and crowded whenever I go to eat there.” The time of the visit makes no difference.",
+      "options": [
+        "行って",
+        "行けば",
+        "行っても",
+        "行くのに"
+      ],
+      "choices": [
+        {
+          "why": "行って links the trip to another event or state. It supplies no も to give いつ the meaning “no matter when.”"
+        },
+        {
+          "why": "行けば introduces a condition. いつ行けば can ask when to go, as in いつ行けばいい, but the shop’s being crowded is asserted across all visits."
+        },
+        {
+          "why": "行っても completes いつ食べに行っても. The crowd is present regardless of the chosen time, exactly what とても人気があって predicts."
+        },
+        {
+          "why": "行くのに can mean “although I go” or introduce a purpose. Neither use turns いつ into an unrestricted time, and going to the shop creates no expectation of an empty room."
+        }
+      ],
+      "binding": "951a378c8a56416079f94d7aa53ff975db5eabecd0bc83f875a604b783743b62",
+      "pattern": "Verb stem + に行く gives the purpose of going. いつ + verb て + も covers every possible time. 行く has the irregular て form 行って. The observation ends in neutral plain style.",
+      "sentence": "うちの近くにあるラーメン屋は、とても人気があって、いつ食べに行っても込んでいる。",
+      "links": [
+        [
+          "J-Compass · Question word + ても／でも",
+          "https://j-compass.com/docs/japanese-learning/grammar/sentence-patterns/temo-question-word",
+          "The choice of time or circumstance makes no difference."
+        ],
+        [
+          "Bee’s · いつ",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/bb855b2edb8fa2185f19/",
+          "Asking when an event happens."
+        ],
+        [
+          "Bee’s · ても",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/9608351ddff482b4699e/",
+          "An outcome independent of a condition."
+        ],
+        [
+          "Bee’s · て",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/afafbae591c156ee7f01/",
+          "Linking verbs with the て form."
+        ],
+        [
+          "Bee’s · ば",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/6eb4beb351ba4dd8d3e5/",
+          "The conditional ending."
+        ],
+        [
+          "Bee’s · のに",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/c957e74fe958e40745df/",
+          "Uses of のに for contrast and for the purpose of an action."
+        ]
+      ],
+      "source": "The comparison PDF confirms the answer text. The editorial log marks distractor order as provisional. Option numbers here follow the displayed practice version."
+    },
+    "reading-q006": {
+      "answer": 2,
+      "summary": "“My sister goes to the airport every week just to watch the planes.” The restriction concerns her purpose.",
+      "options": [
+        "ときだけに",
+        "ためだけに",
+        "ときにしか",
+        "ためにしか"
+      ],
+      "choices": [
+        {
+          "why": "とき would locate an action in time. ときだけに could suggest a reason tied to a particular occasion, but the weekly trip is the means of getting to see the planes."
+        },
+        {
+          "why": "ためだけに puts だけ on the purpose named by 飛行機を見るため. The speaker marvels at how far a love of planes leads her to go."
+        },
+        {
+          "why": "ときにしか would restrict the occasions and require a negative predicate such as 通わない. 通っている is affirmative."
+        },
+        {
+          "why": "ためにしか points to purpose but しか still requires a negative ending. The corresponding affirmative construction places だけ before に here."
+        }
+      ],
+      "binding": "ddec1ae446127dd92ecf09766e904a5044160edab794bac3304d8084fffb5b8e",
+      "pattern": "Verb dictionary form + ため + だけ + に narrows the purpose to that one activity. The plain 通っている describes regular trips by the same person who watches the planes.",
+      "sentence": "妹は飛行機が好きだ。飛行機を見るためだけに毎週空港へ通っている。",
+      "links": [
+        [
+          "日本語NET · ～ために",
+          "https://nihongokyoshi-net.com/?p=6691",
+          "The dictionary form before a statement of purpose."
+        ],
+        [
+          "Bee’s · ために",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/ca2570db83ef19dccfc9/",
+          "The aim behind an action."
+        ],
+        [
+          "Bee’s · だけ",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/520ce6127bfc9fa150db/",
+          "Limiting a group or quantity."
+        ],
+        [
+          "Bee’s · とき",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/3ec9b1831a404c0276b8/",
+          "The time an action occurs."
+        ],
+        [
+          "Bee’s · しか",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/023b5f05ebb5432cfd01/",
+          "A restriction with a negative predicate."
+        ],
+        [
+          "Bee’s · だけに",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/7e78c871a0b50eaa795d/",
+          "An expected consequence, given a particular fact."
+        ]
+      ],
+      "source": "The comparison PDF confirms the answer text. The editorial log marks distractor order as provisional. Option numbers here follow the displayed practice version."
+    },
+    "reading-q007": {
+      "answer": 1,
+      "summary": "“No, I didn’t even know a bakery had opened.” The reply admits missing a more basic fact than the news of the sale.",
+      "options": [
+        "できたのも",
+        "できたのは",
+        "できるのか",
+        "できるのを"
+      ],
+      "choices": [
+        {
+          "why": "できたのも means “even that it had opened.” The operating bakery makes the opening a past event, and も connects the two levels of ignorance."
+        },
+        {
+          "why": "できたのは could contrast knowing about the opening with knowing something else. Here both facts are news to the speaker, so additive も expresses the intended escalation more clearly."
+        },
+        {
+          "why": "できるのか introduces the question of whether a bakery is going to open. The current sale already presupposes an existing shop."
+        },
+        {
+          "why": "できるのを could mark an opening as an object of knowledge, but its nonpast form suggests a plan to open. It also misses the force of “even that.”"
+        }
+      ],
+      "binding": "892a2ec8b5d69abdde8b780d524acedb8157b4c34df4adef06f42f1c568793f1",
+      "pattern": "Plain past verb + の turns the opening into a fact. も marks that fact as surprising under 知らなかった. Casual ううん and sentence-final よ fit the conversational question.",
+      "sentence": "「駅前のパン屋がセールしているって知っていた？」\n「ううん、パン屋ができたのも知らなかったよ。」",
+      "links": [
+        [
+          "Tofugu · Nominalizer の",
+          "https://www.tofugu.com/japanese-grammar/particle-no-nominalizer/",
+          "Turning an event into a noun phrase that can take particles."
+        ],
+        [
+          "Bee’s · の",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/3b2e79bc719379948597/",
+          "Modifier relationships and omitted nouns."
+        ],
+        [
+          "Bee’s · も",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/06ccdf06d7529eb8ab46/",
+          "An additional participant or surprising quantity."
+        ],
+        [
+          "Bee’s · は",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/de77c92e700013835c3f/",
+          "The topic and contrast marker."
+        ],
+        [
+          "Bee’s · を",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/98aa8c57ac91533629ca/",
+          "Direct objects and paths of movement."
+        ],
+        [
+          "Bee’s · のか",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/7c8677e57ed50c7e3937/",
+          "Questioning or seeking an explanation."
+        ]
+      ],
+      "source": "The comparison PDF confirms the answer text. The editorial log marks distractor order as provisional. Option numbers here follow the displayed practice version. The PDF omits the opening question, so the dialogue is interpreted as displayed."
+    },
+    "reading-q008": {
+      "answer": 3,
+      "summary": "“Professor Yamashita, it’s been a long time. I’m delighted to have the chance to see you again.” The speaker is the person glad to have been able to meet the teacher.",
+      "options": [
+        "拝見できて",
+        "ごらんになれて",
+        "お目にかかれて",
+        "お会いになれて"
+      ],
+      "choices": [
+        {
+          "why": "拝見できて is humble, but 拝見する means to look at something. The usual pattern would be 先生の作品を拝見する, with an object marked by を. 先生に here gives the person met."
+        },
+        {
+          "why": "ごらんになれて is the potential connective of the respectful expression for looking. It honors the person doing the looking and fails to express a meeting."
+        },
+        {
+          "why": "お目にかかれて presents the speaker’s own opportunity to meet the teacher humbly. It takes 先生に directly and leads naturally to the expression of delight."
+        },
+        {
+          "why": "お会いになれて means being able to meet, but お＋stem＋になる honors the subject. The speaker would be elevating their own action in a greeting addressed to the teacher."
+        }
+      ],
+      "binding": "6bf3c4eb38461ca25ccb9b409e73a21246906e162717d4bcb1c9c205907f1497",
+      "pattern": "Person + に + お目にかかる is the humble equivalent of 会う. Its potential お目にかかれる becomes お目にかかれて to give the reason for うれしいです in polite speech.",
+      "sentence": "「山下先生、お久しぶりです。また先生にお目にかかれてうれしいです。」",
+      "links": [
+        [
+          "TKG Japanese-English Learner’s Dictionary · お目にかかる",
+          "https://www.tkgje.jp/entries/02500/02611_omenikakaru",
+          "A humble expression for meeting someone."
+        ],
+        [
+          "TKG Japanese-English Learner’s Dictionary · The basic keigo system",
+          "https://www.tkgje.jp/articles/keigo",
+          "Who is elevated in respectful and humble speech."
+        ],
+        [
+          "Bee’s · 可能形",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/f4d5cea698ef6be893a8/",
+          "The form that expresses ability or possibility."
+        ],
+        [
+          "Bee’s · て",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/afafbae591c156ee7f01/",
+          "Linking verbs with the て form."
+        ]
+      ]
+    },
+    "reading-q009": {
+      "answer": 2,
+      "summary": "“I got to the salon at the time I’d booked, yet they kept me waiting for over half an hour.” The customer is the person inconvenienced.",
+      "options": [
+        "待たれた",
+        "待たされた",
+        "待たせていった",
+        "待ってくれた"
+      ],
+      "choices": [
+        {
+          "why": "待たれた is a simple passive. It describes being waited for or being affected by another person’s waiting, reversing who spent the half hour waiting."
+        },
+        {
+          "why": "待たされた keeps the customer as the subject of an imposed wait. 予約した時間に着いたのに makes the length of that wait a reason to complain."
+        },
+        {
+          "why": "待たせていった would describe someone leaving another person waiting. Its subject causes the wait and goes away. The sentence gives no departure and follows the customer’s experience."
+        },
+        {
+          "why": "待ってくれた credits someone else with kindly waiting for the speaker. The customer arrived on time and is describing an inconvenience, so neither the waiting person nor the benefit matches."
+        }
+      ],
+      "binding": "e6f39856de7ebd41bb2fa2ad69869443cfc27ad5858eb694d634083e603ecdff",
+      "pattern": "待つ becomes 待たせる in the causative, then 待たせられる in the causative passive. The shorter 待たされる gives plain past 待たされた. のに sets up an unexpected result.",
+      "sentence": "昨日美容院に行ったのだが、予約した時間に着いたのに、30分以上待たされた。",
+      "links": [
+        [
+          "Tae Kim · Causative and passive verbs",
+          "https://guidetojapanese.org/learn/complete/causative_passive",
+          "How to form causatives and passives and combine their meanings."
+        ],
+        [
+          "JLPT Sensei · させられる",
+          "https://jlptsensei.com/learn-japanese-grammar/%E3%81%95%E3%81%9B%E3%82%89%E3%82%8C%E3%82%8B-saserareru-meaning-causative-passive-form/",
+          "The causative-passive form."
+        ],
+        [
+          "Bee’s · させられる",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/a8702cafa0742fe2f1c9/",
+          "The causative passive."
+        ],
+        [
+          "Bee’s · 受身",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/44fa01338bca7e150791/",
+          "The passive and the different roles of the participants."
+        ],
+        [
+          "Bee’s · ていく",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/4658a13be9b998ce2158/",
+          "An action or change continuing away or forward."
+        ],
+        [
+          "Bee’s · てくれる",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/64344663dd529ef0a61a/",
+          "An act done for the speaker or their group."
+        ]
+      ]
+    },
+    "reading-q011": {
+      "answer": 2,
+      "summary": "“When you put this cream on leather shoes, dirt is less likely to stick.” The result describes a change in a property of the treated shoes.",
+      "options": [
+        "つかなくする",
+        "つきにくくなる",
+        "つかなくてもいい",
+        "つきにくいほうがいい"
+      ],
+      "choices": [
+        {
+          "why": "つかなくする means to make something stop sticking. It needs an agent causing that condition, typically with 汚れがつかないようにする. 汚れが here introduces what changes."
+        },
+        {
+          "why": "つきにくくなる combines つき, the stem of つく, with にくくなる. Dirt becomes less prone to adhere as a result of applying the cream."
+        },
+        {
+          "why": "つかなくてもいい gives permission or says something need not happen. Whether dirt must stick is not a requirement anyone grants or waives."
+        },
+        {
+          "why": "つきにくいほうがいい expresses a preference for greater resistance to dirt. It could be a criterion for choosing shoes but fails to state the effect of this cream."
+        }
+      ],
+      "binding": "476ec94d90f0789bcd8ab79cb9d93128ad84db023473cc9018206ec75a79fbef",
+      "pattern": "Plain verb + と introduces a predictable result. Verb stem + にくい expresses difficulty or resistance, and replacing the final い with く before なる describes a change in that tendency.",
+      "sentence": "革の靴にこのクリームを塗ると、汚れがつきにくくなる。",
+      "links": [
+        [
+          "日本語NET · ～にくい",
+          "https://nihongokyoshi-net.com/2019/05/01/jlptn4-grammar-nikui/?amp=1",
+          "Connecting a verb stem to a description of difficulty."
+        ],
+        [
+          "JLPT Sensei · と",
+          "https://jlptsensei.com/learn-japanese-grammar/%E3%81%A8-to-meaning-whenever/",
+          "The conditional for predictable or recurring results."
+        ],
+        [
+          "Bee’s · と",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/427566260604d16fb4a9/",
+          "Connections marked by と, including quotation and conditions."
+        ],
+        [
+          "Bee’s · にくい",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/ac2934b357aad9e463ea/",
+          "Difficulty of an action expressed after the verb stem."
+        ],
+        [
+          "Bee’s · くなる",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/94a5b6a64c8a9e546fda/",
+          "An adjective in the く form before なる."
+        ],
+        [
+          "Bee’s · くする",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/866610e54f8189a80758/",
+          "Changing a quality of something deliberately."
+        ],
+        [
+          "Bee’s · なくてもいい",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/af79a30b5923f06f0e93/",
+          "An action one need not perform."
+        ],
+        [
+          "Bee’s · ほうがいい",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/e2a6b6adf424b7a9e432/",
+          "Expressing a preference."
+        ]
+      ]
+    },
+    "reading-q012": {
+      "answer": 3,
+      "summary": "“It’ll be hard for us to carry this load to the warehouse on our own. Shall we ask Yamano to help too?” The speaker proposes a joint decision about getting extra help.",
+      "options": [
+        "手伝ってあげましょうか",
+        "手伝ってあげられませんか",
+        "手伝ってもらいましょうか",
+        "手伝ってもらえませんか"
+      ],
+      "choices": [
+        {
+          "why": "手伝ってあげましょうか offers to help Yamano as well. That makes Yamano a beneficiary when 私たちだけで has just identified our own need for another pair of hands."
+        },
+        {
+          "why": "手伝ってあげられませんか asks whether we or the listener could help Yamano. Turning the offer into a question about ability still sends the help in the wrong direction."
+        },
+        {
+          "why": "手伝ってもらいましょうか asks the partner whether the two should enlist Yamano. にも identifies the extra helper and ましょうか leaves the decision to the two speakers."
+        },
+        {
+          "why": "手伝ってもらえませんか normally requests a favor from the addressee. It could work if Yamano were being addressed or if the listener were asked to arrange help. The shared difficulty and third-party にも favor a joint proposal here."
+        }
+      ],
+      "binding": "e85a1080d8444b07adb02168f2c5bc5e27e03003a504a0426dc533b820ed5263",
+      "pattern": "Helper + にも + verb て + もらう names an additional person whose help we receive. ましょうか makes a polite proposal addressed to the current partner.",
+      "sentence": "「この荷物、私たちだけで倉庫まで運ぶのは大変ですね。山野さんにも手伝ってもらいましょうか。」",
+      "links": [
+        [
+          "日本語NET · お願いする",
+          "https://nihongokyoshi-net.com/2018/05/03/keigo-training-lesson5/",
+          "Using てもらえませんか to request a favor."
+        ],
+        [
+          "Tofugu · くれる, あげる and もらう",
+          "https://www.tofugu.com/japanese-grammar/kureru-ageru-morau/",
+          "The point of view of the giver and the recipient."
+        ],
+        [
+          "JLPT Sensei · てもらう",
+          "https://jlptsensei.com/learn-japanese-grammar/%E3%81%A6%E3%82%82%E3%82%89%E3%81%86-te-morau-%E3%81%A6%E3%82%82%E3%82%89%E3%81%84%E3%81%9F%E3%81%84-te-moraitai-meaning/",
+          "The recipient’s perspective on another person’s help."
+        ],
+        [
+          "Bee’s · てあげる",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/ed645884068b01cfad6e/",
+          "An action performed for another person."
+        ],
+        [
+          "Bee’s · てもらう",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/535eba8894828eb9e714/",
+          "Receiving the benefit of someone’s action."
+        ],
+        [
+          "Bee’s · ましょうか",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/38e03685b645adb5646c/",
+          "Offering or suggesting an action."
+        ],
+        [
+          "Bee’s · てもらえませんか",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/42473bc99e2c16303ddd/",
+          "A polite request in the related negative question form."
+        ]
+      ],
+      "source": "The comparison PDF confirms the answer text. The editorial log marks distractor order as provisional. Option numbers here follow the displayed practice version."
+    },
+    "reading-q013": {
+      "answer": 1,
+      "summary": "“I look forward to the festival every year, but I probably won’t be able to go this time.” The business trip overlaps the festival.",
+      "options": [
+        "行けそうにない",
+        "行けるに違いない",
+        "行ってもしかたがない",
+        "行ってもかまわない"
+      ],
+      "choices": [
+        {
+          "why": "行けそうにない predicts a lack of opportunity to attend. その時期に connects the overseas assignment to the exact dates that matter."
+        },
+        {
+          "why": "行けるに違いない expresses confidence in being able to attend. The clash with the trip is evidence against that confidence."
+        },
+        {
+          "why": "行ってもしかたがない says there is little point in going even if one goes. The speaker looks forward to the festival and raises a scheduling problem, without questioning its value."
+        },
+        {
+          "why": "行ってもかまわない grants permission or signals no objection. No one is seeking permission, and permission would leave the date conflict unresolved."
+        }
+      ],
+      "binding": "e69df8a1fa14101c6a9d5a44d76a7b076e3e0adb70f78097804fe0d6bd27508a",
+      "pattern": "Potential 行ける loses る before そうにない. The plain negative forecast judges a possibility from present evidence, leaving room for plans to change.",
+      "sentence": "私は毎年東山公園で行われる夏祭りに行くのを楽しみにしているのだが、今年はその時期に海外出張の予定があって、行けそうにない。",
+      "links": [
+        [
+          "日本語NET · ～そうにない／～そうもない",
+          "https://nihongokyoshi-net.com/?p=6072",
+          "A development the speaker considers unlikely."
+        ],
+        [
+          "Bee’s · そうにない",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/6fecc0e3cfb4ae254d63/",
+          "An outcome appears unlikely."
+        ],
+        [
+          "Bee’s · に違いない",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/e6683f641c45862918ca/",
+          "Drawing a confident inference."
+        ],
+        [
+          "Bee’s · てもしかたがない",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/3334feb39748004f5971/",
+          "Futility of a course of action."
+        ],
+        [
+          "Bee’s · てもかまわない",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/dc3f8272d2dc0cc069af/",
+          "Permission or willingness to allow an action."
+        ]
+      ]
+    },
+    "reading-q014": {
+      "answer": 2,
+      "summary": "“Even for something I find stressful, I don’t know whether others feel the same way.” Close the topic with ことでも, give the other people a subject marker, add their reaction and embed the question. The site’s third slot is ②. Some comparison keys give ④, the fourth chunk in the solved sentence.",
+      "options": [
+        "ことでも",
+        "同じように感じる",
+        "ほかの人が",
+        "かどうかは"
+      ],
+      "choices": [
+        {
+          "why": "ことでも is first. It provides the noun modified by ストレスになる and adds the concession. At ★ it would sever the description of the situation from its head noun."
+        },
+        {
+          "why": "同じように感じる belongs at ★ after ほかの人が. It asks about the other people’s experience, and its plain form can immediately precede かどうか."
+        },
+        {
+          "why": "ほかの人が supplies the subject of 感じる. Moving it to ★ after the verb would leave a subject marker without its predicate before かどうかは."
+        },
+        {
+          "why": "かどうかは closes the question in fourth place directly before わからない. At the displayed ★ it would come before the final chunk of the very clause it must enclose."
+        }
+      ],
+      "binding": "ee112e979981ebaa6708522147a45d511303c93f93e019a413afc742ae8d98b4",
+      "pattern": "Verb + ことでも means even a matter that meets that description. Plain clause + かどうかは makes a yes-or-no question the topic of the neutral plain わからない.",
+      "sentence": "自分にとってはストレスになる ことでもほかの人が同じように感じるかどうかは わからない。",
+      "links": [
+        [
+          "日本語NET · ～かどうか",
+          "https://nihongokyoshi-net.com/?p=10363",
+          "An embedded question about whether something is true."
+        ],
+        [
+          "Bee’s · かどうか",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/c76848d85df08b0e872d/",
+          "An embedded yes-or-no question."
+        ],
+        [
+          "Bee’s · にとって",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/8433f18c7db10474b75d/",
+          "A standpoint for evaluation."
+        ],
+        [
+          "Bee’s · でも",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/870b8730ba39c8f11f3d/",
+          "Alternatives or contrast with でも."
+        ],
+        [
+          "Bee’s · こと",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/2ab01f1ec07e784d430e/",
+          "Making the content of a clause into a noun phrase."
+        ],
+        [
+          "Bee’s · ように",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/e474403ee1ae9748e146/",
+          "A desired outcome or manner."
+        ]
+      ],
+      "order": "1 → 3 → ★2 → 4",
+      "source": "Key conflict. The editorial source log records ④ in the 参考答案 grid and Hujiang answer. The complete sentence on printed page 6 of the comparison PDF has ② third and ④ fourth but gives no blank layout. The displayed ★ is third, so the site key ② agrees with this practice item."
+    },
+    "reading-q015": {
+      "answer": 4,
+      "summary": "“Today’s scheduled marathon was unfortunately canceled because of the heavy snow since yesterday.” Start from 昨日から, connect the time span to 大雪 with の, then mark the cause with で.",
+      "options": [
+        "の",
+        "から",
+        "で",
+        "大雪"
+      ],
+      "choices": [
+        {
+          "why": "の links 昨日から to the following noun 大雪 and belongs second. At ★ after 大雪 it would need another noun before the cause marker."
+        },
+        {
+          "why": "から goes first immediately after 昨日 to indicate when the snow began. At ★ it would leave no room for both the noun and its cause marker after の."
+        },
+        {
+          "why": "で marks the entire phrase 昨日からの大雪 as the cause. It must follow 大雪 in the final slot. Putting it at ★ would interrupt the time modifier before its noun."
+        },
+        {
+          "why": "大雪 belongs at ★. It supplies the noun after 昨日からの and provides a weather event that can cause the cancellation with で."
+        }
+      ],
+      "binding": "dd8db49444f8d874353b612ef8c924750e46156eeea5d1aca95c0a0ea73d3c64",
+      "pattern": "Time + から + の + noun describes something continuing from a starting point. Cause + で introduces the result. Plain past てしまった adds regret about the cancellation.",
+      "sentence": "今日行われる予定だったマラソン大会が、昨日 からの大雪で 中止になってしまった。",
+      "links": [
+        [
+          "Tofugu · Particle で",
+          "https://www.tofugu.com/japanese-grammar/particle-de/",
+          "A circumstance or cause leading to an outcome."
+        ],
+        [
+          "JLPT Sensei · てしまう",
+          "https://jlptsensei.com/learn-japanese-grammar/%E3%81%A6%E3%81%97%E3%81%BE%E3%81%86-te-shimau-%E3%81%A1%E3%82%83%E3%81%86-meaning/",
+          "Completion of an action and the speaker’s regret."
+        ],
+        [
+          "Bee’s · から",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/9985533827ce5beedbe9/",
+          "Source, starting point or reason."
+        ],
+        [
+          "Bee’s · の",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/3b2e79bc719379948597/",
+          "Modifier relationships and omitted nouns."
+        ],
+        [
+          "Bee’s · で",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/a2e54fdcf32b8ceaa593/",
+          "Means, setting or circumstances, including 一人で."
+        ],
+        [
+          "Bee’s · てしまう",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/c8176a2434ae9bccf9fb/",
+          "Completion, often with regret."
+        ]
+      ],
+      "order": "2 → 1 → ★4 → 3"
+    },
+    "reading-q016": {
+      "answer": 3,
+      "summary": "“My brother often says nothing is as interesting as mathematics.” Put 数学 before the comparison marker ほど, name the quality 面白い, then attach the head noun もの to はない.",
+      "options": [
+        "ほど",
+        "もの",
+        "面白い",
+        "数学"
+      ],
+      "choices": [
+        {
+          "why": "ほど takes 数学 as its benchmark and goes second. At ★ it would follow the quality or its head, losing the comparison 数学ほど."
+        },
+        {
+          "why": "もの closes the phrase 面白いもの immediately before はない. If it came at ★, the adjective would no longer modify the thing whose existence is denied."
+        },
+        {
+          "why": "面白い fills ★. It follows the standard 数学ほど to specify the property compared and directly modifies もの in the next slot."
+        },
+        {
+          "why": "数学 names what everything else is measured against. It goes first, in front of ほど. Putting it at ★ would make it the noun after the descriptive phrase and leave no room for the full comparison."
+        }
+      ],
+      "binding": "a697c61f618ef77272f35afd3621eaa91ea48aa408ae81644360bfebf66d19bc",
+      "pattern": "Noun + ほど + adjective + ものはない denies that anything else reaches that degree. The plain statement before quotative と expresses the brother’s personal superlative.",
+      "sentence": "兄は数学が大好きで、 数学ほど面白いもの はないとよく言っている。",
+      "links": [
+        [
+          "日本語NET · ～ほど～はない",
+          "https://nihongokyoshi-net.com/2019/04/17/jlptn3-grammar-hodo-wanai/",
+          "A comparison that identifies a personal superlative."
+        ],
+        [
+          "Bee’s · ほど",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/5e50b96c27b2f416824d/",
+          "A degree or standard of comparison."
+        ],
+        [
+          "Bee’s · と",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/427566260604d16fb4a9/",
+          "Connections marked by と, including quotation and conditions."
+        ]
+      ],
+      "order": "4 → 1 → ★3 → 2"
+    },
+    "reading-q017": {
+      "answer": 2,
+      "summary": "“Seeing my son’s delighted expression as he opened the package made me happy too.” Describe the face with うれしそうな, attach 顔を to している, then use the entire clause to identify the son I saw.",
+      "options": [
+        "息子を",
+        "している",
+        "うれしそうな",
+        "顔を"
+      ],
+      "choices": [
+        {
+          "why": "息子を is the outer object and comes last next to 見て. At ★ it would break apart 顔をしている and produce competing object phrases for the wrong verb."
+        },
+        {
+          "why": "している at ★ completes the idiom 顔をしている. This gives a clause about the son’s expression immediately before 息子を."
+        },
+        {
+          "why": "うれしそうな goes first. The linking な requires a following noun such as 顔. Placing it third before 息子を would leave 顔をしている without the description that gives the parent a reason to smile."
+        },
+        {
+          "why": "顔を belongs second as the object of している. At ★ there would be room only for 息子を before 見て, leaving 顔を without its own verb."
+        }
+      ],
+      "binding": "e960c126d4eca57e4cad01d1cb0aa5ff84596d5475cfb4e697853d9581701bcb",
+      "pattern": "Drop the final い from うれしい and add そうな before a noun for a visible impression. 顔をしている describes the expression someone wears. The plain relative clause modifies 息子, the object of 見て.",
+      "sentence": "息子の誕生日に、前から欲しいと言っていたゲームをプレゼントした。包みを開けて、 うれしそうな顔をしている息子を 見て、私もうれしくなった。",
+      "links": [
+        [
+          "日本語NET · ～そうです（様態）",
+          "https://nihongokyoshi-net.com/?p=9004",
+          "Describing how something looks, including the form before a noun."
+        ],
+        [
+          "Tofugu · Sentence and clause structure",
+          "https://www.tofugu.com/japanese-grammar/sentences-and-clauses/",
+          "A clause modifying the noun that follows it."
+        ],
+        [
+          "Bee’s · そうだ",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/313963ad878049d35908/",
+          "Appearance or reported information, depending on attachment."
+        ],
+        [
+          "Bee’s · ている",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/dfde08df0a3af9c919d6/",
+          "Activity in progress, state or habit."
+        ],
+        [
+          "Bee’s · を",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/98aa8c57ac91533629ca/",
+          "Direct objects and paths of movement."
+        ]
+      ],
+      "order": "3 → 4 → ★2 → 1"
+    },
+    "reading-q018": {
+      "answer": 1,
+      "summary": "“My family home is far from both the station and the bus stop, so it’s inconvenient to live there without a car or motorbike.” Give the reason with ので, set the condition with 車やバイクがないと, then name the activity 生活する before のに.",
+      "options": [
+        "と",
+        "ので",
+        "生活する",
+        "車やバイクがない"
+      ],
+      "choices": [
+        {
+          "why": "と fills ★ after ない. It means “if one doesn’t have one,” leaving the final slot for the activity whose convenience is affected."
+        },
+        {
+          "why": "ので goes first after 遠い to explain the transport problem. Putting it at ★ would detach the distance from its consequence and use the lack of a vehicle as the reason instead of the condition."
+        },
+        {
+          "why": "生活する must immediately precede のに. At ★ the remaining particle would block the connection 生活するのに, “for living there.”"
+        },
+        {
+          "why": "車やバイクがない is the negative clause that the conditional と follows. Putting it at ★ would leave only one slot for both と and the verb required by のに."
+        }
+      ],
+      "binding": "71550cb011ca5aab620786808e40762703b6f79876b0358be85b840e53454461",
+      "pattern": "Adjective + ので gives a cause. Negative plain form + と states a condition. Dictionary-form verb + のに names the activity evaluated by 不便だ in neutral plain style.",
+      "sentence": "私の実家は、電車の駅からもバス停からも遠い ので車やバイクがないと生活する のに不便だ。",
+      "links": [
+        [
+          "毎日のんびり日本語教師 · ～のに（目的）",
+          "https://mainichi-nonbiri.com/grammar/n3-noni-2/",
+          "An activity serving as the basis for judging convenience or utility."
+        ],
+        [
+          "JLPT Sensei · と",
+          "https://jlptsensei.com/learn-japanese-grammar/%E3%81%A8-to-meaning-whenever/",
+          "The conditional for predictable or recurring results."
+        ],
+        [
+          "Tokyo University of Foreign Studies · 理由",
+          "https://www.coelang.tufs.ac.jp/mt/ja/gmod/contents/explanation/081.html",
+          "Reason and result with から and ので."
+        ],
+        [
+          "Bee’s · ので",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/f17bfc45f716299f8c15/",
+          "Giving a reason."
+        ],
+        [
+          "Bee’s · と",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/427566260604d16fb4a9/",
+          "Connections marked by と, including quotation and conditions."
+        ],
+        [
+          "Bee’s · の",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/3b2e79bc719379948597/",
+          "Modifier relationships and omitted nouns."
+        ],
+        [
+          "Bee’s · に",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/5f945f18ef58973201d6/",
+          "The target, location or direction of an action."
+        ]
+      ],
+      "order": "2 → 4 → ★1 → 3"
+    },
+    "reading-b001": {
+      "answer": 2,
+      "summary": "“The person watching television over there is Yamada.” Form テレビを, append 見ている to describe the action in progress, then put 人 after the clause before は.",
+      "options": [
+        "テレビ",
+        "見ている",
+        "を",
+        "人"
+      ],
+      "choices": [
+        {
+          "why": "テレビ is the object and opens the phrase before を. At ★ the object would come after its particle or leave no room for both を and the verb before 人."
+        },
+        {
+          "why": "見ている at ★ completes テレビを見ている. This clause describes the activity of the person named by the following 人."
+        },
+        {
+          "why": "を marks テレビ and belongs second. Placing it third would leave a single gap for the verb and its head noun 人."
+        },
+        {
+          "why": "人 is the person identified by は山田さんです and must go last. At ★ it would break the link to は or put the relative clause after its head."
+        }
+      ],
+      "source": "The printed worked example marks ② after showing the full order.",
+      "order": "1 → 3 → ★2 → 4",
+      "sentence": "あそこでテレビを見ている人は山田さんです。",
+      "pattern": "Object を + plain progressive verb + noun forms a relative clause and its head. The resulting person is marked by は in a polite identification with です.",
+      "links": [
+        [
+          "Tofugu · Sentence and clause structure",
+          "https://www.tofugu.com/japanese-grammar/sentences-and-clauses/",
+          "A clause modifying the noun that follows it."
+        ],
+        [
+          "Tofugu · を",
+          "https://www.tofugu.com/japanese-grammar/particle-wo/",
+          "Marking the object read or acted upon."
+        ],
+        [
+          "Bee’s · を",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/98aa8c57ac91533629ca/",
+          "Direct objects and paths of movement."
+        ],
+        [
+          "Bee’s · ている",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/dfde08df0a3af9c919d6/",
+          "Activity in progress, state or habit."
+        ],
+        [
+          "Bee’s · は",
+          "https://bee-san.github.io/bees-ultimate-grammar-dictionary/grammar/de77c92e700013835c3f/",
+          "The topic and contrast marker."
+        ]
+      ]
+    }
+  }
+}
