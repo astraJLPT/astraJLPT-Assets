@@ -8,9 +8,12 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 
 ### Current checkpoint
 
-- **Next written** — [`N1_12_2012`](https://astrajlpt.github.io/astraJLPT-Editorial/papers/N1_12_2012.html#reading-q020) · 64/70 saved · resume at `reading-q020`. Check the latest Assets commits before starting.
-- **Next listening** — [`N2_07_2015`](https://astrajlpt.github.io/astraJLPT-Editorial/listening/N2_07_2015.html#listen-2-1) · 5/32 saved · resume at `listen-2-1-1`. Check partial sessions by date.
-- **Last verified work** — Editorial `5a6e4e4` is live. The 9 readers passed live checks at widths of 375 and 1100 pixels, including glossary comparisons and playback in 1 listening session. The 2011–2012 N1 practice set is complete online. December 2012 N1 is live through Q45, July 2013 through Q25 and December 2013 through Q6. December 2014 N2 listening is live through 16 responses. Newer Assets commits reach Q64, Q45 and Q40 in those N1 papers, complete December 2014 N2 listening and add the first five July 2015 responses.
+- **Next written** — [`N1_07_2014`](https://astrajlpt.github.io/astraJLPT-Editorial/papers/N1_07_2014.html#vocab-q014) · 13/70 saved · resume at `vocab-q014`. Check the latest Assets commits before starting.
+- **Next listening** — [`N2_12_2015`](https://astrajlpt.github.io/astraJLPT-Editorial/listening/N2_12_2015.html#listen-2-1) · 5/32 saved · resume at `listen-2-1-1`. Check partial sessions by date.
+- **Last verified work** — Editorial `0a7563c` is live. The 7 readers passed live checks at widths of 375 and 1100 pixels, including glossary comparisons and playback in 2 listening sessions. December 2012 N1 and December 2014 N2 listening are complete online. Both 2013 N1 readers are live through Q58 and July 2015 N2 listening through 16 responses. Newer Assets commits complete both 2013 N1 papers and July 2015 N2 listening. July 2014 and July 2015 N1 each reach Q13, December 2014 N1 reaches Q6 and December 2015 N2 listening has five responses.
+- The July 2013 N1 reader and printed key both give ④ at Q51. The wording 上書き supports that choice against Gokakuya’s ②. The printed and reader phrasings 気軽に and 自由に in December 2013 N1 Q69 both point to ②.
+- In July 2015 N2 listening 問題5 Q3 the recording names シロバナ, transcribed as シロパナ. December 2015 N2 listening 問題1 Q1 records the pronunciation しりょう for 資料.
+- The glossary in N2_12_2012 uses the verified Shinwaei entry for 身の回り. The N2 workbook uses the entry for 遡る. Newer commits also use Shinwaei under the spelling 捕える for 捉える in the N2 workbook and December 2018 N2.
 - For December 2012 N1 Q54, the second paragraph expressly recommends recalling one’s childhood perspective while reading. The comparison on p. 14 and Gokakuya say ②. The reader’s ③ matches the paragraph. The booklet on p. 7 keeps the same option order. The later comparison of reactions is a possible outcome of rereading. The glossary records a Shinmeikai gap for 自己チュー and a labeled fallback for the broad-outline sense of ざっくり.
 - December 2013 N1 Q36 has ③ → ① → ④ → ②. The reader and comparison booklet mark the second slot. The alternate transcription marks the third. December 2014 N2 listening 問題5 Q3 uses 買い足さないで in the audio, versus 買い出さないで in the timed transcript.
 - The 2011–2012 N1 set combines the official workbook with July 2011 material. Reader Q48 and Q69–70 are July extras. Reader Q49–68 correspond to workbook Q48–67, and Q71–72 to Q68–69. The July 2012 N1 alternative transcription shifts the star for Q36.
@@ -73,20 +76,20 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 
 ## Saved progress
 
-**97 of 125 written papers** have explanations for every served question and example. Online listening has **40 complete out of 94 sessions**, with 1 partially covered. **71 of 125 paper cards** have every available interactive section covered.
+**98 of 125 written papers** have explanations for every served question and example. Online listening has **41 complete out of 94 sessions**, with 1 partially covered. **72 of 125 paper cards** have every available interactive section covered.
 
 | Level | Written papers | Scored questions | Examples | Listening sessions | Listening responses | All linked reader sections on a written card |
 |---|---:|---:|---:|---:|---:|---:|
 | N5 | 10/10 | 502/502 | 39/39 | — | — | 10/10 |
 | N4 | 14/14 | 844/844 | 59/59 | — | — | 14/14 |
 | N3 | 33/33 | 2,267/2,267 | 21/21 | 31/31 | 866/866 | 33/33 |
-| N2 | 34/34 | 2,449/2,449 | 27/27 | 9/32 | 299/987 | 12/34 |
-| N1 | 6/34 | 464/2,304 | 7/28 | 0/31 | 0/1,071 | 2/34 |
-| **Total** | 97/125 | 6,526/8,366 | 153/174 | 40/94 | 1,165/2,924 | 71/125 |
+| N2 | 34/34 | 2,449/2,449 | 27/27 | 10/32 | 331/987 | 13/34 |
+| N1 | 7/34 | 574/2,304 | 9/28 | 0/31 | 0/1,071 | 2/34 |
+| **Total** | 98/125 | 6,636/8,366 | 155/174 | 41/94 | 1,197/2,924 | 72/125 |
 
-Remaining work includes 28 written papers, 1,840 scored written questions, 21 worked examples and 1,759 listening responses. 88 online listening sessions have a corresponding written card and 6 have separate Listening only links. A dash means no such item is served.
+Remaining work includes 27 written papers, 1,730 scored written questions, 19 worked examples and 1,727 listening responses. 88 online listening sessions have a corresponding written card and 6 have separate Listening only links. A dash means no such item is served.
 
-The **141 pinned JSON files** contain 30,870 individual choice analyses, 38,159 contextual dictionary records, 10,918 grammar reference links and 26,656 reading or listening evidence rows. Counts include repeated citations and senses used by different papers. 417 dictionary source fields contain an explicit unavailable marker. Completion measures question coverage. It does not imply an independent official answer grid exists or that unavailable sources were verified.
+The **142 pinned JSON files** contain 31,434 individual choice analyses, 39,105 contextual dictionary records, 11,048 grammar reference links and 27,564 reading or listening evidence rows. Counts include repeated citations and senses used by different papers. 418 dictionary source fields contain an explicit unavailable marker. Completion measures question coverage. It does not imply an independent official answer grid exists or that unavailable sources were verified.
 
 Listening coverage includes 1 unscored item with audio explanations. These notes describe the recorded evidence and leave the numbered choices ungraded.
 
@@ -121,6 +124,8 @@ Listening coverage includes 1 unscored item with audio explanations. These notes
 - [N2_12_2021](./N2_12_2021.json) — `vocab-q037`, `vocab-q043`, `vocab-q047`
 - [N2_12_2024](./N2_12_2024.json) — `vocab-q050`
 - [N1_12_2011](./N1_12_2011.json) — `reading-q025`
+- [N1_12_2012](./N1_12_2012.json) — `reading-q009`
+- [N1_12_2013](./N1_12_2013.json) — `vocab-q036`
 
 Read each flag in its own JSON before editing. Some concern interpretation or printing. Preserve the distinction between the site’s scoring key and an independently justified answer.
 
@@ -217,8 +222,8 @@ The fractions count explained items over available items. Click a fraction to op
 | `N2_07_2013` | [75/75](./N2_07_2013.json) | 1/1 | [31/31](./N2_07_2013.listening.json) | Done | Done |
 | `N2_12_2013` | [75/75](./N2_12_2013.json) | 1/1 | [32/32](./N2_12_2013.listening.json) | Done | Done |
 | `N2_07_2014` | [75/75](./N2_07_2014.json) | 1/1 | [32/32](./N2_07_2014.listening.json) | Done | Done |
-| `N2_12_2014` | [75/75](./N2_12_2014.json) | 1/1 | [16/32](./N2_12_2014.listening.json) | Done | `listen-4-1-1` |
-| `N2_07_2015` | [75/75](./N2_07_2015.json) | 1/1 | 0/32 | Done | `listen-1-1-1` |
+| `N2_12_2014` | [75/75](./N2_12_2014.json) | 1/1 | [32/32](./N2_12_2014.listening.json) | Done | Done |
+| `N2_07_2015` | [75/75](./N2_07_2015.json) | 1/1 | [16/32](./N2_07_2015.listening.json) | Done | `listen-4-1-1` |
 | `N2_12_2015` | [75/75](./N2_12_2015.json) | 1/1 | 0/32 | Done | `listen-1-1-1` |
 | `N2_07_2016` | [75/75](./N2_07_2016.json) | 1/1 | 0/32 | Done | `listen-1-1-1` |
 | `N2_12_2016` | — | — | 0/32 | — | `listen-1-1-1` |
@@ -253,10 +258,10 @@ The fractions count explained items over available items. Click a fraction to op
 | `N1_07_2011` | — | — | 0/36 | — | `listen-1-1-1` |
 | `N1_12_2011` | [70/70](./N1_12_2011.json) | 1/1 | 0/36 | Done | `listen-1-1-1` |
 | `N1_07_2012` | [70/70](./N1_07_2012.json) | 1/1 | 0/36 | Done | `listen-1-1-1` |
-| `N1_12_2012` | [45/70](./N1_12_2012.json) | 1/1 | 0/36 | `reading-q001` | `listen-1-1-1` |
+| `N1_12_2012` | [70/70](./N1_12_2012.json) | 1/1 | 0/36 | Done | `listen-1-1-1` |
 | `N1_set_2011_2012` | [72/72](./N1_set_2011_2012.json) | 1/1 | — | Done | — |
-| `N1_07_2013` | [25/70](./N1_07_2013.json) | 0/1 | 0/36 | `vocab-q026` | `listen-1-1-1` |
-| `N1_12_2013` | [6/70](./N1_12_2013.json) | 0/1 | 0/36 | `vocab-q007` | `listen-1-1-1` |
+| `N1_07_2013` | [58/70](./N1_07_2013.json) | 1/1 | 0/36 | `reading-q014` | `listen-1-1-1` |
+| `N1_12_2013` | [58/70](./N1_12_2013.json) | 1/1 | 0/36 | `reading-q014` | `listen-1-1-1` |
 | `N1_07_2014` | 0/70 | 0/1 | 0/37 | `vocab-q001` | `listen-1-1-1` |
 | `N1_12_2014` | 0/70 | 0/1 | 0/37 | `vocab-q001` | `listen-1-1-1` |
 | `N1_07_2015` | 0/70 | 0/1 | 0/37 | `vocab-q001` | `listen-1-1-1` |
@@ -316,6 +321,7 @@ The fractions count explained items over available items. Click a fraction to op
 - [`a5c4ff40f627`](https://github.com/astraJLPT/astraJLPT-Assets/commit/a5c4ff40f627f70c4c8cfa7180ac5be8455c2db7)
 - [`a9d594239c99`](https://github.com/astraJLPT/astraJLPT-Assets/commit/a9d594239c99a8347aafa608e46038af9aa619ec)
 - [`af55928108bb`](https://github.com/astraJLPT/astraJLPT-Assets/commit/af55928108bbaf8daeb0d2245790e1e709cc1fb1)
+- [`b5894c01f309`](https://github.com/astraJLPT/astraJLPT-Assets/commit/b5894c01f309f509e77a2952e3717008802d9f1b)
 - [`b71089071d0d`](https://github.com/astraJLPT/astraJLPT-Assets/commit/b71089071d0d3b0b9dd5172a7504ac5bb025ec76)
 - [`c00df64b9aee`](https://github.com/astraJLPT/astraJLPT-Assets/commit/c00df64b9aeef0bdc960ee2327758f49a0e456c4)
 - [`c111e90b9001`](https://github.com/astraJLPT/astraJLPT-Assets/commit/c111e90b9001f2ba1ee3819584087f803d34f1c8)
