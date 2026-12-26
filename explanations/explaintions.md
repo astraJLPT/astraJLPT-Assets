@@ -8,11 +8,12 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 
 ### Current checkpoint
 
-- **Next written** — [`N2_workbook_2018`](https://astrajlpt.github.io/astraJLPT-Editorial/papers/N2_workbook_2018.html#vocab-b002) · 44/75 saved · resume at `vocab-b002`. Check the latest Assets commits before starting.
-- **Next listening** — [`N3_07_2026`](https://astrajlpt.github.io/astraJLPT-Editorial/listening/N3_07_2026.html#listen-2-1) · 6/28 saved · resume at `listen-2-1-1`. Check partial sessions by date.
-- **Last verified work** — Editorial `2099e8a` is live. The 6 readers passed live checks at widths of 375 and 1100 pixels, including glossary comparisons and playback in 2 listening sessions. All written N2 papers from the start of the index through December 2018 are live, as are all indexed N3 listening sessions through July 2025. The 2018 workbook has ten questions on the site, and December 2025 N3 has six. Assets also holds the full December 2025 session, the start of July 2026 N3, newer workbook answers and both N2 papers from 2019 in progress. Review all five files before the next pin.
-- July 2026 N3 listening 問題1 Q1 remains unscored. The booklet marks it out of scope for grading on p. 3 and prints － on p. 15. The diagram is also absent on p. 14 of the comparison scan. The recording confirms that the student closes all the windows and erases the board. The teacher carries the notebooks. There is no basis for choosing a numbered mapping. The owner has been alerted. This item has a separate neutral review in the usual JSON under its own ID with a null answer. The supporting validator, reader and tests are being prepared in Editorial. Publish these together with the note. Leave the key and answer controls unchanged.
-- December 2019 N2 Q51 gives ① on [the reader](https://astrajlpt.github.io/astraJLPT-Editorial/papers/N2_12_2019.html#vocab-q051) and comparison grid p. 17, versus ② on [the second key](https://gokakuya.com/ja/exams/n2-2019-12/answers). The narrative reports a new commission. Include that difference in the grammar explanation.
+- **Next written** — [`N2_07_2019`](https://astrajlpt.github.io/astraJLPT-Editorial/papers/N2_07_2019.html#reading-q006) · 57/73 saved · resume at `reading-q006`. Check the latest Assets commits before starting.
+- **Next listening** — [`N2_07_2010`](https://astrajlpt.github.io/astraJLPT-Editorial/listening/N2_07_2010.html#listen-1-1) · 0/32 saved · resume at `listen-1-1-1`. Check partial sessions by date.
+- **Last verified work** — Editorial `0817e0a` is live. The 5 readers passed live checks at widths of 375 and 1100 pixels, including glossary comparisons and playback in 2 listening sessions. All N3 sessions through December 2025 are live. July 2026 N3 is live through the first six notes. The 2018 N2 workbook through Q54 plus the example, July 2019 through Q30 and December 2019 through Q20 are live. Assets has the complete workbook, both 2019 papers in progress and all of July 2026 N3. Refresh those four pins next. The shared script change preserved the exam text and controls on all 107 previously covered pages.
+- July 2026 N3 listening 問題1 Q1 remains unscored. The booklet marks it out of scope for grading on p. 3 and prints － on p. 15. The diagram is also absent on p. 14 of the comparison scan. The recording confirms that the student closes all the windows and erases the board. The teacher carries the notebooks. There is no basis for choosing a numbered mapping. The owner has been alerted. This item has a separate neutral review in the usual JSON under its own ID with a null answer. Editorial now validates this case against both the missing reader answer and the ? key. The reader keeps all options neutral. Coverage counts the review and reports its unscored status separately. Leave the key and controls unchanged.
+- July 2019 N2 Q44 has five digits in a secondary annotation for four slots. The scored answer agrees with the reader, and the note gives the complete order. In the 2018 workbook 送客 uses a labeled JMdict fallback. July 2019 uses fallbacks for 好味 and 特別展.
+- December 2019 N2 Q51 gives ① on [the reader](https://astrajlpt.github.io/astraJLPT-Editorial/papers/N2_12_2019.html#vocab-q051) and comparison grid p. 17, versus ② on [the second key](https://gokakuya.com/ja/exams/n2-2019-12/answers). The narrative reports a new commission. The grammar explanation records this difference.
 - In December 2024 N3 listening 問題4 Q3, the reader and listening booklet p. 13 show a shoe repair. The recording and comparison scan p. 46 instead concern a tie and curry at lunch. Keep the explanation of the intended scene with the key ②. The July 2025 N3 notes document the missing opening request in 問題5 Q9.
 - For December 2018 N2 the comparison grid p. 16 gives ③ on Q27 and ① on Q61. The [second list](https://gokakuya.com/ja/exams/n2-2018-12/answers) agrees with the reader on ④ for both. Q27 has a real alternative reading. Daijisen also gives the spelling 鈍い under おそい for 仕事が遅い. Q61 concerns an objection to discussing faults. Both explanations retain the conflict.
 - Labeled JMdict fallbacks include July 2023 N3 食事会, December 2017 N2 油分 and December 2018 N2 送信元. For July 2017 N2 Q61, the footnote and Daijisen confirm that 旬 means topical. The Shinmeikai entry lacks this sense.
@@ -41,20 +42,22 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 
 ## Saved progress
 
-**76 of 125 written papers** have explanations for every served question and example. Online listening has **29 complete out of 94 sessions**, with 1 partially covered. **57 of 125 paper cards** have every available interactive section covered.
+**76 of 125 written papers** have explanations for every served question and example. Online listening has **30 complete out of 94 sessions**, with 1 partially covered. **58 of 125 paper cards** have every available interactive section covered.
 
 | Level | Written papers | Scored questions | Examples | Listening sessions | Listening responses | All linked reader sections on a written card |
 |---|---:|---:|---:|---:|---:|---:|
 | N5 | 10/10 | 502/502 | 39/39 | — | — | 10/10 |
 | N4 | 14/14 | 844/844 | 59/59 | — | — | 14/14 |
-| N3 | 33/33 | 2,267/2,267 | 21/21 | 29/31 | 816/866 | 31/33 |
-| N2 | 18/34 | 1,314/2,449 | 16/27 | 0/32 | 0/987 | 2/34 |
+| N3 | 33/33 | 2,267/2,267 | 21/21 | 30/31 | 844/866 | 32/33 |
+| N2 | 18/34 | 1,408/2,449 | 17/27 | 0/32 | 0/987 | 2/34 |
 | N1 | 1/34 | 71/2,304 | 1/28 | 0/31 | 0/1,071 | 0/34 |
-| **Total** | 76/125 | 4,998/8,366 | 136/174 | 29/94 | 816/2,924 | 57/125 |
+| **Total** | 76/125 | 5,092/8,366 | 137/174 | 30/94 | 844/2,924 | 58/125 |
 
-Remaining work includes 49 written papers, 3,368 scored written questions, 38 worked examples and 2,108 listening responses. 88 online listening sessions have a corresponding written card and 6 have separate Listening only links. A dash means no such item is served.
+Remaining work includes 49 written papers, 3,274 scored written questions, 37 worked examples and 2,080 listening responses. 88 online listening sessions have a corresponding written card and 6 have separate Listening only links. A dash means no such item is served.
 
-The **107 pinned JSON files** contain 23,425 individual choice analyses, 25,389 contextual dictionary records, 9,059 grammar reference links and 17,272 reading or listening evidence rows. Counts include repeated citations and senses used by different papers. 412 dictionary source fields contain an explicit unavailable marker. Completion measures question coverage. It does not imply an independent official answer grid exists or that unavailable sources were verified.
+The **110 pinned JSON files** contain 23,904 individual choice analyses, 26,026 contextual dictionary records, 9,163 grammar reference links and 17,618 reading or listening evidence rows. Counts include repeated citations and senses used by different papers. 412 dictionary source fields contain an explicit unavailable marker. Completion measures question coverage. It does not imply an independent official answer grid exists or that unavailable sources were verified.
+
+Listening coverage includes 1 unscored item with audio explanations. These notes describe the recorded evidence and leave the numbered choices ungraded.
 
 ### Questions with explicit discrepancy notes
 
@@ -158,8 +161,8 @@ The fractions count explained items over available items. Click a fraction to op
 | `N3_07_2024` | [73/73](./N3_07_2024.json) | 1/1 | [28/28](./N3_07_2024.listening.json) | Done | Done |
 | `N3_12_2024` | [73/73](./N3_12_2024.json) | 1/1 | [28/28](./N3_12_2024.listening.json) | Done | Done |
 | `N3_07_2025` | [73/73](./N3_07_2025.json) | 1/1 | [28/28](./N3_07_2025.listening.json) | Done | Done |
-| `N3_12_2025` | [73/73](./N3_12_2025.json) | 1/1 | [6/28](./N3_12_2025.listening.json) | Done | `listen-2-1-1` |
-| `N3_07_2026` | [20/20](./N3_07_2026.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
+| `N3_12_2025` | [73/73](./N3_12_2025.json) | 1/1 | [28/28](./N3_12_2025.listening.json) | Done | Done |
+| `N3_07_2026` | [20/20](./N3_07_2026.json) | 1/1 | [6/28](./N3_07_2026.listening.json) | Done | `listen-2-1-1` |
 | `N3_12_2026` | [10/10](./N3_12_2026.json) | — | — | Done | — |
 
 #### N2
@@ -186,9 +189,9 @@ The fractions count explained items over available items. Click a fraction to op
 | `N2_12_2017` | [75/75](./N2_12_2017.json) | 1/1 | 0/32 | Done | `listen-1-1-1` |
 | `N2_07_2018` | [75/75](./N2_07_2018.json) | — | 0/30 | Done | `listen-1-1-1` |
 | `N2_12_2018` | [73/73](./N2_12_2018.json) | — | 0/30 | Done | `listen-1-1-1` |
-| `N2_workbook_2018` | [10/75](./N2_workbook_2018.json) | 0/1 | — | `vocab-q011` | — |
-| `N2_07_2019` | 0/73 | — | 0/30 | `vocab-q001` | `listen-1-1-1` |
-| `N2_12_2019` | 0/72 | — | 0/30 | `vocab-q001` | `listen-1-1-1` |
+| `N2_workbook_2018` | [54/75](./N2_workbook_2018.json) | 1/1 | — | `reading-q001` | — |
+| `N2_07_2019` | [30/73](./N2_07_2019.json) | — | 0/30 | `vocab-q031` | `listen-1-1-1` |
+| `N2_12_2019` | [20/72](./N2_12_2019.json) | — | 0/30 | `vocab-q021` | `listen-1-1-1` |
 | `N2_12_2020` | 0/72 | — | 0/30 | `vocab-q001` | `listen-1-1-1` |
 | `N2_07_2021` | 0/72 | 0/1 | 0/30 | `vocab-q001` | `listen-1-1-1` |
 | `N2_12_2021` | 0/71 | 0/1 | 0/30 | `vocab-q001` | `listen-1-1-1` |
@@ -253,6 +256,7 @@ The fractions count explained items over available items. Click a fraction to op
 - [`4b7220eb1463`](https://github.com/astraJLPT/astraJLPT-Assets/commit/4b7220eb1463df1f0a07378fc7fa9ff6d7c849ff)
 - [`4f8a91dd61f6`](https://github.com/astraJLPT/astraJLPT-Assets/commit/4f8a91dd61f6fc8f3f7108359002441b0f0d578a)
 - [`5fc72b5d6af6`](https://github.com/astraJLPT/astraJLPT-Assets/commit/5fc72b5d6af6299e2ebb30de97f5cdea61ea9ac9)
+- [`615f1e00711c`](https://github.com/astraJLPT/astraJLPT-Assets/commit/615f1e00711c8057e8112e7fb21b5afe3cd31568)
 - [`6a227eb01e00`](https://github.com/astraJLPT/astraJLPT-Assets/commit/6a227eb01e00c10c5cb59f369d53a96f308efb83)
 - [`7418c602cb17`](https://github.com/astraJLPT/astraJLPT-Assets/commit/7418c602cb17e52e9b18fe3773047b2be86fc7cd)
 - [`78d037804ef8`](https://github.com/astraJLPT/astraJLPT-Assets/commit/78d037804ef8c28803e953583f3748a66237cac4)
@@ -428,7 +432,7 @@ Inspect [a complete written unit](./N5_workbook_2018.json), [a key issue](./N5_1
 | `source` | Evidence used, original and comparison keys checked, page numbers, limitations |
 | `dictionary` | Map local string IDs to objects with `word` and exactly three `senses`. Each sense is an array of source label, exact selected text and English translation. The bilingual translation cell can be empty. |
 | `questions` | Map each actual question or example ID to one note. Retain all checked entries when extending a partial paper. |
-| `answer` | One-based integer as scored by the reader. If the independent solution differs, make the conflict and justified answer explicit in the note. |
+| `answer` | One-based integer as scored by the reader. A listening item with both a `?` key and no reader answer may instead have `unscored: true` and `answer: null`. Give the question-level source, preserve every displayed option, explain each possibility with timed evidence and omit traps. If the independent solution differs, make the conflict and justified answer explicit in the note. |
 | `binding` | For each scored written item copy the exact existing binding from reader data. Examples and listening items use their own reader IDs. |
 | `summary` | Short English orientation, translation of the question where needed and the decisive reasoning. Include the listening time span and what is asked. |
 | `options` and `choices` | Same length, same order as the source. Each choice has an individual `why`. Add `trap` for distractors and `evidence` for reading/listening. For image choices describe what is actually shown. |
