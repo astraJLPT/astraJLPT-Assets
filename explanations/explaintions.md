@@ -8,9 +8,10 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 
 ### Current checkpoint
 
-- **Next written** — [`N2_07_2015`](https://astrajlpt.github.io/astraJLPT-Editorial/papers/N2_07_2015.html#vocab-q016) · 15/75 saved · resume at `vocab-q016`. Always check the latest Assets branch for a newer checkpoint.
-- **Next listening** — [`N3_07_2015`](https://astrajlpt.github.io/astraJLPT-Editorial/listening/N3_07_2015.html#listen-1-1) · 0/28 saved · resume at `listen-1-1-1`. Always check the latest Assets branch for a newer checkpoint.
-- **Last verified work** — July 2013 N2 through `reading-q021` plus the example and December 2014 N3 through `listen-5-9-1` are live in Editorial `9005791`. Both readers passed browser checks at 375 and 1100 pixels, including audio playback for N3. July 2015 N2 through `vocab-q015` is on Assets and awaiting its reader pin. The table counts pinned files only.
+- **Next written** — [`N2_12_2015`](https://astrajlpt.github.io/astraJLPT-Editorial/papers/N2_12_2015.html#vocab-q033) · 32/75 saved · resume at `vocab-q033`. Always check the latest Assets branch for a newer checkpoint.
+- **Next listening** — [`N3_12_2017`](https://astrajlpt.github.io/astraJLPT-Editorial/listening/N3_12_2017.html#listen-5-1) · 19/28 saved · resume at `listen-5-1-1`. Always check the latest Assets branch for a newer checkpoint.
+- **Last verified work** — Editorial `75cf838` is live with July 2015 N2 and July 2015, December 2015 and July 2016 N3 listening complete. All eight updated pages passed live browser checks at 375 and 1100 pixels, including playback on each listening page. The table counts pinned files only. Newer verified Assets backups include all of December 2016 and July 2017 N3 listening, four sections of December 2017 N3 and December 2015 N2 through question 32. Pin the newer files before publishing again.
+- July 2015 N3 listening 問題1 Q5 has ① in the comparison scan. The recording and booklet support the reader’s ②. Everyone must attend the lecture now, while the paper is due tomorrow. July 2016 N3 問題5 Q4 also records the likely spoken 出る alongside the transcript’s 寝る.
 - July 2013 N2 Q32 has a conflicting derivative key. Keep the website’s ②, supported by the comparison grid and the transitive construction in 大きな川が二つの市を隔てている. The December 2014 N3 recording notes cover the extra transcript cue before the chime in 問題3 Q1 and the spoken forms in 問題5.
 - Check active workers’ filenames before starting. The July 2011 N3 listening session is a separately indexed recording. It must stay distinct from the 2011–2012 practice set. December 2011 N3 listening is complete, including its eight quick responses and the transcript differences in 問題3.
 - Read the printed key conflicts in July 2015 N3 grammar Q10 and Q19. The July 2017 N3 reading Q26 note explains the difference between 0度以下 and 0度より低く. Keep the answer used by the website visible alongside any independently identified problem.
@@ -31,20 +32,20 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 
 ## Saved progress
 
-**69 of 125 written papers** have explanations for every served question and example. Online listening has **9 complete out of 94 sessions**, with 0 partially covered. **38 of 125 paper cards** have every available interactive section covered.
+**70 of 125 written papers** have explanations for every served question and example. Online listening has **12 complete out of 94 sessions**, with 3 partially covered. **41 of 125 paper cards** have every available interactive section covered.
 
 | Level | Written papers | Scored questions | Examples | Listening sessions | Listening responses | All linked reader sections on a written card |
 |---|---:|---:|---:|---:|---:|---:|
 | N5 | 10/10 | 502/502 | 39/39 | — | — | 10/10 |
 | N4 | 14/14 | 844/844 | 59/59 | — | — | 14/14 |
-| N3 | 33/33 | 2,267/2,267 | 21/21 | 9/31 | 250/866 | 12/33 |
-| N2 | 11/34 | 781/2,449 | 11/27 | 0/32 | 0/987 | 2/34 |
+| N3 | 33/33 | 2,267/2,267 | 21/21 | 12/31 | 364/866 | 15/33 |
+| N2 | 12/34 | 861/2,449 | 12/27 | 0/32 | 0/987 | 2/34 |
 | N1 | 1/34 | 71/2,304 | 1/28 | 0/31 | 0/1,071 | 0/34 |
-| **Total** | 69/125 | 4,465/8,366 | 131/174 | 9/94 | 250/2,924 | 38/125 |
+| **Total** | 70/125 | 4,545/8,366 | 132/174 | 12/94 | 364/2,924 | 41/125 |
 
-Remaining work includes 56 written papers, 3,901 scored written questions, 43 worked examples and 2,674 listening responses. 88 online listening sessions have a corresponding written card and 6 have separate Listening only links. A dash means no such item is served.
+Remaining work includes 55 written papers, 3,821 scored written questions, 42 worked examples and 2,560 listening responses. 88 online listening sessions have a corresponding written card and 6 have separate Listening only links. A dash means no such item is served.
 
-The **78 pinned JSON files** contain 19,269 individual choice analyses, 16,991 contextual dictionary records, 8,469 grammar reference links and 9,916 reading or listening evidence rows. Counts include repeated citations and senses used by different papers. 404 dictionary source fields contain an explicit unavailable marker. Completion measures question coverage. It does not imply an independent official answer grid exists or that unavailable sources were verified.
+The **86 pinned JSON files** contain 20,010 individual choice analyses, 18,482 contextual dictionary records, 8,564 grammar reference links and 11,207 reading or listening evidence rows. Counts include repeated citations and senses used by different papers. 408 dictionary source fields contain an explicit unavailable marker. Completion measures question coverage. It does not imply an independent official answer grid exists or that unavailable sources were verified.
 
 ### Questions with explicit discrepancy notes
 
@@ -57,6 +58,7 @@ The **78 pinned JSON files** contain 19,269 individual choice analyses, 16,991 c
 - [N4_12_2025](./N4_12_2025.json) — `reading-q025`
 - [N3_07_2012](./N3_07_2012.json) — `reading-q038`
 - [N3_07_2015](./N3_07_2015.json) — `reading-q010`, `reading-q019`
+- [N3_07_2015.listening](./N3_07_2015.listening.json) — `listen-1-5-1`
 - [N3_12_2025](./N3_12_2025.json) — `vocab-q014`, `vocab-q038`
 - [N3_07_2026](./N3_07_2026.json) — `reading-q014`
 - [N2_12_2012](./N2_12_2012.json) — `vocab-q045`
@@ -117,12 +119,12 @@ The fractions count explained items over available items. Click a fraction to op
 | `N3_12_2013` | [74/74](./N3_12_2013.json) | 1/1 | [28/28](./N3_12_2013.listening.json) | Done | Done |
 | `N3_07_2014` | [74/74](./N3_07_2014.json) | 1/1 | [28/28](./N3_07_2014.listening.json) | Done | Done |
 | `N3_12_2014` | [74/74](./N3_12_2014.json) | 1/1 | [28/28](./N3_12_2014.listening.json) | Done | Done |
-| `N3_07_2015` | [74/74](./N3_07_2015.json) | — | 0/28 | Done | `listen-1-1-1` |
-| `N3_12_2015` | [74/74](./N3_12_2015.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
-| `N3_07_2016` | [74/74](./N3_07_2016.json) | — | 0/28 | Done | `listen-1-1-1` |
-| `N3_12_2016` | — | — | 0/28 | — | `listen-1-1-1` |
-| `N3_07_2017` | [74/74](./N3_07_2017.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
-| `N3_12_2017` | [74/74](./N3_12_2017.json) | — | 0/28 | Done | `listen-1-1-1` |
+| `N3_07_2015` | [74/74](./N3_07_2015.json) | — | [28/28](./N3_07_2015.listening.json) | Done | Done |
+| `N3_12_2015` | [74/74](./N3_12_2015.json) | 1/1 | [28/28](./N3_12_2015.listening.json) | Done | Done |
+| `N3_07_2016` | [74/74](./N3_07_2016.json) | — | [28/28](./N3_07_2016.listening.json) | Done | Done |
+| `N3_12_2016` | — | — | [12/28](./N3_12_2016.listening.json) | — | `listen-3-1-1` |
+| `N3_07_2017` | [74/74](./N3_07_2017.json) | 1/1 | [12/28](./N3_07_2017.listening.json) | Done | `listen-3-1-1` |
+| `N3_12_2017` | [74/74](./N3_12_2017.json) | — | [6/28](./N3_12_2017.listening.json) | Done | `listen-2-1-1` |
 | `N3_07_2018` | [74/74](./N3_07_2018.json) | — | 0/28 | Done | `listen-1-1-1` |
 | `N3_12_2018` | [74/74](./N3_12_2018.json) | — | 0/28 | Done | `listen-1-1-1` |
 | `N3_workbook_2018` | [74/74](./N3_workbook_2018.json) | 1/1 | — | Done | — |
@@ -158,8 +160,8 @@ The fractions count explained items over available items. Click a fraction to op
 | `N2_12_2013` | [75/75](./N2_12_2013.json) | 1/1 | 0/32 | Done | `listen-1-1-1` |
 | `N2_07_2014` | [75/75](./N2_07_2014.json) | 1/1 | 0/32 | Done | `listen-1-1-1` |
 | `N2_12_2014` | [75/75](./N2_12_2014.json) | 1/1 | 0/32 | Done | `listen-1-1-1` |
-| `N2_07_2015` | 0/75 | 0/1 | 0/32 | `vocab-q001` | `listen-1-1-1` |
-| `N2_12_2015` | 0/75 | 0/1 | 0/32 | `vocab-q001` | `listen-1-1-1` |
+| `N2_07_2015` | [75/75](./N2_07_2015.json) | 1/1 | 0/32 | Done | `listen-1-1-1` |
+| `N2_12_2015` | [5/75](./N2_12_2015.json) | 0/1 | 0/32 | `vocab-q006` | `listen-1-1-1` |
 | `N2_07_2016` | 0/75 | 0/1 | 0/32 | `vocab-q001` | `listen-1-1-1` |
 | `N2_12_2016` | — | — | 0/32 | — | `listen-1-1-1` |
 | `N2_07_2017` | 0/75 | 0/1 | 0/32 | `vocab-q001` | `listen-1-1-1` |
@@ -228,7 +230,9 @@ The fractions count explained items over available items. Click a fraction to op
 
 - [`16fb574fd973`](https://github.com/astraJLPT/astraJLPT-Assets/commit/16fb574fd973b1156e27d2e825eff19d4d5c09a6)
 - [`31fc58ea81a0`](https://github.com/astraJLPT/astraJLPT-Assets/commit/31fc58ea81a0ffe665f451512689cc4484a85e91)
+- [`341a2ad8a2a4`](https://github.com/astraJLPT/astraJLPT-Assets/commit/341a2ad8a2a4d999254178baef8abf4702d3d296)
 - [`3aa3cc301ae7`](https://github.com/astraJLPT/astraJLPT-Assets/commit/3aa3cc301ae707feff7ac7922510fd763b018452)
+- [`3fd84b48d32d`](https://github.com/astraJLPT/astraJLPT-Assets/commit/3fd84b48d32d0be6410cf79071a5b6784f0d1629)
 - [`4b7220eb1463`](https://github.com/astraJLPT/astraJLPT-Assets/commit/4b7220eb1463df1f0a07378fc7fa9ff6d7c849ff)
 - [`4f8a91dd61f6`](https://github.com/astraJLPT/astraJLPT-Assets/commit/4f8a91dd61f6fc8f3f7108359002441b0f0d578a)
 - [`5fc72b5d6af6`](https://github.com/astraJLPT/astraJLPT-Assets/commit/5fc72b5d6af6299e2ebb30de97f5cdea61ea9ac9)
