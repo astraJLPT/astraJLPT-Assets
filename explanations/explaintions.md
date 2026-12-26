@@ -8,10 +8,11 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 
 ### Current checkpoint
 
-- **Next written** — [`N2_12_2020`](https://astrajlpt.github.io/astraJLPT-Editorial/papers/N2_12_2020.html#reading-q006) · 56/72 saved · resume at `reading-q006`. Check the latest Assets commits before starting.
-- **Next listening** — [`N2_12_2010`](https://astrajlpt.github.io/astraJLPT-Editorial/listening/N2_12_2010.html#listen-1-1) · 0/32 saved · resume at `listen-1-1-1`. Check partial sessions by date.
-- **Last verified work** — Editorial `9b88df0` is live. The 6 readers passed live checks at widths of 375 and 1100 pixels, including glossary comparisons and playback in 1 listening sessions. All indexed N3 readers and N2 written papers through December 2019 are live. The live site also covers N2 December 2020 Q1–30, July 2021 Q1–10, December 2021 Q1–5 and July 2010 listening through 問題2. The newer Assets files have July 2010 listening complete, December 2020 through Q56 and all vocabulary for both 2021 papers.
-- For December 2021 N2, the comparison grid on p. 23 prints ③ for Q37. The reader and [second key](https://gokakuya.com/ja/exams/n2-2021-12/answers) give ① 社会人にもなって. On Q43 and Q47 the reader and scan p. 6 place ★ third. The online comparison places it second for Q43 and fourth for Q47, which explains ③ and ② on that grid. Preserve the reader’s answers ② and ③ with the full orders. The penultimate printed range on p. 23 overlaps Q70. The three answers belong to Q67–69.
+- **Next written** — [`N2_07_2021`](https://astrajlpt.github.io/astraJLPT-Editorial/papers/N2_07_2021.html#reading-q006) · 56/72 saved · resume at `reading-q006`. Check the latest Assets commits before starting.
+- **Next listening** — [`N2_12_2010`](https://astrajlpt.github.io/astraJLPT-Editorial/listening/N2_12_2010.html#listen-4-1) · 16/32 saved · resume at `listen-4-1-1`. Check partial sessions by date.
+- **Last verified work** — Editorial `a8562e1` is live. The 5 readers passed live checks at widths of 375 and 1100 pixels, including glossary comparisons and playback in 2 listening sessions. All indexed N3 readers, N2 written papers through December 2019 and July 2010 N2 listening are live. December 2010 listening is live with 5 responses, December 2020 N2 through Q65, and both 2021 papers through Q42. The newer Assets files have December 2010 through 問題3, December 2020 complete and both 2021 papers through Q56.
+- For December 2020 N2, 相談者 uses a labeled JMdict fallback. In December 2010 N2 listening the 問題1 Q4 cue drops 子, and the 問題2 Q4 recording repeats 小さい赤い箱です.
+- For December 2021 N2, the comparison grid on p. 23 prints ③ for Q37. The reader and [second key](https://gokakuya.com/ja/exams/n2-2021-12/answers) give ① 社会人にもなって. On Q43 and Q47 the reader and scan p. 6 place ★ third. The online comparison places it second for Q43 and fourth for Q47, which explains ③ and ② on that grid. The notes give the reader’s answers ② and ③ with the full orders. The penultimate printed range on p. 23 overlaps Q70. The three answers belong to Q67–69.
 - In December 2020 N2 the alternate Q43 places the star third instead of second. July 2021 N2 Q9 has the same word, 競って, under different option numbers. July 2010 N2 listening 問題1 Q4 and 問題2 Q1 have differences between the recording and cue text. See the individual notes for the spoken wording.
 - July 2026 N3 listening 問題1 Q1 remains unscored. The booklet marks it out of scope for grading on p. 3 and prints － on p. 15. The diagram is also absent on p. 14 of the comparison scan. The recording confirms that the student closes all the windows and erases the board. The teacher carries the notebooks. There is no basis for choosing a numbered mapping. The owner has been alerted. This item has a separate neutral review in the usual JSON under its own ID with a null answer. Editorial now validates this case against both the missing reader answer and the ? key. The reader keeps all options neutral. Coverage counts the review and reports its unscored status separately. Leave the key and controls unchanged.
 - July 2019 N2 Q44 has five digits in a secondary annotation for four slots. The scored answer agrees with the reader, and the note gives the complete order. In the 2018 workbook 送客 uses a labeled JMdict fallback. July 2019 uses fallbacks for 好味 and 特別展.
@@ -44,20 +45,20 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 
 ## Saved progress
 
-**79 of 125 written papers** have explanations for every served question and example. Online listening has **31 complete out of 94 sessions**, with 1 partially covered. **60 of 125 paper cards** have every available interactive section covered.
+**79 of 125 written papers** have explanations for every served question and example. Online listening has **32 complete out of 94 sessions**, with 1 partially covered. **61 of 125 paper cards** have every available interactive section covered.
 
 | Level | Written papers | Scored questions | Examples | Listening sessions | Listening responses | All linked reader sections on a written card |
 |---|---:|---:|---:|---:|---:|---:|
 | N5 | 10/10 | 502/502 | 39/39 | — | — | 10/10 |
 | N4 | 14/14 | 844/844 | 59/59 | — | — | 14/14 |
 | N3 | 33/33 | 2,267/2,267 | 21/21 | 31/31 | 866/866 | 33/33 |
-| N2 | 21/34 | 1,569/2,449 | 17/27 | 0/32 | 11/987 | 3/34 |
+| N2 | 21/34 | 1,673/2,449 | 17/27 | 1/32 | 37/987 | 4/34 |
 | N1 | 1/34 | 71/2,304 | 1/28 | 0/31 | 0/1,071 | 0/34 |
-| **Total** | 79/125 | 5,253/8,366 | 137/174 | 31/94 | 877/2,924 | 60/125 |
+| **Total** | 79/125 | 5,357/8,366 | 137/174 | 32/94 | 903/2,924 | 61/125 |
 
-Remaining work includes 46 written papers, 3,113 scored written questions, 37 worked examples and 2,047 listening responses. 88 online listening sessions have a corresponding written card and 6 have separate Listening only links. A dash means no such item is served.
+Remaining work includes 46 written papers, 3,009 scored written questions, 37 worked examples and 2,021 listening responses. 88 online listening sessions have a corresponding written card and 6 have separate Listening only links. A dash means no such item is served.
 
-The **114 pinned JSON files** contain 24,667 individual choice analyses, 27,461 contextual dictionary records, 9,337 grammar reference links and 18,601 reading or listening evidence rows. Counts include repeated citations and senses used by different papers. 412 dictionary source fields contain an explicit unavailable marker. Completion measures question coverage. It does not imply an independent official answer grid exists or that unavailable sources were verified.
+The **115 pinned JSON files** contain 25,175 individual choice analyses, 28,201 contextual dictionary records, 9,520 grammar reference links and 19,072 reading or listening evidence rows. Counts include repeated citations and senses used by different papers. 412 dictionary source fields contain an explicit unavailable marker. Completion measures question coverage. It does not imply an independent official answer grid exists or that unavailable sources were verified.
 
 Listening coverage includes 1 unscored item with audio explanations. These notes describe the recorded evidence and leave the numbered choices ungraded.
 
@@ -87,6 +88,7 @@ Listening coverage includes 1 unscored item with audio explanations. These notes
 - [N2_07_2017](./N2_07_2017.json) — `vocab-q045`
 - [N2_12_2018](./N2_12_2018.json) — `vocab-q027`, `reading-q009`
 - [N2_12_2019](./N2_12_2019.json) — `vocab-q051`
+- [N2_12_2021](./N2_12_2021.json) — `vocab-q037`
 
 Read each flag in its own JSON before editing. Some concern interpretation or printing. Preserve the distinction between the site’s scoring key and an independently justified answer.
 
@@ -173,8 +175,8 @@ The fractions count explained items over available items. Click a fraction to op
 | Reader ID | Written questions | Examples | Listening responses | First missing written ID | First missing listening ID |
 |---|---:|---:|---:|---|---|
 | `N2_sample_2009` | [31/31](./N2_sample_2009.json) | 1/1 | — | Done | — |
-| `N2_07_2010` | [75/75](./N2_07_2010.json) | 1/1 | [11/32](./N2_07_2010.listening.json) | Done | `listen-3-1-1` |
-| `N2_12_2010` | [75/75](./N2_12_2010.json) | 1/1 | 0/32 | Done | `listen-1-1-1` |
+| `N2_07_2010` | [75/75](./N2_07_2010.json) | 1/1 | [32/32](./N2_07_2010.listening.json) | Done | Done |
+| `N2_12_2010` | [75/75](./N2_12_2010.json) | 1/1 | [5/32](./N2_12_2010.listening.json) | Done | `listen-2-1-1` |
 | `N2_07_2011` | — | — | 0/31 | — | `listen-1-1-1` |
 | `N2_12_2011` | [75/75](./N2_12_2011.json) | 1/1 | 0/31 | Done | `listen-1-1-1` |
 | `N2_07_2012` | [75/75](./N2_07_2012.json) | 1/1 | 0/31 | Done | `listen-1-1-1` |
@@ -195,9 +197,9 @@ The fractions count explained items over available items. Click a fraction to op
 | `N2_workbook_2018` | [75/75](./N2_workbook_2018.json) | 1/1 | — | Done | — |
 | `N2_07_2019` | [73/73](./N2_07_2019.json) | — | 0/30 | Done | `listen-1-1-1` |
 | `N2_12_2019` | [72/72](./N2_12_2019.json) | — | 0/30 | Done | `listen-1-1-1` |
-| `N2_12_2020` | [30/72](./N2_12_2020.json) | — | 0/30 | `vocab-q031` | `listen-1-1-1` |
-| `N2_07_2021` | [10/72](./N2_07_2021.json) | 0/1 | 0/30 | `vocab-q011` | `listen-1-1-1` |
-| `N2_12_2021` | [5/71](./N2_12_2021.json) | 0/1 | 0/30 | `vocab-q006` | `listen-1-1-1` |
+| `N2_12_2020` | [65/72](./N2_12_2020.json) | — | 0/30 | `reading-q015` | `listen-1-1-1` |
+| `N2_07_2021` | [42/72](./N2_07_2021.json) | 0/1 | 0/30 | `vocab-b002` | `listen-1-1-1` |
+| `N2_12_2021` | [42/71](./N2_12_2021.json) | 0/1 | 0/30 | `vocab-b002` | `listen-1-1-1` |
 | `N2_07_2022` | 0/71 | 0/1 | 0/30 | `vocab-q001` | `listen-1-1-1` |
 | `N2_12_2022` | 0/71 | 0/1 | 0/30 | `vocab-q001` | `listen-1-1-1` |
 | `N2_07_2023` | 0/71 | 0/1 | 0/30 | `vocab-q001` | `listen-1-1-1` |
@@ -281,6 +283,7 @@ The fractions count explained items over available items. Click a fraction to op
 - [`c111e90b9001`](https://github.com/astraJLPT/astraJLPT-Assets/commit/c111e90b9001f2ba1ee3819584087f803d34f1c8)
 - [`c4901fab61c1`](https://github.com/astraJLPT/astraJLPT-Assets/commit/c4901fab61c11c349107eb7e5175da03c0fc80e7)
 - [`c588391da4f2`](https://github.com/astraJLPT/astraJLPT-Assets/commit/c588391da4f2e5928cd22dbff1c5b8058928da88)
+- [`d6156c3276a1`](https://github.com/astraJLPT/astraJLPT-Assets/commit/d6156c3276a1341d21f6a70a007b08f9309d67e6)
 - [`d80a57d30837`](https://github.com/astraJLPT/astraJLPT-Assets/commit/d80a57d3083776db67b40d6c2df1ba9c40fcb9cf)
 - [`de85db49e33e`](https://github.com/astraJLPT/astraJLPT-Assets/commit/de85db49e33e746848f6fa8e25842331d6e918a2)
 - [`e37f82a3a018`](https://github.com/astraJLPT/astraJLPT-Assets/commit/e37f82a3a0181f8946eefff1719547d1dd7f1e83)
