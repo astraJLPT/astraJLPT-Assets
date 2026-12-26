@@ -8,9 +8,11 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 
 ### Current checkpoint
 
-- **Next written** — [`N2_07_2018`](https://astrajlpt.github.io/astraJLPT-Editorial/papers/N2_07_2018.html#reading-q020) · 73/75 saved · resume at `reading-q020`. Check the latest Assets commits before starting.
-- **Next listening** — [`N3_12_2025`](https://astrajlpt.github.io/astraJLPT-Editorial/listening/N3_12_2025.html#listen-2-1) · 6/28 saved · resume at `listen-2-1-1`. Check partial sessions by date.
-- **Last verified work** — Editorial `c8ba5d4` is live. The 5 readers passed live checks at widths of 375 and 1100 pixels, including glossary comparisons and playback in 1 listening sessions. All indexed N3 listening through December 2024 and the July 2017 N2 paper with its example are live. The December 2017 N2 reader covers Q1–44 plus its example, July 2018 covers Q1–32 and December 2018 covers Q1–20. The newer Assets commits include all of December 2017 N2 and July 2025 N3 listening, progress in the 2018 N2 papers and workbook, and the start of December 2025 N3 listening. Include these when refreshing the reader pins.
+- **Next written** — [`N2_workbook_2018`](https://astrajlpt.github.io/astraJLPT-Editorial/papers/N2_workbook_2018.html#vocab-b002) · 44/75 saved · resume at `vocab-b002`. Check the latest Assets commits before starting.
+- **Next listening** — [`N3_07_2026`](https://astrajlpt.github.io/astraJLPT-Editorial/listening/N3_07_2026.html#listen-2-1) · 6/28 saved · resume at `listen-2-1-1`. Check partial sessions by date.
+- **Last verified work** — Editorial `2099e8a` is live. The 6 readers passed live checks at widths of 375 and 1100 pixels, including glossary comparisons and playback in 2 listening sessions. All written N2 papers from the start of the index through December 2018 are live, as are all indexed N3 listening sessions through July 2025. The 2018 workbook has ten questions on the site, and December 2025 N3 has six. Assets also holds the full December 2025 session, the start of July 2026 N3, newer workbook answers and both N2 papers from 2019 in progress. Review all five files before the next pin.
+- July 2026 N3 listening 問題1 Q1 remains unscored. The booklet marks it out of scope for grading on p. 3 and prints － on p. 15. The diagram is also absent on p. 14 of the comparison scan. The recording confirms that the student closes all the windows and erases the board. The teacher carries the notebooks. There is no basis for choosing a numbered mapping. The owner has been alerted. This item has a separate neutral review in the usual JSON under its own ID with a null answer. The supporting validator, reader and tests are being prepared in Editorial. Publish these together with the note. Leave the key and answer controls unchanged.
+- December 2019 N2 Q51 gives ① on [the reader](https://astrajlpt.github.io/astraJLPT-Editorial/papers/N2_12_2019.html#vocab-q051) and comparison grid p. 17, versus ② on [the second key](https://gokakuya.com/ja/exams/n2-2019-12/answers). The narrative reports a new commission. Include that difference in the grammar explanation.
 - In December 2024 N3 listening 問題4 Q3, the reader and listening booklet p. 13 show a shoe repair. The recording and comparison scan p. 46 instead concern a tie and curry at lunch. Keep the explanation of the intended scene with the key ②. The July 2025 N3 notes document the missing opening request in 問題5 Q9.
 - For December 2018 N2 the comparison grid p. 16 gives ③ on Q27 and ① on Q61. The [second list](https://gokakuya.com/ja/exams/n2-2018-12/answers) agrees with the reader on ④ for both. Q27 has a real alternative reading. Daijisen also gives the spelling 鈍い under おそい for 仕事が遅い. Q61 concerns an objection to discussing faults. Both explanations retain the conflict.
 - Labeled JMdict fallbacks include July 2023 N3 食事会, December 2017 N2 油分 and December 2018 N2 送信元. For July 2017 N2 Q61, the footnote and Daijisen confirm that 旬 means topical. The Shinmeikai entry lacks this sense.
@@ -39,20 +41,20 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 
 ## Saved progress
 
-**73 of 125 written papers** have explanations for every served question and example. Online listening has **28 complete out of 94 sessions**, with 0 partially covered. **56 of 125 paper cards** have every available interactive section covered.
+**76 of 125 written papers** have explanations for every served question and example. Online listening has **29 complete out of 94 sessions**, with 1 partially covered. **57 of 125 paper cards** have every available interactive section covered.
 
 | Level | Written papers | Scored questions | Examples | Listening sessions | Listening responses | All linked reader sections on a written card |
 |---|---:|---:|---:|---:|---:|---:|
 | N5 | 10/10 | 502/502 | 39/39 | — | — | 10/10 |
 | N4 | 14/14 | 844/844 | 59/59 | — | — | 14/14 |
-| N3 | 33/33 | 2,267/2,267 | 21/21 | 28/31 | 782/866 | 30/33 |
-| N2 | 15/34 | 1,177/2,449 | 15/27 | 0/32 | 0/987 | 2/34 |
+| N3 | 33/33 | 2,267/2,267 | 21/21 | 29/31 | 816/866 | 31/33 |
+| N2 | 18/34 | 1,314/2,449 | 16/27 | 0/32 | 0/987 | 2/34 |
 | N1 | 1/34 | 71/2,304 | 1/28 | 0/31 | 0/1,071 | 0/34 |
-| **Total** | 73/125 | 4,861/8,366 | 135/174 | 28/94 | 782/2,924 | 56/125 |
+| **Total** | 76/125 | 4,998/8,366 | 136/174 | 29/94 | 816/2,924 | 57/125 |
 
-Remaining work includes 52 written papers, 3,505 scored written questions, 39 worked examples and 2,142 listening responses. 88 online listening sessions have a corresponding written card and 6 have separate Listening only links. A dash means no such item is served.
+Remaining work includes 49 written papers, 3,368 scored written questions, 38 worked examples and 2,108 listening responses. 88 online listening sessions have a corresponding written card and 6 have separate Listening only links. A dash means no such item is served.
 
-The **104 pinned JSON files** contain 22,750 individual choice analyses, 24,254 contextual dictionary records, 8,862 grammar reference links and 16,246 reading or listening evidence rows. Counts include repeated citations and senses used by different papers. 412 dictionary source fields contain an explicit unavailable marker. Completion measures question coverage. It does not imply an independent official answer grid exists or that unavailable sources were verified.
+The **107 pinned JSON files** contain 23,425 individual choice analyses, 25,389 contextual dictionary records, 9,059 grammar reference links and 17,272 reading or listening evidence rows. Counts include repeated citations and senses used by different papers. 412 dictionary source fields contain an explicit unavailable marker. Completion measures question coverage. It does not imply an independent official answer grid exists or that unavailable sources were verified.
 
 ### Questions with explicit discrepancy notes
 
@@ -78,6 +80,7 @@ The **104 pinned JSON files** contain 22,750 individual choice analyses, 24,254 
 - [N2_07_2013](./N2_07_2013.json) — `vocab-q032`
 - [N2_12_2015](./N2_12_2015.json) — `reading-q009`
 - [N2_07_2017](./N2_07_2017.json) — `vocab-q045`
+- [N2_12_2018](./N2_12_2018.json) — `vocab-q027`, `reading-q009`
 
 Read each flag in its own JSON before editing. Some concern interpretation or printing. Preserve the distinction between the site’s scoring key and an independently justified answer.
 
@@ -154,8 +157,8 @@ The fractions count explained items over available items. Click a fraction to op
 | `N3_12_2023` | [73/73](./N3_12_2023.json) | 1/1 | [28/28](./N3_12_2023.listening.json) | Done | Done |
 | `N3_07_2024` | [73/73](./N3_07_2024.json) | 1/1 | [28/28](./N3_07_2024.listening.json) | Done | Done |
 | `N3_12_2024` | [73/73](./N3_12_2024.json) | 1/1 | [28/28](./N3_12_2024.listening.json) | Done | Done |
-| `N3_07_2025` | [73/73](./N3_07_2025.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
-| `N3_12_2025` | [73/73](./N3_12_2025.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
+| `N3_07_2025` | [73/73](./N3_07_2025.json) | 1/1 | [28/28](./N3_07_2025.listening.json) | Done | Done |
+| `N3_12_2025` | [73/73](./N3_12_2025.json) | 1/1 | [6/28](./N3_12_2025.listening.json) | Done | `listen-2-1-1` |
 | `N3_07_2026` | [20/20](./N3_07_2026.json) | 1/1 | 0/28 | Done | `listen-1-1-1` |
 | `N3_12_2026` | [10/10](./N3_12_2026.json) | — | — | Done | — |
 
@@ -180,10 +183,10 @@ The fractions count explained items over available items. Click a fraction to op
 | `N2_07_2016` | [75/75](./N2_07_2016.json) | 1/1 | 0/32 | Done | `listen-1-1-1` |
 | `N2_12_2016` | — | — | 0/32 | — | `listen-1-1-1` |
 | `N2_07_2017` | [75/75](./N2_07_2017.json) | 1/1 | 0/32 | Done | `listen-1-1-1` |
-| `N2_12_2017` | [44/75](./N2_12_2017.json) | 0/1 | 0/32 | `vocab-b101` | `listen-1-1-1` |
-| `N2_07_2018` | [32/75](./N2_07_2018.json) | — | 0/30 | `vocab-q033` | `listen-1-1-1` |
-| `N2_12_2018` | [20/73](./N2_12_2018.json) | — | 0/30 | `vocab-q021` | `listen-1-1-1` |
-| `N2_workbook_2018` | 0/75 | 0/1 | — | `vocab-q001` | — |
+| `N2_12_2017` | [75/75](./N2_12_2017.json) | 1/1 | 0/32 | Done | `listen-1-1-1` |
+| `N2_07_2018` | [75/75](./N2_07_2018.json) | — | 0/30 | Done | `listen-1-1-1` |
+| `N2_12_2018` | [73/73](./N2_12_2018.json) | — | 0/30 | Done | `listen-1-1-1` |
+| `N2_workbook_2018` | [10/75](./N2_workbook_2018.json) | 0/1 | — | `vocab-q011` | — |
 | `N2_07_2019` | 0/73 | — | 0/30 | `vocab-q001` | `listen-1-1-1` |
 | `N2_12_2019` | 0/72 | — | 0/30 | `vocab-q001` | `listen-1-1-1` |
 | `N2_12_2020` | 0/72 | — | 0/30 | `vocab-q001` | `listen-1-1-1` |
@@ -251,6 +254,7 @@ The fractions count explained items over available items. Click a fraction to op
 - [`4f8a91dd61f6`](https://github.com/astraJLPT/astraJLPT-Assets/commit/4f8a91dd61f6fc8f3f7108359002441b0f0d578a)
 - [`5fc72b5d6af6`](https://github.com/astraJLPT/astraJLPT-Assets/commit/5fc72b5d6af6299e2ebb30de97f5cdea61ea9ac9)
 - [`6a227eb01e00`](https://github.com/astraJLPT/astraJLPT-Assets/commit/6a227eb01e00c10c5cb59f369d53a96f308efb83)
+- [`7418c602cb17`](https://github.com/astraJLPT/astraJLPT-Assets/commit/7418c602cb17e52e9b18fe3773047b2be86fc7cd)
 - [`78d037804ef8`](https://github.com/astraJLPT/astraJLPT-Assets/commit/78d037804ef8c28803e953583f3748a66237cac4)
 - [`7ad19ce6513a`](https://github.com/astraJLPT/astraJLPT-Assets/commit/7ad19ce6513ac44822d823002e43438769f7b310)
 - [`7bb6dbec12e6`](https://github.com/astraJLPT/astraJLPT-Assets/commit/7bb6dbec12e6d7f07f0227c52c9860fbe2dbe88d)
