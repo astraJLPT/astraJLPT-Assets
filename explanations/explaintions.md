@@ -10,7 +10,9 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 
 - **Next written** — [`N2_07_2016`](https://astrajlpt.github.io/astraJLPT-Editorial/papers/N2_07_2016.html#vocab-q033) · 32/75 saved · resume at `vocab-q033`. Always check the latest Assets branch for a newer checkpoint.
 - **Next listening** — [`N3_12_2019`](https://astrajlpt.github.io/astraJLPT-Editorial/listening/N3_12_2019.html#listen-1-1) · 0/28 saved · resume at `listen-1-1-1`. Always check the latest Assets branch for a newer checkpoint.
-- **Last verified work** — Editorial `f67c6ea` is live. July and December 2015 N2 are complete through `reading-q021` with both worked examples. July 2016 N2 is saved through `vocab-q032`. All indexed N3 listening sessions through July 2019 are complete. The latest five readers passed live browser checks at 375 and 1100 pixels, including playback for each listening session. The July 2016 N2 [comparison grid](https://www.educity.cn/jlpt/2262239.html) shows only five digits in the field marked 38–44. Verify those items independently and leave any unverifiable comparisons explicit.
+- **Last verified work** — Editorial `4f93ab0` is live. July and December 2015 N2 are complete through `reading-q021`, including one worked example in each paper. July 2016 N2 is saved through `vocab-q032`. All indexed N3 listening sessions through July 2019 are complete. The 13 readers with new answers passed live checks at 375 and 1100 pixels. The tests compared the displayed glossary entries with the saved data and checked playback in all ten listening sessions.
+- The July 2016 N2 [comparison grid](https://www.educity.cn/jlpt/2262239.html) shows only five digits in the field marked 38–44. Verify those items independently and leave any unverifiable comparisons explicit.
+- The latest work covers 450 questions and two examples. Seven glossary records use labeled JMdict fallbacks for 刷り込む, れる, こちらこそ and 合う in their specific uses. Six records flag missing monolingual senses for 刷り込む, ステップ, 天井 and ううん. The comparison keys are identified by source. Their official status could not be established.
 - December 2015 N2 Q63 is ③ in the reader. The toys essay describes a lasting attachment that can grow from unfulfilled wishes. The [comparison table](https://www.educity.cn/jlpt/2262259.html) has ②, which presupposes play with the toys. The scan’s option order, the text and a [second explanation](https://gokakuya.com/en/exams/n2-2015-12/answers) support the reader.
 - December 2018 N3 listening 問題2 interchanges ② and ③ between the reader and the comparison scan. Questions 1, 2, 4 and 6 have different answer numbers but matching answer text. The study notes preserve the mapping. July 2018 N3 問題2 Q1 keeps the label もちった alongside もらった from the booklet.
 - July 2015 N3 listening 問題1 Q5 has ① in the comparison scan. The recording and booklet support the reader’s ②. Everyone must attend the lecture now, while the paper is due tomorrow. July 2016 N3 問題5 Q4 also records the likely spoken 出る alongside the transcript’s 寝る.
@@ -234,9 +236,7 @@ The fractions count explained items over available items. Click a fraction to op
 
 - [`16fb574fd973`](https://github.com/astraJLPT/astraJLPT-Assets/commit/16fb574fd973b1156e27d2e825eff19d4d5c09a6)
 - [`31fc58ea81a0`](https://github.com/astraJLPT/astraJLPT-Assets/commit/31fc58ea81a0ffe665f451512689cc4484a85e91)
-- [`341a2ad8a2a4`](https://github.com/astraJLPT/astraJLPT-Assets/commit/341a2ad8a2a4d999254178baef8abf4702d3d296)
 - [`3aa3cc301ae7`](https://github.com/astraJLPT/astraJLPT-Assets/commit/3aa3cc301ae707feff7ac7922510fd763b018452)
-- [`3fd84b48d32d`](https://github.com/astraJLPT/astraJLPT-Assets/commit/3fd84b48d32d0be6410cf79071a5b6784f0d1629)
 - [`4b7220eb1463`](https://github.com/astraJLPT/astraJLPT-Assets/commit/4b7220eb1463df1f0a07378fc7fa9ff6d7c849ff)
 - [`4f8a91dd61f6`](https://github.com/astraJLPT/astraJLPT-Assets/commit/4f8a91dd61f6fc8f3f7108359002441b0f0d578a)
 - [`5fc72b5d6af6`](https://github.com/astraJLPT/astraJLPT-Assets/commit/5fc72b5d6af6299e2ebb30de97f5cdea61ea9ac9)
@@ -246,18 +246,17 @@ The fractions count explained items over available items. Click a fraction to op
 - [`7bb6dbec12e6`](https://github.com/astraJLPT/astraJLPT-Assets/commit/7bb6dbec12e6d7f07f0227c52c9860fbe2dbe88d)
 - [`7bf2a94cc4f1`](https://github.com/astraJLPT/astraJLPT-Assets/commit/7bf2a94cc4f1b4e4c0554a4d851dd2b1d1ecc53b)
 - [`7c5c4cf63d48`](https://github.com/astraJLPT/astraJLPT-Assets/commit/7c5c4cf63d48e5a9dde0524e24285430af4f534a)
-- [`7ea136a41374`](https://github.com/astraJLPT/astraJLPT-Assets/commit/7ea136a41374167f4603a0524b9ad555e6059dbd)
 - [`81565ab8c241`](https://github.com/astraJLPT/astraJLPT-Assets/commit/81565ab8c2413928f6f39b2e40459eeb31bb6c13)
 - [`8a17a798ba83`](https://github.com/astraJLPT/astraJLPT-Assets/commit/8a17a798ba8375df89c98c09addbe320b1e152f6)
 - [`91662db8ea6a`](https://github.com/astraJLPT/astraJLPT-Assets/commit/91662db8ea6a714ac50991fec07d046e1fbb240e)
 - [`99589727c495`](https://github.com/astraJLPT/astraJLPT-Assets/commit/99589727c4954917a9dc0ebba069a5d53a077ea6)
 - [`a13592c4c445`](https://github.com/astraJLPT/astraJLPT-Assets/commit/a13592c4c445834f90f71415b8624e4419fa3ff3)
+- [`a4c55f7ee01a`](https://github.com/astraJLPT/astraJLPT-Assets/commit/a4c55f7ee01aa51c103387c85907016cafbcebad)
 - [`a9d594239c99`](https://github.com/astraJLPT/astraJLPT-Assets/commit/a9d594239c99a8347aafa608e46038af9aa619ec)
 - [`af55928108bb`](https://github.com/astraJLPT/astraJLPT-Assets/commit/af55928108bbaf8daeb0d2245790e1e709cc1fb1)
 - [`b71089071d0d`](https://github.com/astraJLPT/astraJLPT-Assets/commit/b71089071d0d3b0b9dd5172a7504ac5bb025ec76)
 - [`c4901fab61c1`](https://github.com/astraJLPT/astraJLPT-Assets/commit/c4901fab61c11c349107eb7e5175da03c0fc80e7)
 - [`c588391da4f2`](https://github.com/astraJLPT/astraJLPT-Assets/commit/c588391da4f2e5928cd22dbff1c5b8058928da88)
-- [`cb1ddf78d5d8`](https://github.com/astraJLPT/astraJLPT-Assets/commit/cb1ddf78d5d8a5b4309e85953aa36f8225e8f88c)
 - [`d80a57d30837`](https://github.com/astraJLPT/astraJLPT-Assets/commit/d80a57d3083776db67b40d6c2df1ba9c40fcb9cf)
 - [`de85db49e33e`](https://github.com/astraJLPT/astraJLPT-Assets/commit/de85db49e33e746848f6fa8e25842331d6e918a2)
 - [`e67fd68faf21`](https://github.com/astraJLPT/astraJLPT-Assets/commit/e67fd68faf21eaa936130d4df8bf9a1061472fd4)
@@ -360,6 +359,8 @@ The original dictionary root is `/content/Yomitan Dictionaries`. Look recursivel
 | Shinmeikai eighth edition | `[Monolingual] 新明解国語辞典 第八版 (Recommended).zip` |
 
 Check each archive’s `index.json`. The user specifically selected **大辞泉 第二版** and **新明解国語辞典 第八版**. Do not silently substitute a similarly named digital edition or an older edition. In a Yomitan `term_bank_*.json` row the expression, reading and glossary are normally fields 0, 1 and 5. Inspect the row and its structured content before extracting text. Search by expression, reading, canonical form and attested alternate spelling. Check homographs, sense numbers, part of speech, transitivity and register. Retain original characters and punctuation. Avoid duplicating ruby text from `rt` and `rp`. Use one contextual sense, with the matching direct translation immediately beneath the monolingual text. If a compound is covered only under a component, identify that headword explicitly. When the bilingual source fails, use the labeled JMdict fallback. For missing monolingual evidence use the unavailable marker and the actual reason.
+
+Shinwaei sometimes files several forms together. Search for a reading within combined headings such as `驚かす, 驚かせる`, try optional kana such as `受(け)付(け)`, and check affixed forms such as `-離れ` and `(-)より`. A contraction can be listed under its full form. For example, the auxiliary in とく is covered under 置く, sense 14. Check that the sense matches the question and cite the actual headword.
 
 The prior working environment indexed the archives in `/content/JLPT-study/work/dict.sqlite3`. The private table was `entries(d,w,r,body)`, with source codes K, J, D and S in the order shown above. The underlying JSON in `body` is the evidence. The personal working directory can disappear, so a new chat must be able to recreate this index locally from the ZIPs. Do not publish the indexes or ZIPs.
 
