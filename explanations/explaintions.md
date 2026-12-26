@@ -8,9 +8,10 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 
 ### Current checkpoint
 
-- **Next written** — [`N1_07_2012`](https://astrajlpt.github.io/astraJLPT-Editorial/papers/N1_07_2012.html#reading-q001) · 45/70 saved · resume at `reading-q001`. Check the latest Assets commits before starting.
-- **Next listening** — [`N2_07_2014`](https://astrajlpt.github.io/astraJLPT-Editorial/listening/N2_07_2014.html#listen-3-1) · 11/32 saved · resume at `listen-3-1-1`. Check partial sessions by date.
-- **Last verified work** — Editorial `646ed01` is live. The 5 readers passed live checks at widths of 375 and 1100 pixels, including glossary comparisons and playback in 1 listening session. Every N2 written paper and all its examples are live. December 2013 N2 listening is also complete online. December 2010 N1 is live through Q58, December 2011 through Q64 and July 2012 through Q25. Newer Assets commits finish both December papers, reach Q45 in July 2012, Q13 in the 2011–2012 practice set and 11 responses in July 2014 N2.
+- **Next written** — [`N1_07_2012`](https://astrajlpt.github.io/astraJLPT-Editorial/papers/N1_07_2012.html#reading-q020) · 64/70 saved · resume at `reading-q020`. Check the latest Assets commits before starting.
+- **Next listening** — [`N2_07_2014`](https://astrajlpt.github.io/astraJLPT-Editorial/listening/N2_07_2014.html#listen-5-1) · 28/32 saved · resume at `listen-5-1-1`. Check partial sessions by date.
+- **Last verified work** — Editorial `b7d2b96` is live. The 6 readers passed live checks at widths of 375 and 1100 pixels, including glossary comparisons and playback in 1 listening session. December 2010 and December 2011 N1 are complete online. July and December 2012 N1 are live through Q49 and Q6 respectively, the 2011–2012 set through Q13, and July 2014 N2 listening through its first 11 responses. The newer Assets commits reach Q64 and Q19 in July and December 2012, Q40 and the worked example in the practice set, and 28 responses for July 2014 N2.
+- July 2014 N2 listening 問題4 Q10 option ③ says お目にかかれたので on the recording and お目にかかれるなんて in print. December 2012 N1 Q3 distinguishes the older めいよう sense from めいよ and Q5 the historical ゆうしょ from modern ゆいしょ.
 - December 2010 N1 Q66 asks when the proportion goes up. The example by itself matches ③. The reader, p. 18 and the comparison list give ④ for the hypothetical combination of a short acquaintance and more mistakes. The explanation states the needed comparison assumption. In December 2011 Q70, the scan printed p. 11 merges two categories in section 3. The reader distinguishes them, and section 2① in both versions requires a video at entry.
 - July 2012 N1 Q36 marks ② in the second position while the alternative has ③ in the third. The N1 set matches the official workbook with 49, 69 and 70 omitted from its grid. Use the reader’s own order. In December 2012 N1 Q54, the reader gives ③. The scan p. 14 and [alternate key](https://gokakuya.com/ja/exams/n1-2012-12/answers) give ② with the same wording and numbering shown on scan p. 7. Discuss both when writing Q54.
 - The July 2013 N2 Q16 glossary now uses the Shinwaei spelling 呼び留める for 呼び止める, as does July 2026 Q69. December 2013 N2 listening 問題1 Q3 has spoken 昼まで, Q4 それか, and Q5 a misprint in 留守番電話. December 2011 N1 Q47 has 受取返信 where the scan prints 受取書返信.
@@ -67,20 +68,20 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 
 ## Saved progress
 
-**93 of 125 written papers** have explanations for every served question and example. Online listening has **39 complete out of 94 sessions**, with 0 partially covered. **69 of 125 paper cards** have every available interactive section covered.
+**95 of 125 written papers** have explanations for every served question and example. Online listening has **39 complete out of 94 sessions**, with 1 partially covered. **69 of 125 paper cards** have every available interactive section covered.
 
 | Level | Written papers | Scored questions | Examples | Listening sessions | Listening responses | All linked reader sections on a written card |
 |---|---:|---:|---:|---:|---:|---:|
 | N5 | 10/10 | 502/502 | 39/39 | — | — | 10/10 |
 | N4 | 14/14 | 844/844 | 59/59 | — | — | 14/14 |
 | N3 | 33/33 | 2,267/2,267 | 21/21 | 31/31 | 866/866 | 33/33 |
-| N2 | 34/34 | 2,449/2,449 | 27/27 | 8/32 | 251/987 | 11/34 |
-| N1 | 2/34 | 252/2,304 | 4/28 | 0/31 | 0/1,071 | 1/34 |
-| **Total** | 93/125 | 6,314/8,366 | 150/174 | 39/94 | 1,117/2,924 | 69/125 |
+| N2 | 34/34 | 2,449/2,449 | 27/27 | 8/32 | 262/987 | 11/34 |
+| N1 | 4/34 | 314/2,304 | 5/28 | 0/31 | 0/1,071 | 1/34 |
+| **Total** | 95/125 | 6,376/8,366 | 151/174 | 39/94 | 1,128/2,924 | 69/125 |
 
-Remaining work includes 32 written papers, 2,052 scored written questions, 24 worked examples and 1,807 listening responses. 88 online listening sessions have a corresponding written card and 6 have separate Listening only links. A dash means no such item is served.
+Remaining work includes 30 written papers, 1,990 scored written questions, 23 worked examples and 1,796 listening responses. 88 online listening sessions have a corresponding written card and 6 have separate Listening only links. A dash means no such item is served.
 
-The **135 pinned JSON files** contain 29,830 individual choice analyses, 36,386 contextual dictionary records, 10,696 grammar reference links and 25,174 reading or listening evidence rows. Counts include repeated citations and senses used by different papers. 417 dictionary source fields contain an explicit unavailable marker. Completion measures question coverage. It does not imply an independent official answer grid exists or that unavailable sources were verified.
+The **138 pinned JSON files** contain 30,126 individual choice analyses, 36,848 contextual dictionary records, 10,775 grammar reference links and 25,610 reading or listening evidence rows. Counts include repeated citations and senses used by different papers. 417 dictionary source fields contain an explicit unavailable marker. Completion measures question coverage. It does not imply an independent official answer grid exists or that unavailable sources were verified.
 
 Listening coverage includes 1 unscored item with audio explanations. These notes describe the recorded evidence and leave the numbered choices ungraded.
 
@@ -113,6 +114,7 @@ Listening coverage includes 1 unscored item with audio explanations. These notes
 - [N2_12_2019](./N2_12_2019.json) — `vocab-q051`
 - [N2_12_2021](./N2_12_2021.json) — `vocab-q037`, `vocab-q043`, `vocab-q047`
 - [N2_12_2024](./N2_12_2024.json) — `vocab-q050`
+- [N1_12_2011](./N1_12_2011.json) — `reading-q025`
 
 Read each flag in its own JSON before editing. Some concern interpretation or printing. Preserve the distinction between the site’s scoring key and an independently justified answer.
 
@@ -208,7 +210,7 @@ The fractions count explained items over available items. Click a fraction to op
 | `N2_workbook_2012` | [75/75](./N2_workbook_2012.json) | 1/1 | — | Done | — |
 | `N2_07_2013` | [75/75](./N2_07_2013.json) | 1/1 | [31/31](./N2_07_2013.listening.json) | Done | Done |
 | `N2_12_2013` | [75/75](./N2_12_2013.json) | 1/1 | [32/32](./N2_12_2013.listening.json) | Done | Done |
-| `N2_07_2014` | [75/75](./N2_07_2014.json) | 1/1 | 0/32 | Done | `listen-1-1-1` |
+| `N2_07_2014` | [75/75](./N2_07_2014.json) | 1/1 | [11/32](./N2_07_2014.listening.json) | Done | `listen-3-1-1` |
 | `N2_12_2014` | [75/75](./N2_12_2014.json) | 1/1 | 0/32 | Done | `listen-1-1-1` |
 | `N2_07_2015` | [75/75](./N2_07_2015.json) | 1/1 | 0/32 | Done | `listen-1-1-1` |
 | `N2_12_2015` | [75/75](./N2_12_2015.json) | 1/1 | 0/32 | Done | `listen-1-1-1` |
@@ -241,12 +243,12 @@ The fractions count explained items over available items. Click a fraction to op
 |---|---:|---:|---:|---|---|
 | `N1_sample_2009` | [34/34](./N1_sample_2009.json) | 1/1 | — | Done | — |
 | `N1_07_2010` | [71/71](./N1_07_2010.json) | 1/1 | 0/37 | Done | `listen-1-1-1` |
-| `N1_12_2010` | [58/71](./N1_12_2010.json) | 1/1 | 0/36 | `reading-q014` | `listen-1-1-1` |
+| `N1_12_2010` | [71/71](./N1_12_2010.json) | 1/1 | 0/36 | Done | `listen-1-1-1` |
 | `N1_07_2011` | — | — | 0/36 | — | `listen-1-1-1` |
-| `N1_12_2011` | [64/70](./N1_12_2011.json) | 1/1 | 0/36 | `reading-q020` | `listen-1-1-1` |
-| `N1_07_2012` | [25/70](./N1_07_2012.json) | 0/1 | 0/36 | `vocab-q026` | `listen-1-1-1` |
-| `N1_12_2012` | 0/70 | 0/1 | 0/36 | `vocab-q001` | `listen-1-1-1` |
-| `N1_set_2011_2012` | 0/72 | 0/1 | — | `vocab-q001` | — |
+| `N1_12_2011` | [70/70](./N1_12_2011.json) | 1/1 | 0/36 | Done | `listen-1-1-1` |
+| `N1_07_2012` | [49/70](./N1_07_2012.json) | 1/1 | 0/36 | `reading-q005` | `listen-1-1-1` |
+| `N1_12_2012` | [6/70](./N1_12_2012.json) | 0/1 | 0/36 | `vocab-q007` | `listen-1-1-1` |
+| `N1_set_2011_2012` | [13/72](./N1_set_2011_2012.json) | 0/1 | — | `vocab-q014` | — |
 | `N1_07_2013` | 0/70 | 0/1 | 0/36 | `vocab-q001` | `listen-1-1-1` |
 | `N1_12_2013` | 0/70 | 0/1 | 0/36 | `vocab-q001` | `listen-1-1-1` |
 | `N1_07_2014` | 0/70 | 0/1 | 0/37 | `vocab-q001` | `listen-1-1-1` |
@@ -305,6 +307,7 @@ The fractions count explained items over available items. Click a fraction to op
 - [`9f5107b5561d`](https://github.com/astraJLPT/astraJLPT-Assets/commit/9f5107b5561d5c5c4e862ff8f5a60e8ef5e0bdd9)
 - [`a13592c4c445`](https://github.com/astraJLPT/astraJLPT-Assets/commit/a13592c4c445834f90f71415b8624e4419fa3ff3)
 - [`a4c55f7ee01a`](https://github.com/astraJLPT/astraJLPT-Assets/commit/a4c55f7ee01aa51c103387c85907016cafbcebad)
+- [`a5c4ff40f627`](https://github.com/astraJLPT/astraJLPT-Assets/commit/a5c4ff40f627f70c4c8cfa7180ac5be8455c2db7)
 - [`a9d594239c99`](https://github.com/astraJLPT/astraJLPT-Assets/commit/a9d594239c99a8347aafa608e46038af9aa619ec)
 - [`af55928108bb`](https://github.com/astraJLPT/astraJLPT-Assets/commit/af55928108bbaf8daeb0d2245790e1e709cc1fb1)
 - [`b71089071d0d`](https://github.com/astraJLPT/astraJLPT-Assets/commit/b71089071d0d3b0b9dd5172a7504ac5bb025ec76)
