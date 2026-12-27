@@ -8,14 +8,14 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 
 ### Current checkpoint
 
-- **Next written** — [`N1_12_2024` · `vocab-q041`](https://astrajlpt.github.io/astraJLPT-Editorial/papers/N1_12_2024.html#vocab-q041). Last saved is `vocab-q040`.
-- **Next listening** — [`N1_07_2010.listening` · `listen-4-1-1`](https://astrajlpt.github.io/astraJLPT-Editorial/listening/N1_07_2010.html#listen-4-1-1). Last saved is `listen-3-6-1`.
-- **Verified live** — [Assets `9826788`](https://github.com/astraJLPT/astraJLPT-Assets/commit/98267883ca92c31477db8bab0e6147b7ffe2ce3c) and [Editorial `2c14a88`](https://github.com/astraJLPT/astraJLPT-Editorial/commit/2c14a88cc67e086eef539bd20c7bf8185daf88b3). The table below counts the explanations in that deployment. Package verification and both GitHub Actions passed. All 13 updated readers were checked live at 375 and 1100 pixels for fetched content, explanations, controls, grading and, on listening pages, playback.
-- **Saved since that deployment** — [Assets `1b1c462`](https://github.com/astraJLPT/astraJLPT-Assets/commit/1b1c462cb76f5c17c8f8c04d79f1e93ea46ba156). The following files are ahead of the table. Entry counts include worked examples. Keep all these entries when pinning the next release.
-- [`N1_07_2010.listening`](./N1_07_2010.listening.json) has 19/37 entries through `listen-3-6-1`. Next is `listen-4-1-1`.
-- [`N1_12_2010.listening`](./N1_12_2010.listening.json) has 18/36 entries through `listen-3-5-1`. Next is `listen-4-1-1`.
-- [`N1_12_2024`](./N1_12_2024.json) has 41/67 entries through `vocab-q040`. Next is `vocab-q041`.
-- [`N1_07_2025`](./N1_07_2025.json) has 35/67 entries through `vocab-q035`. Next is `vocab-b001`.
+- **Next written** — [`N1_07_2025` · `reading-q018`](https://astrajlpt.github.io/astraJLPT-Editorial/papers/N1_07_2025.html#reading-q018). Last saved is `reading-q017`.
+- **Next listening** — [`N1_07_2011.listening` · `listen-1-1-1`](https://astrajlpt.github.io/astraJLPT-Editorial/listening/N1_07_2011.html#listen-1-1-1).
+- **Verified live** — [Assets `82e929b`](https://github.com/astraJLPT/astraJLPT-Assets/commit/82e929b55947acebf2f6ca531ef6fbe7c1bbab76) and [Editorial `0fba22e`](https://github.com/astraJLPT/astraJLPT-Editorial/commit/0fba22e29478a912c07dc7713dbe08f18fe76ba1). The table below counts the explanations in that deployment. Package verification and both GitHub Actions passed. All 4 updated readers were checked live at 375 and 1100 pixels for fetched content, explanations, controls, grading and, on listening pages, playback.
+- **Saved since that deployment** — [Assets `6017770`](https://github.com/astraJLPT/astraJLPT-Assets/commit/6017770afdce8ec46258907105c61a457830c357). The following files are ahead of the table. Entry counts include worked examples. Keep all these entries when pinning the next release.
+- [`N1_07_2012.listening`](./N1_07_2012.listening.json) has 13/36 entries through `listen-2-7-1`. Next is `listen-3-1-1`.
+- [`N1_12_2012.listening`](./N1_12_2012.listening.json) has 9/36 entries through `listen-2-3-1`. Next is `listen-2-4-1`.
+- [`N1_12_2024`](./N1_12_2024.json) has 67/67 entries through `reading-q022`. Complete.
+- [`N1_07_2025`](./N1_07_2025.json) has 62/67 entries through `reading-q017`. Next is `reading-q018`.
 - December 2017 N1 has reversed labels for を and 見ている in the example solution row of the scan. Use the numbered choices. The stars are second at Q37 and fourth at Q40. An alternate transcription puts both third. Q70’s ③ refers to the on-campus counter. The notice separately covers postal applications.
 - July 2018 N1 has no worked example. The star is second in Q40. The 2018 N1 workbook uses the first slot for Q36 and fourth for Q40. All 70 of its answers match N1answer.pdf pp. 1–2 in Editorial’s official downloads.
 - July 2017 N2 listening has a stray lead-in at 17:50.688 and a missing 会 in the transcript at 20:39.918. In 問題5 Q1 the recording and both printed grids support the reader over the JLPT Hub comparison. See the entry for 食事会 for the JMdict fallback.
@@ -44,6 +44,9 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 - The 32 online N2 listening sessions are complete. For December 2025 問題5 Q2, 一番 in the woman’s final choice means the greatest stability, a feature of bicycle 3. For July 2026 問題3 the recording has 拭くだけで where the timed text says 服だけで. 問題4 Q8 response ② has an unusual reading of 止んで.
 - July 2025 N1 Q8 retains ③ 手先, also found in the Gokakuya key, and discusses ② in the comparison grid. December 2024 N1 Q8 notes 興って and 興して. Q15 discusses かいて, and Q36 keeps ★ third in the reader and identifies the second slot in the comparison. See Q38 for 思われるがち.
 - The July 2010 N1 listening recording says 服に at 06:06. In December 2010 N1 問題2 Q1 listen for 語学力 and 海外派遣制度. In Q4 the manager says もさることながら and in Q6 the reporter says 光熱費 and 懸念. The December grids on physical pp. 15 and 18 of the respective booklets agree on all 36 answers.
+- July 2010 N1 listening 問題4 Q5 has 選抜チーム in the recording and 先発チーム in the cue. December 2010 N1 listening 問題4 Q2 and Q9 each have one reply split across two transcript cues. In 問題5 Q3, distinguish ①’s two-day comprehensive course from the one-day presentation practice.
+- For December 2024 N1, the supplied Shinmeikai had no matching entry for トレードオフ. See the notes for the scan differences involving 意識 and 知識 in Q57 and 何のために in Q61. July 2025 N1 Q36 has a second-slot star and Q46 gives ①. The comparison grid on physical p. 48 instead lists ③ and ④ respectively.
+- December 2012 N1 listening 問題1 Q1 has 君は for 若は, Q5 has 体験記 and Q6 has 美容. In 問題2 Q1 listen past the speaker’s joke to 実を言うと. Q2 has 情緒 for 情調. July 2012 N1 listening has three checked illustrations in 問題1.
 - In July 2014 N1 Q41 the reader gives ④ あるとき for the transition to one visit. The grid on PDF p. 17 and Gokakuya give ② そんな日には, with the same order on p. 5. Q58 is ② in the reader and grid, versus ④ on Gokakuya. The essay distinguishes permissible from impermissible conduct. The CPJ table is on typeset PDF p. 32.
 - December 2014 N1 uses the spelling 鑑賞 for the art sense of 観賞. July 2015 N1 records dictionary limitations for 斜め読み and 立ち位置. December 2015 N1 Q1 has garbled initial kana on comparison PDF p. 2. Q51 (`reading-q006`) has ① in the reader, Gokakuya and 新东方, but ③ on a second grid recorded by Editorial. For Q63 (`reading-q018`) those comparison keys give ②. The reader’s ① avoids extending the point about specific status items to all material goods.
 - July 2016 N1 Q39 has ① on the school table even though its own order 2–1–4–3 puts ④ in the third, starred slot. In Q57 the reader and school table favor ④ for the earlier interviews. Gokakuya gives ①. See the notes on 引く and ベネフィット for the limits of the Shinmeikai evidence.
@@ -116,7 +119,7 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 
 ## Saved progress
 
-**120 of 125 written papers** have explanations for every served question and example. Online listening has **63 complete out of 94 sessions**, with 0 partially covered. **94 of 125 paper cards** have every available interactive section covered.
+**120 of 125 written papers** have explanations for every served question and example. Online listening has **65 complete out of 94 sessions**, with 0 partially covered. **96 of 125 paper cards** have every available interactive section covered.
 
 | Level | Written papers | Scored questions | Examples | Listening sessions | Listening responses | All linked reader sections on a written card |
 |---|---:|---:|---:|---:|---:|---:|
@@ -124,12 +127,12 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 | N4 | 14/14 | 844/844 | 59/59 | — | — | 14/14 |
 | N3 | 33/33 | 2,267/2,267 | 21/21 | 31/31 | 866/866 | 33/33 |
 | N2 | 34/34 | 2,449/2,449 | 27/27 | 32/32 | 987/987 | 34/34 |
-| N1 | 29/34 | 1,986/2,304 | 22/28 | 0/31 | 0/1,071 | 3/34 |
-| **Total** | 120/125 | 8,048/8,366 | 168/174 | 63/94 | 1,853/2,924 | 94/125 |
+| N1 | 29/34 | 2,070/2,304 | 24/28 | 2/31 | 73/1,071 | 5/34 |
+| **Total** | 120/125 | 8,132/8,366 | 170/174 | 65/94 | 1,926/2,924 | 96/125 |
 
-Remaining work includes 5 written papers, 318 scored written questions, 6 worked examples and 1,071 listening responses. 88 online listening sessions have a corresponding written card and 6 have separate Listening only links. A dash means no such item is served.
+Remaining work includes 5 written papers, 234 scored written questions, 4 worked examples and 998 listening responses. 88 online listening sessions have a corresponding written card and 6 have separate Listening only links. A dash means no such item is served.
 
-The **185 pinned JSON files** contain 39,510 individual choice analyses, 53,286 contextual dictionary records, 12,783 grammar reference links and 39,523 reading or listening evidence rows. Counts include repeated citations and senses used by different papers. 419 dictionary source fields contain an explicit unavailable marker. Completion measures question coverage. It does not imply an independent official answer grid exists or that unavailable sources were verified.
+The **187 pinned JSON files** contain 40,118 individual choice analyses, 54,233 contextual dictionary records, 12,973 grammar reference links and 40,358 reading or listening evidence rows. Counts include repeated citations and senses used by different papers. 420 dictionary source fields contain an explicit unavailable marker. Completion measures question coverage. It does not imply an independent official answer grid exists or that unavailable sources were verified.
 
 Listening coverage includes 1 unscored item with audio explanations. These notes describe the recorded evidence and leave the numbered choices ungraded.
 
@@ -180,6 +183,8 @@ Listening coverage includes 1 unscored item with audio explanations. These notes
 - [N1_07_2022](./N1_07_2022.json) — `vocab-q019`, `vocab-q032`, `reading-q014`
 - [N1_07_2023](./N1_07_2023.json) — `vocab-q003`, `vocab-q010`, `vocab-q018`, `vocab-q021`, `vocab-q037`, `vocab-q039`, `reading-q021`, `reading-q022`
 - [N1_07_2024](./N1_07_2024.json) — `reading-q008`
+- [N1_12_2024](./N1_12_2024.json) — `vocab-q036`
+- [N1_07_2025](./N1_07_2025.json) — `vocab-q008`, `vocab-q036`, `reading-q002`
 
 Read each flag in its own JSON before editing. Some concern interpretation or printing. Preserve the distinction between the site’s scoring key and an independently justified answer.
 
@@ -307,8 +312,8 @@ The fractions count explained items over available items. Click a fraction to op
 | Reader ID | Written questions | Examples | Listening responses | First missing written ID | First missing listening ID |
 |---|---:|---:|---:|---|---|
 | `N1_sample_2009` | [34/34](./N1_sample_2009.json) | 1/1 | — | Done | — |
-| `N1_07_2010` | [71/71](./N1_07_2010.json) | 1/1 | 0/37 | Done | `listen-1-1-1` |
-| `N1_12_2010` | [71/71](./N1_12_2010.json) | 1/1 | 0/36 | Done | `listen-1-1-1` |
+| `N1_07_2010` | [71/71](./N1_07_2010.json) | 1/1 | [37/37](./N1_07_2010.listening.json) | Done | Done |
+| `N1_12_2010` | [71/71](./N1_12_2010.json) | 1/1 | [36/36](./N1_12_2010.listening.json) | Done | Done |
 | `N1_07_2011` | — | — | 0/36 | — | `listen-1-1-1` |
 | `N1_12_2011` | [70/70](./N1_12_2011.json) | 1/1 | 0/36 | Done | `listen-1-1-1` |
 | `N1_07_2012` | [70/70](./N1_07_2012.json) | 1/1 | 0/36 | Done | `listen-1-1-1` |
@@ -337,8 +342,8 @@ The fractions count explained items over available items. Click a fraction to op
 | `N1_07_2023` | [66/66](./N1_07_2023.json) | 1/1 | 0/30 | Done | `listen-1-1-1` |
 | `N1_12_2023` | [66/66](./N1_12_2023.json) | 1/1 | 0/30 | Done | `listen-1-1-1` |
 | `N1_07_2024` | [66/66](./N1_07_2024.json) | 1/1 | 0/30 | Done | `listen-1-1-1` |
-| `N1_12_2024` | [6/66](./N1_12_2024.json) | 0/1 | 0/30 | `vocab-q007` | `listen-1-1-1` |
-| `N1_07_2025` | [6/66](./N1_07_2025.json) | 0/1 | PDF only | `vocab-q007` | No online audio |
+| `N1_12_2024` | [48/66](./N1_12_2024.json) | 1/1 | 0/30 | `reading-q005` | `listen-1-1-1` |
+| `N1_07_2025` | [48/66](./N1_07_2025.json) | 1/1 | PDF only | `reading-q005` | No online audio |
 | `N1_12_2025` | 0/66 | 0/1 | 0/30 | `vocab-q001` | `listen-1-1-1` |
 | `N1_07_2026` | 0/66 | 0/2 | 0/30 | `vocab-q001` | `listen-1-1-1` |
 | `N1_12_2026` | 0/66 | 0/1 | — | `vocab-q001` | — |
@@ -369,6 +374,7 @@ The fractions count explained items over available items. Click a fraction to op
 - [`7bf2a94cc4f1`](https://github.com/astraJLPT/astraJLPT-Assets/commit/7bf2a94cc4f1b4e4c0554a4d851dd2b1d1ecc53b)
 - [`7c5c4cf63d48`](https://github.com/astraJLPT/astraJLPT-Assets/commit/7c5c4cf63d48e5a9dde0524e24285430af4f534a)
 - [`81565ab8c241`](https://github.com/astraJLPT/astraJLPT-Assets/commit/81565ab8c2413928f6f39b2e40459eeb31bb6c13)
+- [`82e929b55947`](https://github.com/astraJLPT/astraJLPT-Assets/commit/82e929b55947acebf2f6ca531ef6fbe7c1bbab76)
 - [`839e87bddb91`](https://github.com/astraJLPT/astraJLPT-Assets/commit/839e87bddb9178d31547e57a6171ea1b8f8696af)
 - [`86dcee08b52f`](https://github.com/astraJLPT/astraJLPT-Assets/commit/86dcee08b52f2536490266a1bf092133c3c8f561)
 - [`87ac4f771318`](https://github.com/astraJLPT/astraJLPT-Assets/commit/87ac4f7713183134df04892f1e40ff81b0f7096c)
