@@ -4,19 +4,39 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 
 ## Start here in a new chat
 
-> Continue my existing astraJLPT explanation project. Read this file completely, inspect the current main branches of both repositories and check the saved progress against the JSON. Use the original prompt below, including the explanation of every wrong option. Follow the current scope and publishing instructions here. Continue working in the JSON files immediately, starting at the first missing question of a partial paper. Keep the existing study dropdown. Work through the remaining indexed N5–N1 exams in order. Save and verify complete questions as you go. Keep this handoff current. If the chat resets, the next AI must be able to find the exact next question from Git alone.
+> Check the current main branches of Assets and Editorial, the public site and this checkpoint. The current question set is complete in Assets. Finish verification of the deployment and update this handoff. For a new reader or a correction, use the original prompt and project instructions below.
 
 ### Current checkpoint
 
+**The saved content is complete. Publication is in progress.** All 8,366 scored written questions, 174 worked examples and 2,924 listening responses are in Assets. The last finished question is [July 2019 N1 listening, `listen-5-3-2`](./N1_07_2019.listening.json). No authoring remains for the current index.
+
+The [Pages run for the intermediate update](https://github.com/astraJLPT/astraJLPT-Editorial/actions/runs/52104449283) timed out. Check the latest [Editorial deployment](https://github.com/astraJLPT/astraJLPT-Editorial/actions/workflows/deploy.yml) and verify the live readers before updating the table.
+
 - **Written** — All 125 written papers, including all 174 examples, are saved.
-- **Next listening** — [`N1_07_2017.listening` · `listen-2-1-1`](https://astrajlpt.github.io/astraJLPT-Editorial/listening/N1_07_2017.html#listen-2-1-1). Last saved is `listen-1-6-1`.
-- **Verified live** — [Assets `05ad868`](https://github.com/astraJLPT/astraJLPT-Assets/commit/05ad868c7e7880e16c133eb5968cafc582e592ac) and [Editorial `cc44bc2`](https://github.com/astraJLPT/astraJLPT-Editorial/commit/cc44bc295fb1bc3a719051020eafe5ff2f5c8cb7). The table below counts the explanations in that deployment. Package verification and both GitHub Actions passed. All 5 updated readers were checked live at 375 and 1100 pixels for fetched content, explanations, controls, grading and, on listening pages, playback.
-- **Saved since that deployment** — [Assets `71f19e2`](https://github.com/astraJLPT/astraJLPT-Assets/commit/71f19e285d3aa0d4e1f986571c3de07f1ef8d6d1). The following files are ahead of the table. Entry counts include worked examples. Keep all these entries when pinning the next release.
-- [`N1_07_2017.listening`](./N1_07_2017.listening.json) has 6/35 entries through `listen-1-6-1`. Next is `listen-2-1-1`.
-- [`N1_12_2019.listening`](./N1_12_2019.listening.json) has 12/35 entries through `listen-2-6-1`. Next is `listen-3-1-1`.
+- **Listening** — All 94 listening papers are saved.
+- **Verified live** — [Assets `05ad868`](https://github.com/astraJLPT/astraJLPT-Assets/commit/05ad868c7e7880e16c133eb5968cafc582e592ac) and [Editorial `cc44bc2`](https://github.com/astraJLPT/astraJLPT-Editorial/commit/cc44bc295fb1bc3a719051020eafe5ff2f5c8cb7). The table below counts the explanations in that deployment. Package verification and both GitHub Actions passed. The 5 readers updated in that release were checked live at 375 and 1100 pixels for fetched content, explanations, controls, grading and, on listening pages, playback.
+- **Saved since that deployment** — [Assets `4e9c012`](https://github.com/astraJLPT/astraJLPT-Assets/commit/4e9c0120e3f1341de548b5bcfa40756336e40d88). The following files are ahead of the table. Entry counts include worked examples. Keep all these entries when pinning the next release.
+- [`N2_07_2026.listening`](./N2_07_2026.listening.json) has 30/30 entries through `listen-5-2-2`. Complete.
+- [`N1_12_2011.listening`](./N1_12_2011.listening.json) has 36/36 entries through `listen-5-3-2`. Complete.
+- [`N1_12_2013.listening`](./N1_12_2013.listening.json) has 36/36 entries through `listen-5-3-2`. Complete.
+- [`N1_07_2015.listening`](./N1_07_2015.listening.json) has 37/37 entries through `listen-5-3-2`. Complete.
+- [`N1_07_2017.listening`](./N1_07_2017.listening.json) has 35/35 entries through `listen-5-3-2`. Complete.
+- [`N1_12_2018`](./N1_12_2018.json) has 70/70 entries through `reading-q025`. Complete.
+- [`N1_07_2019`](./N1_07_2019.json) has 69/69 entries through `reading-q024`. Complete.
+- [`N1_07_2019.listening`](./N1_07_2019.listening.json) has 35/35 entries through `listen-5-3-2`. Complete.
+- [`N1_12_2019.listening`](./N1_12_2019.listening.json) has 35/35 entries through `listen-5-3-2`. Complete.
+- [`N1_12_2020`](./N1_12_2020.json) has 68/68 entries through `reading-q024`. Complete.
 - [`N1_07_2021.listening`](./N1_07_2021.listening.json) has 35/35 entries through `listen-5-2-2`. Complete.
-- [`N1_07_2023.listening`](./N1_07_2023.listening.json) has 11/30 entries through `listen-2-6-1`. Next is `listen-3-1-1`.
-- [`N1_12_2024.listening`](./N1_12_2024.listening.json) has 11/30 entries through `listen-2-6-1`. Next is `listen-3-1-1`.
+- [`N1_12_2021`](./N1_12_2021.json) has 69/69 entries through `reading-q025`. Complete.
+- [`N1_12_2021.listening`](./N1_12_2021.listening.json) has 35/35 entries through `listen-5-2-2`. Complete.
+- [`N1_07_2022`](./N1_07_2022.json) has 68/68 entries through `reading-q024`. Complete.
+- [`N1_07_2023.listening`](./N1_07_2023.listening.json) has 30/30 entries through `listen-5-2-2`. Complete.
+- [`N1_12_2023`](./N1_12_2023.json) has 67/67 entries through `reading-q022`. Complete.
+- [`N1_12_2024.listening`](./N1_12_2024.listening.json) has 30/30 entries through `listen-5-2-2`. Complete.
+- [`N1_12_2025.listening`](./N1_12_2025.listening.json) has 30/30 entries through `listen-5-2-2`. Complete.
+
+### Evidence and source notes
+
 - December 2017 N1 has reversed labels for を and 見ている in the example solution row of the scan. Use the numbered choices. The stars are second at Q37 and fourth at Q40. An alternate transcription puts both third. Q70’s ③ refers to the on-campus counter. The notice separately covers postal applications.
 - July 2018 N1 has no worked example. The star is second in Q40. The 2018 N1 workbook uses the first slot for Q36 and fourth for Q40. All 70 of its answers match N1answer.pdf pp. 1–2 in Editorial’s official downloads.
 - July 2017 N2 listening has a stray lead-in at 17:50.688 and a missing 会 in the transcript at 20:39.918. In 問題5 Q1 the recording and both printed grids support the reader over the JLPT Hub comparison. See the entry for 食事会 for the JMdict fallback.
@@ -73,13 +93,22 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 - July 2015 N1 listening is complete. For 問題4 Q8 hear 鈴木先生 and お聞かせ願えますか. In July 2021 N1 問題3 listen for 煮て, 粉砕する and 利用法. The attendant and customer in the shop exchange are both women. December 2017 N1 問題4 Q13 has a split response.
 - December 2023 N1 問題3 Q3 says NGOと製紙会社 for NG0と清酒会社 and 問題4 Q7 uses 読んで for 呼んで. In 問題5 the wife chooses ひかり and the husband ほしぞら. December 2019 N1 問題1 Q3 has a missing 山 in ②. The July 2017 N1 listening booklet key is on physical p. 14.
 - In December 2024 N1 問題1 Q2 listen for 具がたっぷり. Q3 ① has つく on booklet p. 4 and 雪の下 on comparison p. 36. The recording says 雪の上 and 靴につけて. In 問題2 the scored fireworks interview starts at 09:30. For Q3 ④ see 肯定的なことば on comparison p. 40 and Q6 ④ 業種別 on p. 41.
+- In July 2023 N1 listening, hear ミナミブックス and 北川ブックス where the transcript gives 南海ブックス and 北側ブックス. In July 2017 N1 問題3 Q2 the extra line about boiled fish at 21:11.773 appears in the transcript only.
+- December 2019 N1 問題5 Q3, first response, has ④ Yellow in the reader and the booklet. Both lists put Yellow fourth. At 43:16 Yellow is the passionate leader, and at 43:35 the woman picks the leader. The comparison key gives ①. The glossary for 問題4 cites 已むを得ぬ for やむを得ない.
+- December 2024 N1 問題3 Q1 ③ has 信じる and 信頼 where the transcript has じる and 言頼. In 問題4 Q7 compare the clipped prompt with 3000円以上 in the transcript and 三千円 in ②. In 問題5 the husband chooses ヒガシヤ and the wife chooses ミナミ.
+- In December 2021 N1 問題2 Q4 the comparison scan repeats ② in position ③. The booklet and reader put the space constraint third. The key is ④. Listen for 発足 in 問題3 Q6, 恥かくんだったら in 問題4 Q7 and なくちゃ in Q13.
+- December 2025 N1 問題1 Q2 has ③ on physical pp. 3 and 34. Its June calendar circles 7, 9, 21, 23, 28 and 30, including the backup dates. The duplicate 25 in ② is on an uncircled Saturday. Hear 整理 in 問題3 Q2 and くじ付き in the proposal and ③ of 問題5 Q1. The last two responses select courses 1 and 2 in that order.
+- July 2019 N1 listening ends with 安心プラン, smaller display tables for the bakery, type 2 for the man and type 4 for the woman. All 35 answers match both grids on booklet p. 14 and comparison p. 17. The last explanation keeps the printed 息詰まった and discusses the alternative reading of いきづまった as 行き詰まった in the context of a stalled project.
+- For December 2017 N1 listening 問題2 Q2 use the full repeated prompt. In December 2019 N1 hear 加筆修正 for 過失修正 in 問題1 Q6 and 規模 for 希望 in 問題2 Q3. In July 2019 N1 問題4 listen for 口コミ in Q10 and 課長 in Q12.
+- For 受付, Shinwaei lists the desk and the duties separately under 受(け)付(け). July 2017 and December 2013 N1 listening refer to the desk. December 2024 N1 assigns the duties. In December 2011 N1 see the examples under 半端 and 一 and the alternate form 已むを得ぬ. For the July 2019 and 2022 N1 essays, see 住居 read as すまい and the cross-reference 自と → おのずから.
+- Other Shinwaei lookups include 寒がり(屋), にぎやか, 掛け替えのない, みっちり(と), くっきり(と), 発売日[時期], and テクニック, テクニーク. July 2026 N2 listening uses the suffix -迄に for the deadline 出かけるまでに.
 - In July 2014 N1 Q41 the reader gives ④ あるとき for the transition to one visit. The grid on PDF p. 17 and Gokakuya give ② そんな日には, with the same order on p. 5. Q58 is ② in the reader and grid, versus ④ on Gokakuya. The essay distinguishes permissible from impermissible conduct. The CPJ table is on typeset PDF p. 32.
 - December 2014 N1 uses the spelling 鑑賞 for the art sense of 観賞. July 2015 N1 records dictionary limitations for 斜め読み and 立ち位置. December 2015 N1 Q1 has garbled initial kana on comparison PDF p. 2. Q51 (`reading-q006`) has ① in the reader, Gokakuya and 新东方, but ③ on a second grid recorded by Editorial. For Q63 (`reading-q018`) those comparison keys give ②. The reader’s ① avoids extending the point about specific status items to all material goods.
 - July 2016 N1 Q39 has ① on the school table even though its own order 2–1–4–3 puts ④ in the third, starred slot. In Q57 the reader and school table favor ④ for the earlier interviews. Gokakuya gives ①. See the notes on 引く and ベネフィット for the limits of the Shinmeikai evidence.
 - July 2017 N1 agrees with Gokakuya on all 70 answer numbers. The sample on comparison PDF p. 4 numbers the words in sentence order in the solution row. The option list and bubble give ② 見ている. The stray heading about 学生レポーター on p. 12 precedes the gym posters for Q69–70 on pp. 12–13.
 - December 2015 N2 listening 問題5 Q1 opens with part of the preceding reply. Q2 includes しかしてきませんでしたが and 申し込みも on the recording. July 2016 N2 問題4 pronounces 林 as リン in Q2 and はやし in Q7. December 2016 N2 問題3 Q3 opens with 子育て教室で in the audio and ラジオで in the transcript. Use p. 14 of that standalone listening booklet for its response grid. The written workbook has a separate manifest.
 - July 2014 N1 Q22 uses 心構え for the attitude needed to avoid financial trouble. The comparison grid favors ②. The reader and Gokakuya give ①. The job posting in ② requires a decision. July 2015 N1 Q36 places ★ in the second slot.
-- Verified glossary changes since the deployment include 場（ば） in 憩いの場 and 場を与える in July 2013 N1 and July 2019 N2 respectively. The Shinwaei spelling 損う supports 損なう in the N2 workbook. Shinmeikai includes 商店街 under 商店 in July 2010 N2.
+- Verified glossary entries include 場（ば） in 憩いの場 and 場を与える in July 2013 N1 and July 2019 N2 respectively. The Shinwaei spelling 損う supports 損なう in the N2 workbook. Shinmeikai includes 商店街 under 商店 in July 2010 N2.
 - The July 2013 N1 reader and printed key both give ④ at Q51. The wording 上書き supports that choice against Gokakuya’s ②. The printed and reader phrasings 気軽に and 自由に in December 2013 N1 Q69 both point to ②.
 - In July 2015 N2 listening 問題5 Q3 the recording names シロバナ, transcribed as シロパナ. December 2015 N2 listening 問題1 Q1 records the pronunciation しりょう for 資料.
 - The glossary in N2_12_2012 uses the verified Shinwaei entry for 身の回り. The N2 workbook uses the entry for 遡る. Newer commits also use Shinwaei under the spelling 捕える for 捉える in the N2 workbook and December 2018 N2.
@@ -90,7 +119,7 @@ Use this document to continue the same work in a new chat. Give the next AI the 
 - December 2014 N2 listening 問題2 Q5 uses 平凡な名前 on the recording, versus 平凡の名前 in the timed text.
 - July 2014 N2 listening 問題4 Q10 option ③ says お目にかかれたので on the recording and お目にかかれるなんて in print. December 2012 N1 Q3 distinguishes the older めいよう sense from めいよ and Q5 the historical ゆうしょ from modern ゆいしょ.
 - December 2010 N1 Q66 asks when the proportion goes up. The example by itself matches ③. The reader, p. 18 and the comparison list give ④ for the hypothetical combination of a short acquaintance and more mistakes. The explanation states the needed comparison assumption. In December 2011 Q70, the scan printed p. 11 merges two categories in section 3. The reader distinguishes them, and section 2① in both versions requires a video at entry.
-- July 2012 N1 Q36 marks ② in the second position while the alternative has ③ in the third. The N1 set matches the official workbook with 49, 69 and 70 omitted from its grid. Use the reader’s own order. In December 2012 N1 Q54, the reader gives ③. The scan p. 14 and [alternate key](https://gokakuya.com/ja/exams/n1-2012-12/answers) give ② with the same wording and numbering shown on scan p. 7. Discuss both when writing Q54.
+- July 2012 N1 Q36 marks ② in the second position while the alternative has ③ in the third. The N1 set matches the official workbook with 49, 69 and 70 omitted from its grid. Use the reader’s own order. In December 2012 N1 Q54, the reader gives ③. The scan p. 14 and [alternate key](https://gokakuya.com/ja/exams/n1-2012-12/answers) give ② with the same wording and numbering shown on scan p. 7. Both readings are discussed in the Q54 explanation.
 - The July 2013 N2 Q16 glossary now uses the Shinwaei spelling 呼び留める for 呼び止める, as does July 2026 Q69. December 2013 N2 listening 問題1 Q3 has spoken 昼まで, Q4 それか, and Q5 a misprint in 留守番電話. December 2011 N1 Q47 has 受取返信 where the scan prints 受取書返信.
 - In December 2010 N1 Q47 a separate Shinmeikai definition of 連絡先 could not be verified. The scan on physical p. 7 and the discussion of 未踏 support ③ for Q50. For Q57, the scan on physical p. 9 drops と after くる in its choices, restored in the reader.
 - Q52 of July 2026 N2 has the Shinmeikai field for 哀痛 marked unavailable. July 2013 N2 listening 問題3 Q5 distinguishes 持ってった and 持ってた. The opening of 問題5 Q3 carries a line from Q2. The recording settles the questions. The N1 sample is complete, including the scholarship table.
